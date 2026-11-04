@@ -1,4 +1,5 @@
 import { WhatsAppCta } from "@/components/whatsapp-cta";
+import config from "@/lib/site-config.json";
 
 export function Contact() {
   return (
@@ -17,8 +18,7 @@ export function Contact() {
             seu projeto.
           </h2>
           <p className="mt-10 max-w-md text-pretty text-lg leading-relaxed text-muted-foreground">
-            Sem intermediário e sem pacote pronto. Você explica o seu negócio,
-            eu desenvolvo o que ele precisa.
+            {config.contato.apoio}
           </p>
         </div>
         <WhatsAppCta featured source="contato" className="shrink-0 px-10 py-6 text-base">

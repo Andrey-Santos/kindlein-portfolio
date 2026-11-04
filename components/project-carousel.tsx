@@ -31,7 +31,8 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
         {projects.map((project) => (
           <li
             key={project.name}
-            className="flex w-[82vw] max-w-[44rem] shrink-0 snap-start sm:w-[60vw] lg:w-[44rem]"
+            id={`projeto-${project.slug}`}
+            className="flex scroll-mt-24 w-[82vw] max-w-[44rem] shrink-0 snap-start sm:w-[60vw] lg:w-[44rem]"
           >
             <ProjectCard project={project} />
           </li>

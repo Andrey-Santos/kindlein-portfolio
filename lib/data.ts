@@ -156,34 +156,6 @@ export const projects: Project[] = [
   },
 ];
 
-export type Service = {
-  title: string;
-  description: string;
-};
-
-export const services: Service[] = [
-  {
-    title: "Sites institucionais",
-    description:
-      "Presença online rápida, responsiva e com identidade visual própria pro seu negócio.",
-  },
-  {
-    title: "E-commerce",
-    description:
-      "Loja completa com carrinho, checkout e catálogo de produtos, sob medida pro seu fluxo de venda.",
-  },
-  {
-    title: "Sistemas internos",
-    description:
-      "Controle de estoque, financeiro e outras rotinas do negócio em um sistema feito pra sua operação.",
-  },
-  {
-    title: "Automações",
-    description:
-      "Integrações e automações que tiram trabalho manual repetitivo do seu dia a dia.",
-  },
-];
-
 export const contact = {
   whatsapp: "5547988762959",
   whatsappDisplay: "(47) 98876-2959",

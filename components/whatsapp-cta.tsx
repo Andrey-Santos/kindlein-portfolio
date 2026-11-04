@@ -1,7 +1,7 @@
 "use client";
 
-import Link from "next/link";
 import { track } from "@vercel/analytics";
+import { AppButton } from "@/components/base/app-button";
 import { WhatsAppIcon } from "@/components/icons/whatsapp-icon";
 import { whatsappLink } from "@/lib/data";
 import { cn } from "@/lib/utils";
@@ -23,13 +23,13 @@ export function WhatsAppCta({
   className?: string;
 }) {
   return (
-    <Link
+    <AppButton
       href={whatsappLink(message)}
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => track("whatsapp_click", { origem: source })}
       className={cn(
-        "inline-flex min-h-11 items-center gap-2 rounded-full border bg-background px-7 py-3.5 text-sm font-semibold text-foreground transition-colors",
+        "text-sm text-foreground",
         featured
           ? "cta-beam border-primary/35 shadow-[0_0_40px_-8px_var(--primary)] hover:bg-card"
           : "border-white/20 hover:border-primary/60 hover:text-primary",
@@ -39,6 +39,6 @@ export function WhatsAppCta({
       <WhatsAppIcon className="size-4" />
       {children}
       <span className="sr-only"> (abre em nova aba)</span>
-    </Link>
+    </AppButton>
   );
 }

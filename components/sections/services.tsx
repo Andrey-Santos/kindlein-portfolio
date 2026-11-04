@@ -1,12 +1,70 @@
 import { WhatsAppCta } from "@/components/whatsapp-cta";
-import { services } from "@/lib/data";
+import { AppLink } from "@/components/base/app-link";
+import { ServiceChooser } from "@/components/service-chooser";
+import { Wireframe } from "@/components/wireframe";
+import config from "@/lib/site-config.json";
+import { cn } from "@/lib/utils";
+
+const { servicos, escolha } = config;
+const mostrarPrecos = servicos.mostrarPrecos;
+
+type Item = {
+  id: string;
+  nome: string;
+  campos: { rotulo: string; texto: string; link?: { trecho: string; href: string } }[];
+  preco: { rotulo: string; valor: string; nota?: string };
+};
+
+function ServiceRow({ item, destacado }: { item: Item; destacado: boolean }) {
+  const { preco } = item;
+  return (
+    <article
+      id={item.id}
+      data-servico={item.id}
+      data-destaque={destacado ? "" : undefined}
+      className={cn(
+        "reveal grid scroll-mt-24 gap-5 rounded-2xl border border-border bg-card p-5 transition-colors duration-400 ease-site data-destaque:border-primary sm:p-6 md:grid-cols-[200px_minmax(0,1fr)] md:gap-x-7 motion-reduce:transition-none",
+        mostrarPrecos ? "lg:grid-cols-[200px_minmax(0,1fr)_190px]" : "lg:grid-cols-[200px_minmax(0,1fr)]"
+      )}
+    >
+      <Wireframe kind={item.id} className="max-w-[220px] md:max-w-none" />
+      <div>
+        <h3 className="font-heading text-2xl font-semibold tracking-tight">{item.nome}</h3>
+        <dl className="mt-3 grid gap-3">
+          {item.campos.map((campo) => {
+            const [antes, depois] = campo.link ? campo.texto.split(campo.link.trecho) : [campo.texto, ""];
+            return (
+              <div key={campo.rotulo} className="sm:grid sm:grid-cols-[5.5rem_minmax(0,1fr)] sm:gap-3">
+                <dt className="font-mono text-xs uppercase leading-7 tracking-wider text-muted-foreground">
+                  {campo.rotulo}
+                </dt>
+                <dd className="leading-relaxed">
+                  {antes}
+                  {campo.link && <AppLink href={campo.link.href} className="-my-3.5 inline-block py-3.5">{campo.link.trecho}</AppLink>}
+                  {depois}
+                </dd>
+              </div>
+            );
+          })}
+        </dl>
+      </div>
+      {mostrarPrecos && (
+        <div className="flex flex-col gap-0.5 border-t border-dashed border-border pt-4 md:col-span-2 lg:col-span-1 lg:items-end lg:border-t-0 lg:pt-0 lg:text-right">
+          <small className="font-mono text-xs text-muted-foreground">{preco.rotulo}</small>
+          <strong className="font-heading text-2xl font-bold tabular-nums">{preco.valor}</strong>
+          {preco.nota && <span className="text-sm text-muted-foreground">{preco.nota}</span>}
+        </div>
+      )}
+    </article>
+  );
+}
 
 export function Services() {
+  // Antes do JS: a primeira opcao do seletor ja vem aplicada no HTML.
+  const destacados = escolha.opcoes[0].destaca;
+
   return (
-    <section
-      id="servicos"
-      className="flex min-h-[calc(100svh-4rem)] snap-start scroll-mt-16 flex-col justify-center"
-    >
+    <section id="servicos" className="scroll-mt-16 snap-start">
       <div className="shell py-16">
         <div className="reveal">
           <p className="font-mono text-sm text-muted-foreground">
@@ -17,22 +75,29 @@ export function Services() {
             <em className="text-primary">O resto entra conforme você cresce.</em>
           </h2>
         </div>
-        {/* Lista editorial: titulo grande a esquerda, descricao a direita, linhas finas. */}
-        <ul className="reveal mt-12 border-t border-border">
-          {services.map((service) => (
-            <li
-              key={service.title}
-              className="grid gap-2 border-b border-border py-7 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:items-baseline md:gap-10"
-            >
-              <h3 className="text-balance font-heading text-2xl font-semibold tracking-tight sm:text-3xl">
-                {service.title}
-              </h3>
-              <p className="max-w-prose text-pretty leading-relaxed text-muted-foreground">
-                {service.description}
-              </p>
-            </li>
-          ))}
-        </ul>
+
+        <div id="escolha" className="reveal mt-12 scroll-mt-20">
+          <ServiceChooser escolha={escolha} />
+        </div>
+
+        <p className="reveal mt-16 max-w-prose text-pretty leading-relaxed text-muted-foreground">
+          {servicos.intro}
+          {mostrarPrecos && ` ${servicos.introPrecos}`}
+        </p>
+
+        {servicos.grupos.map((grupo) => (
+          <div key={grupo.titulo} className="mt-10">
+            <p className="reveal font-mono text-xs uppercase tracking-widest text-muted-foreground">
+              {grupo.titulo}
+            </p>
+            <div className="mt-4 grid gap-4">
+              {grupo.itens.map((item) => (
+                <ServiceRow key={item.id} item={item} destacado={destacados.includes(item.id)} />
+              ))}
+            </div>
+          </div>
+        ))}
+
         <div className="reveal mt-12 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
           <p className="text-foreground/80">Não achou o que precisa? Me conta.</p>
           <WhatsAppCta source="servicos" />
