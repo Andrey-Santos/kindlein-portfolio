@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { GithubIcon } from "@/components/icons/github-icon";
+import { InstagramIcon } from "@/components/icons/instagram-icon";
 import { LinkedinIcon } from "@/components/icons/linkedin-icon";
 import { WhatsAppIcon } from "@/components/icons/whatsapp-icon";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
@@ -13,9 +14,7 @@ export const metadata: Metadata = { title: bio.titulo, robots: { index: false, f
 
 const href: Record<string, string> = {
   whatsapp: whatsappHref,
-  projetos: "/#projetos",
-  escolha: "/#escolha",
-  site: "/",
+  escolha: "/sites#escolha",
 };
 const externo = { target: "_blank", rel: "noopener noreferrer" } as const;
 const classeIcone =
@@ -23,6 +22,7 @@ const classeIcone =
 
 const icones = [
   { href: whatsappHref, label: "WhatsApp", Icone: WhatsAppIcon },
+  { href: contact.instagram, label: "Instagram", Icone: InstagramIcon },
   { href: contact.linkedin, label: "LinkedIn", Icone: LinkedinIcon },
   { href: contact.github, label: "GitHub", Icone: GithubIcon },
 ];

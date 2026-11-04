@@ -161,6 +161,7 @@ export const contact = {
   whatsappDisplay: "(47) 98876-2959",
   location: "Rio do Sul – SC, Brasil",
   email: "kindlein.business@gmail.com",
+  instagram: "https://www.instagram.com/kindlein.sites/",
   linkedin: "https://www.linkedin.com/in/andrey-c-santos/",
   github: "https://github.com/Andrey-Santos",
 };

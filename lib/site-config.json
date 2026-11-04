@@ -200,9 +200,7 @@
     "subtitulo": "Sites e sistemas sob medida para pequenas empresas de Rio do Sul e região. Você fala direto com quem desenvolve.",
     "cards": [
       { "id": "whatsapp", "titulo": "Fale comigo", "texto": "Conte do seu negócio e eu digo o que faz sentido.", "botao": "Chamar no WhatsApp", "foto": "/kindlein-foto.png", "alt": "Andrey Kindlein", "posicao": "50% 20%" },
-      { "id": "projetos", "titulo": "Projetos entregues", "texto": "Sites, lojas e sistemas que já estão no ar.", "botao": "Ver projetos", "foto": "/projects/eliane-capa.webp", "alt": "Capa do site Studio Eliane Goetten", "posicao": "50% 50%" },
-      { "id": "escolha", "titulo": "O que meu negócio precisa?", "texto": "Escolha o seu caso e veja o tipo de site indicado.", "botao": "Descobrir", "foto": "/projects/stock-capa.webp", "alt": "Capa do sistema Kindlein Stock", "posicao": "50% 50%" },
-      { "id": "site", "titulo": "Site completo", "texto": "Serviços, valores de partida e dúvidas comuns.", "botao": "Abrir o site", "foto": "/projects/kabum-capa.webp", "alt": "Capa do site Kabum Puffs", "posicao": "50% 50%" }
+      { "id": "escolha", "titulo": "O que meu negócio precisa?", "texto": "Escolha o seu caso e veja o tipo de site indicado.", "botao": "Descobrir", "foto": "/projects/stock-capa.webp", "alt": "Capa do sistema Kindlein Stock", "posicao": "50% 50%" }
     ],
     "fechamento": { "frase": "Me conta seu projeto.", "assinatura": "Kindlein · Rio do Sul – SC" }
   }

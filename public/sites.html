@@ -1,0 +1,449 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Kindlein Sites</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one dark column; hero = a search result where the reader's business is the lit row; services = rows, each a tiny browser wireframe beside plain text and a starting price */
+:root {
+  --bg: #0A0F0D;
+  --surface: #111814;
+  --raised: #17201B;
+  --line: #24312B;
+  --fg: #E9F1EC;
+  --muted: #9AAAA2;
+  --accent: #10B981;
+  --accent-soft: rgba(16, 185, 129, 0.14);
+  --accent-ink: #03140C;
+  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --body: "DM Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font: 400 17px/1.6 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 1080px; margin: 0 auto; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0; text-wrap: balance; letter-spacing: -0.02em; }
+h1 { font-weight: 800; font-size: clamp(2.4rem, 6.4vw, 4.6rem); }
+h2 { font-weight: 800; font-size: clamp(1.8rem, 4vw, 2.7rem); }
+h3 { font-weight: 600; font-size: 1.35rem; }
+p { margin: 0; }
+.eyebrow { font: 500 0.78rem/1.4 var(--mono); color: var(--accent); letter-spacing: 0.04em; }
+.lead { color: var(--muted); font-size: 1.12rem; max-width: 60ch; }
+
+/* top bar */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 22px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--display); font-weight: 600; font-size: 1.05rem; }
+.brand svg { width: 34px; height: 34px; flex: none; }
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; padding: 12px 20px; font: 700 0.98rem/1 var(--body); text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: transform .15s ease, background .15s ease; }
+.btn:hover { transform: translateY(-1px); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-ghost { border-color: var(--line); color: var(--fg); background: transparent; }
+.btn-ghost:hover { background: var(--surface); }
+.top .btn { padding: 10px 16px; font-size: 0.9rem; }
+
+/* hero */
+.hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 48px; align-items: center; padding-block: 40px 72px; }
+.hero > * { min-width: 0; }
+.hero-copy { display: grid; gap: 22px; }
+.hero-copy h1 em { font-style: normal; color: var(--accent); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.browser { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+.browser-bar { display: flex; align-items: center; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.browser-bar i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); }
+.search { display: flex; align-items: center; gap: 10px; margin: 16px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 999px; font: 400 0.92rem/1.2 var(--mono); color: var(--fg); background: var(--bg); }
+.search::before { content: ""; width: 12px; height: 12px; border: 2px solid var(--muted); border-radius: 50%; flex: none; }
+.caret { display: inline-block; width: 1px; height: 1em; background: var(--accent); margin-left: 2px; vertical-align: -2px; animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.results { display: grid; gap: 10px; padding: 0 16px 18px; }
+.result { display: grid; gap: 4px; padding: 12px 14px; border-radius: 10px; border: 1px solid transparent; }
+.result b { font: 600 0.95rem/1.3 var(--body); }
+.result span { font: 400 0.78rem/1.3 var(--mono); color: var(--muted); }
+.result.dim { opacity: 0.45; }
+.result.you { border-color: var(--accent); background: var(--accent-soft); }
+.result.you b { color: var(--accent); }
+.result.you .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.tag { font: 500 0.72rem/1 var(--mono); padding: 5px 8px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); }
+
+/* sections */
+section { padding-block: 64px; border-top: 1px solid var(--line); }
+.section-head { display: grid; gap: 14px; margin-bottom: 36px; }
+
+/* problem */
+.problem { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.problem > * { min-width: 0; }
+.problem p { font-size: 1.08rem; color: var(--muted); }
+.problem p strong { color: var(--fg); font-weight: 500; }
+.problem .stack { display: grid; gap: 16px; }
+
+/* chooser */
+.chooser { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 24px; align-items: start; }
+.options { display: grid; gap: 10px; }
+.option { text-align: left; width: 100%; padding: 16px 18px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); font: 500 1rem/1.35 var(--body); cursor: pointer; transition: border-color .15s ease, background .15s ease; }
+.option:hover { border-color: var(--muted); }
+.option[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.answer { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 20px); padding: 26px; border-radius: 14px; background: var(--raised); border: 1px solid var(--line); display: grid; gap: 14px; }
+.answer .eyebrow { color: var(--muted); }
+.answer h3 { font-size: 1.6rem; color: var(--accent); }
+.answer p { color: var(--muted); }
+.answer a.jump { color: var(--fg); font-weight: 700; text-underline-offset: 4px; }
+
+/* services */
+.group-title { font: 500 0.78rem/1.4 var(--mono); color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase; margin: 8px 0 14px; }
+.services { display: grid; gap: 14px; margin-bottom: 40px; }
+.service { display: grid; grid-template-columns: 200px minmax(0, 1fr) 190px; gap: 28px; align-items: center; padding: 22px; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); scroll-margin-top: 24px; transition: border-color .2s ease, box-shadow .2s ease; }
+.service > * { min-width: 0; }
+.service.is-match { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.service .what { display: grid; gap: 10px; }
+.service dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 4px 14px; margin: 0; font-size: 0.97rem; }
+.service dt { font: 500 0.75rem/1.9 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+.service dd { margin: 0; }
+.price { display: grid; gap: 2px; justify-items: end; text-align: right; }
+.price small { font: 400 0.75rem/1.3 var(--mono); color: var(--muted); }
+.price strong { font: 800 1.55rem/1.1 var(--display); font-variant-numeric: tabular-nums; }
+.price .note { font-size: 0.82rem; color: var(--muted); }
+
+/* wireframes */
+.wf { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3; max-width: 100%; display: grid; grid-template-rows: auto 1fr; }
+.wf-bar { display: flex; gap: 4px; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+.wf-bar i { width: 5px; height: 5px; border-radius: 50%; background: var(--line); }
+.wf-body { padding: 10px; display: grid; gap: 6px; align-content: start; }
+.blk { background: var(--line); border-radius: 3px; height: 6px; }
+.blk.w60 { width: 60%; } .blk.w40 { width: 40%; } .blk.w80 { width: 80%; }
+.blk.hero { height: 34px; border-radius: 5px; }
+.blk.pill { height: 10px; width: 46%; border-radius: 999px; background: var(--accent); }
+.wf-nav { display: flex; gap: 4px; }
+.wf-nav .blk { flex: 1; height: 5px; }
+.wf-nav .blk:first-child { background: var(--accent); }
+.wf-cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.wf-cols .blk { height: 18px; }
+.wf-long { position: relative; }
+.wf-long::after { content: ""; position: absolute; right: 3px; top: 10px; width: 3px; height: 22px; border-radius: 2px; background: var(--muted); }
+.wf-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+.wf-grid .blk { height: 22px; }
+.wf-cart { display: flex; justify-content: space-between; align-items: center; }
+.wf-cart .dot { width: 14px; height: 10px; border-radius: 3px; background: var(--accent); }
+.wf-sys { display: grid; grid-template-columns: 26% 1fr; gap: 6px; height: 100%; }
+.wf-side { background: var(--line); border-radius: 4px; display: grid; gap: 4px; padding: 5px; align-content: start; }
+.wf-side .blk { background: var(--muted); opacity: 0.4; height: 4px; }
+.wf-side .blk:first-child { background: var(--accent); opacity: 1; }
+.wf-table { display: grid; gap: 4px; align-content: start; }
+.wf-table .blk { height: 8px; }
+.wf-table .blk:first-child { background: var(--muted); opacity: 0.5; }
+.wf-map { position: relative; height: 100%; background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px); background-size: 14px 14px; border-radius: 4px; }
+.wf-pin { position: absolute; left: 50%; top: 18%; width: 16px; height: 16px; background: var(--accent); border-radius: 50% 50% 50% 0; transform: translateX(-50%) rotate(-45deg); }
+.wf-card { position: absolute; left: 8%; right: 8%; bottom: 8%; background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 6px; display: grid; gap: 4px; }
+.wf-stars { display: flex; gap: 2px; }
+.wf-stars i { width: 6px; height: 6px; background: var(--accent); border-radius: 1px; }
+.wf-feed { display: grid; gap: 5px; }
+.wf-ad { border: 1px solid var(--accent); border-radius: 5px; padding: 5px; display: grid; gap: 4px; }
+.wf-ad .lbl { font: 500 0.5rem/1 var(--mono); color: var(--accent); }
+.wf-ad .blk.img { height: 26px; }
+
+/* process */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; counter-reset: step; }
+.steps li { counter-increment: step; display: grid; gap: 8px; align-content: start; padding-top: 16px; border-top: 2px solid var(--line); }
+.steps li:first-child { border-top-color: var(--accent); }
+.steps li::before { content: counter(step, decimal-leading-zero); font: 500 0.8rem/1 var(--mono); color: var(--accent); }
+.steps p { color: var(--muted); font-size: 0.97rem; }
+
+/* faq */
+.faq { display: grid; gap: 10px; max-width: 780px; }
+.faq details { border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.faq summary { cursor: pointer; padding: 18px 20px; font: 600 1.05rem/1.35 var(--body); list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-family: var(--mono); color: var(--accent); }
+.faq details[open] summary::after { content: "−"; }
+.faq details p { padding: 0 20px 18px; color: var(--muted); }
+
+/* final */
+.final { text-align: left; display: grid; gap: 20px; padding-block: 80px; }
+.final h2 { max-width: 18ch; }
+.final h2 em { font-style: normal; color: var(--accent); }
+.sign { font: 400 0.85rem/1.5 var(--mono); color: var(--muted); }
+footer { border-top: 1px solid var(--line); padding-block: 26px 40px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font: 400 0.82rem/1.5 var(--mono); color: var(--muted); }
+
+@media (max-width: 900px) {
+  .hero, .problem, .chooser { grid-template-columns: 1fr; }
+  .answer { position: static; }
+  .service { grid-template-columns: 140px minmax(0, 1fr); }
+  .price { grid-column: 1 / -1; justify-items: start; text-align: left; grid-auto-flow: row; padding-top: 14px; border-top: 1px dashed var(--line); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  body { font-size: 16px; }
+  .service { grid-template-columns: 1fr; gap: 18px; }
+  .service .wf { max-width: 220px; }
+  .steps { grid-template-columns: 1fr; }
+  .top .btn span.long { display: none; }
+}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#inicio" aria-label="Kindlein Sites, início">
+      <svg viewBox="0 0 34 34" aria-hidden="true" fill="none"><rect x="1.5" y="3.5" width="31" height="27" rx="5" stroke="#10B981" stroke-width="2"/><path d="M1.5 10h31" stroke="#10B981" stroke-width="2"/><circle cx="6" cy="6.8" r="1" fill="#10B981"/><circle cx="9.2" cy="6.8" r="1" fill="#10B981"/><circle cx="12.4" cy="6.8" r="1" fill="#10B981"/><path d="M13 14.5v11M21.5 14.5l-6.5 5.5 6.5 5.5" stroke="#10B981" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Kindlein Sites
+    </a>
+    <a class="btn btn-ghost" href="https://wa.me/5547988762959" target="_blank" rel="noopener">Falar <span class="long">no WhatsApp</span></a>
+  </header>
+
+  <main id="inicio">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">~/kindlein · Rio do Sul e região</p>
+        <h1>O cliente procurou. <em>Ele achou você?</em></h1>
+        <p class="lead">Sites, Google Meu Negócio e anúncios para pequenas e médias empresas que querem ser encontradas, passar confiança e receber o cliente no WhatsApp.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#escolha">Descobrir o que meu negócio precisa</a>
+          <a class="btn btn-ghost" href="#servicos">Ver os serviços</a>
+        </div>
+      </div>
+      <div class="browser" aria-label="Exemplo de busca no Google">
+        <div class="browser-bar"><i></i><i></i><i></i></div>
+        <div class="search">oficina mecânica em rio do sul<span class="caret"></span></div>
+        <div class="results">
+          <div class="result dim"><b>Concorrente que apareceu primeiro</b><span>concorrente.com.br · 4,6 ★</span></div>
+          <div class="result you">
+            <b>O seu negócio, do jeito que você quer ser visto</b>
+            <span>seunegocio.com.br · aberto agora</span>
+            <div class="tags"><span class="tag">Site</span><span class="tag">WhatsApp</span><span class="tag">Como chegar</span></div>
+          </div>
+          <div class="result dim"><b>Perfil sem foto e sem horário</b><span>Google Maps · sem site</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="problem">
+        <h2>A decisão de compra começa no celular.</h2>
+        <div class="stack">
+          <p>Antes de ligar, o cliente pesquisa, olha as fotos, confere o horário e compara com quem apareceu do lado. <strong>Quem não aparece nem entra na comparação.</strong></p>
+          <p>E nem todo cliente procura. Tem negócio que precisa chegar até o cliente com um anúncio na hora certa. <strong>Cada caso pede uma ferramenta diferente</strong>, e pagar pela errada é gastar sem ver resultado.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="escolha">
+      <div class="section-head">
+        <p class="eyebrow">Qual é o seu caso?</p>
+        <h2>Escolha o que você quer resolver.</h2>
+      </div>
+      <div class="chooser">
+        <div class="options" role="group" aria-label="O que você quer resolver">
+          <button class="option" type="button" data-key="encontrado" aria-pressed="true">Quero que me encontrem quando procuram pelo meu serviço</button>
+          <button class="option" type="button" data-key="divulgar" aria-pressed="false">Quero divulgar um serviço ou uma promoção</button>
+          <button class="option" type="button" data-key="atrair" aria-pressed="false">Meu cliente não me procura, preciso chegar até ele</button>
+          <button class="option" type="button" data-key="vender" aria-pressed="false">Quero vender meus produtos pela internet</button>
+          <button class="option" type="button" data-key="organizar" aria-pressed="false">Quero organizar a empresa por dentro</button>
+        </div>
+        <div class="answer" aria-live="polite">
+          <p class="eyebrow">Para o seu caso</p>
+          <h3 id="answer-title">Site institucional + Google Meu Negócio</h3>
+          <p id="answer-text">O perfil no Google coloca você no mapa de quem está perto. O site mostra quem você é, o que faz e leva o cliente direto para o WhatsApp.</p>
+          <a class="jump" id="answer-link" href="#institucional">Ver os detalhes ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="section-head">
+        <p class="eyebrow">Serviços</p>
+        <h2>Cada tipo resolve um problema.</h2>
+        <p class="lead">Todos os sites incluem texto, design próprio, versão para celular e botão de WhatsApp. Os valores são o ponto de partida. O preço final depende do tamanho do projeto.</p>
+      </div>
+
+      <p class="group-title">Sites e sistemas · pagamento único</p>
+      <div class="services">
+        <article class="service" id="landing">
+          <div class="wf" aria-hidden="true"><div class="wf-bar"><i></i><i></i><i></i></div><div class="wf-body"><div class="blk hero"></div><div class="blk w80"></div><div class="blk w60"></div><div class="blk pill"></div></div></div>
+          <div class="what">
+            <h3>Landing page</h3>
+            <dl>
+              <dt>É</dt><dd>Uma página só, com um objetivo.</dd>
+              <dt>Serve pra</dt><dd>Divulgar um serviço e fazer o cliente chamar no WhatsApp ou agendar.</dd>
+              <dt>Exemplo</dt><dd>Estúdio de cílios, clínica de estética, campanha de anúncios.</dd>
+            </dl>
+          </div>
+          <div class="price"><small>a partir de</small><strong>R$ 800</strong></div>
+        </article>
+
+        <article class="service" id="institucional">
+          <div class="wf" aria-hidden="true"><div class="wf-bar"><i></i><i></i><i></i></div><div class="wf-body"><div class="wf-nav"><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div></div><div class="blk hero"></div><div class="wf-cols"><div class="blk"></div><div class="blk"></div><div class="blk"></div></div></div></div>
+          <div class="what">
+            <h3>Site institucional</h3>
+            <dl>
+              <dt>É</dt><dd>O endereço da sua empresa na internet, com até 5 páginas.</dd>
+              <dt>Serve pra</dt><dd>Aparecer no Google e passar confiança antes do primeiro contato.</dd>
+              <dt>Exemplo</dt><dd>Oficina, escritório de contabilidade, clínica, loja de bairro.</dd>
+            </dl>
+          </div>
+          <div class="price"><small>a partir de</small><strong>R$ 1.500</strong></div>
+        </article>
+
+        <article class="service" id="vendas">
+          <div class="wf" aria-hidden="true"><div class="wf-bar"><i></i><i></i><i></i></div><div class="wf-body wf-long"><div class="blk hero"></div><div class="blk w80"></div><div class="blk w60"></div><div class="blk pill"></div><div class="blk w80"></div><div class="blk w40"></div><div class="blk pill"></div></div></div>
+          <div class="what">
+            <h3>Página de vendas</h3>
+            <dl>
+              <dt>É</dt><dd>Uma página longa, feita para vender na hora, com botão de pagamento.</dd>
+              <dt>Serve pra</dt><dd>Responder todas as dúvidas e levar direto à compra, sem conversa.</dd>
+              <dt>Exemplo</dt><dd>Curso online, mentoria, produto digital.</dd>
+            </dl>
+          </div>
+          <div class="price"><small>a partir de</small><strong>R$ 2.000</strong></div>
+        </article>
+
+        <article class="service" id="loja">
+          <div class="wf" aria-hidden="true"><div class="wf-bar"><i></i><i></i><i></i></div><div class="wf-body"><div class="wf-cart"><div class="blk w40"></div><span class="dot"></span></div><div class="wf-grid"><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div></div></div></div>
+          <div class="what">
+            <h3>Loja virtual</h3>
+            <dl>
+              <dt>É</dt><dd>Catálogo, carrinho, pagamento online e cálculo de frete.</dd>
+              <dt>Serve pra</dt><dd>Vender seus produtos a qualquer hora, com opção de ligar ao controle de estoque.</dd>
+              <dt>Exemplo</dt><dd>Loja de roupas, autopeças, produtos artesanais.</dd>
+            </dl>
+          </div>
+          <div class="price"><small>a partir de</small><strong>R$ 3.000</strong></div>
+        </article>
+
+        <article class="service" id="sistema">
+          <div class="wf" aria-hidden="true"><div class="wf-bar"><i></i><i></i><i></i></div><div class="wf-body"><div class="wf-sys"><div class="wf-side"><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div></div><div class="wf-table"><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div><div class="blk"></div></div></div></div></div>
+          <div class="what">
+            <h3>Sistema sob medida</h3>
+            <dl>
+              <dt>É</dt><dd>Um programa que roda no navegador, com login. Não é para divulgar, é para trabalhar.</dd>
+              <dt>Serve pra</dt><dd>Organizar estoque, pedidos, agenda e relatórios do jeito que a sua empresa funciona.</dd>
+              <dt>Exemplo</dt><dd>O Kindlein Stock, nosso sistema de controle de estoque.</dd>
+            </dl>
+          </div>
+          <div class="price"><small>valor</small><strong>Sob orçamento</strong><span class="note">Cada sistema é único</span></div>
+        </article>
+      </div>
+
+      <p class="group-title">Aparecer e atrair · mensal</p>
+      <div class="services">
+        <article class="service" id="google">
+          <div class="wf" aria-hidden="true"><div class="wf-bar"><i></i><i></i><i></i></div><div class="wf-body"><div class="wf-map"><span class="wf-pin"></span><div class="wf-card"><div class="blk w60"></div><div class="wf-stars"><i></i><i></i><i></i><i></i><i></i></div></div></div></div></div>
+          <div class="what">
+            <h3>Google Meu Negócio</h3>
+            <dl>
+              <dt>É</dt><dd>O perfil que aparece no mapa e na busca local do Google.</dd>
+              <dt>Serve pra</dt><dd>Ser achado por quem está perto, com fotos, horário, avaliações e rota até você.</dd>
+              <dt>Inclui</dt><dd>Criação e otimização do perfil. Na gestão, 4 publicações por mês e respostas às avaliações.</dd>
+            </dl>
+          </div>
+          <div class="price"><small>criação a partir de</small><strong>R$ 300</strong><span class="note">gestão a partir de R$ 150/mês</span></div>
+        </article>
+
+        <article class="service" id="trafego">
+          <div class="wf" aria-hidden="true"><div class="wf-bar"><i></i><i></i><i></i></div><div class="wf-body wf-feed"><div class="blk w40"></div><div class="wf-ad"><span class="lbl">Patrocinado</span><div class="blk img"></div><div class="blk pill"></div></div><div class="blk w60"></div></div></div>
+          <div class="what">
+            <h3>Tráfego pago</h3>
+            <dl>
+              <dt>É</dt><dd>Anúncios no Instagram e no Facebook.</dd>
+              <dt>Serve pra</dt><dd>Chegar em quem ainda não está te procurando, na hora em que ele está no celular.</dd>
+              <dt>Inclui</dt><dd>1 campanha por mês, até 4 anúncios, ajustes semanais e resumo mensal.</dd>
+            </dl>
+          </div>
+          <div class="price"><small>a partir de</small><strong>R$ 500/mês</strong><span class="note">+ verba paga direto à Meta</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do primeiro contato ao site no ar.</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Conversa</h3><p>Entendo o seu negócio, quem é o seu cliente e o que você precisa resolver.</p></li>
+        <li><h3>Prévia</h3><p>Você vê uma prévia com a cara do seu negócio antes de qualquer decisão.</p></li>
+        <li><h3>Ajustes</h3><p>Ajustamos textos, fotos e detalhes até ficar do jeito que você quer ser visto.</p></li>
+        <li><h3>No ar</h3><p>O site vai ao ar e segue com manutenção mensal, a partir de R$ 80.</p></li>
+      </ol>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <p class="eyebrow">Dúvidas comuns</p>
+        <h2>Antes de fechar.</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Preciso ter fotos boas do meu negócio?</summary>
+          <p>Ajuda, mas não é obrigatório. Quando faltam fotos, usamos imagens produzidas para o seu site, com a cara do seu negócio.</p>
+        </details>
+        <details>
+          <summary>A verba dos anúncios está no valor do tráfego pago?</summary>
+          <p>Não. Você paga a verba direto à Meta, no seu cartão, e decide quanto investe. O valor mensal é o trabalho de criar, acompanhar e ajustar os anúncios.</p>
+        </details>
+        <details>
+          <summary>Vocês garantem um número de vendas?</summary>
+          <p>Não, e desconfie de quem garante. O compromisso é a estrutura bem feita, o acompanhamento e um resumo claro todo mês do que aconteceu.</p>
+        </details>
+        <details>
+          <summary>Tem custo depois que o site fica pronto?</summary>
+          <p>Sim. A manutenção mensal, a partir de R$ 80, mantém o site no ar e cobre pequenos ajustes. O domínio (o endereço .com.br) é pago à parte.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="final">
+      <p class="eyebrow">Ficou em dúvida?</p>
+      <h2>Me conta do seu negócio que eu te digo <em>o que faz sentido.</em></h2>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://wa.me/5547988762959" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/kindlein.sites/" target="_blank" rel="noopener">Ver o Instagram</a>
+        <a class="btn btn-ghost" href="#escolha">Voltar para a escolha</a>
+      </div>
+      <p class="sign">Andrey · Kindlein Sites · Rio do Sul · WhatsApp (47) 98876-2959</p>
+    </section>
+  </main>
+
+  <footer>
+    <span>Kindlein Sites · Rio do Sul e região · WhatsApp (47) 98876-2959</span>
+    <a href="https://www.kindlein.business" target="_blank" rel="noopener">www.kindlein.business</a>
+  </footer>
+</div>
+
+<script>
+(function () {
+  var answers = {
+    encontrado: { title: "Site institucional + Google Meu Negócio", text: "O perfil no Google coloca você no mapa de quem está perto. O site mostra quem você é, o que faz e leva o cliente direto para o WhatsApp.", target: "institucional", match: ["institucional", "google"] },
+    divulgar: { title: "Landing page", text: "Uma página só, focada em um serviço ou promoção, com um botão que leva o cliente a chamar no WhatsApp ou agendar.", target: "landing", match: ["landing"] },
+    atrair: { title: "Tráfego pago + Landing page", text: "O anúncio chega no cliente enquanto ele está no Instagram. A página convence e leva a conversa para o WhatsApp.", target: "trafego", match: ["trafego", "landing"] },
+    vender: { title: "Loja virtual ou página de vendas", text: "Muitos produtos pedem uma loja virtual, com carrinho e frete. Um produto só, como um curso, pede uma página de vendas.", target: "loja", match: ["loja", "vendas"] },
+    organizar: { title: "Sistema sob medida", text: "Um sistema feito para o jeito que a sua empresa trabalha: estoque, pedidos, agenda ou relatórios, tudo num lugar só.", target: "sistema", match: ["sistema"] }
+  };
+  var buttons = document.querySelectorAll(".option");
+  var title = document.getElementById("answer-title");
+  var text = document.getElementById("answer-text");
+  var link = document.getElementById("answer-link");
+  function choose(key) {
+    var a = answers[key];
+    if (!a) return;
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.key === key ? "true" : "false"); });
+    title.textContent = a.title;
+    text.textContent = a.text;
+    link.setAttribute("href", "#" + a.target);
+    document.querySelectorAll(".service").forEach(function (s) { s.classList.toggle("is-match", a.match.indexOf(s.id) !== -1); });
+  }
+  buttons.forEach(function (b) { b.addEventListener("click", function () { choose(b.dataset.key); }); });
+  choose("encontrado");
+})();
+</script>
+
+</body></html>
