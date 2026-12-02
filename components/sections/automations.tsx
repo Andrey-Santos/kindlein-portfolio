@@ -17,10 +17,19 @@ function Conversa() {
       className="mx-auto w-full max-w-sm rounded-3xl border border-border bg-card p-4 shadow-2xl"
       aria-label="Exemplo de conversa: a cliente pergunta por um horário e o WhatsApp responde e confirma sozinho"
     >
+      <div className="mb-4 flex items-center gap-3 border-b border-border pb-3">
+        <span aria-hidden="true" className="grid size-9 place-items-center rounded-full bg-primary text-sm font-bold text-primary-foreground">K</span>
+        <div className="leading-tight">
+          <p className="text-sm font-semibold">WhatsApp do seu negócio</p>
+          <p className="text-xs text-muted-foreground">Atendimento automático, ligado 24 horas</p>
+        </div>
+      </div>
       <div className="flex flex-col gap-2.5 text-sm leading-snug">
+        <p className="text-xs text-muted-foreground">Cliente escreve</p>
         <p style={{ "--i": 0 } as React.CSSProperties} className="bubble max-w-[80%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">
           Oi! Tem horário amanhã de tarde?
         </p>
+        <p className="ml-auto text-xs text-muted-foreground">Responde sozinho</p>
         <p style={{ "--i": 1 } as React.CSSProperties} className="bubble ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">
           <strong className="block">Tenho 15h ou 17h.</strong>
           Qual você prefere?
@@ -31,7 +40,7 @@ function Conversa() {
         </p>
       </div>
       <figcaption className="mt-4 text-center text-xs text-muted-foreground">
-        Resposta automática, enquanto você atende. Exemplo ilustrativo.
+        Quem responde é o sistema, enquanto você atende outro cliente. Exemplo ilustrativo.
       </figcaption>
     </figure>
   );

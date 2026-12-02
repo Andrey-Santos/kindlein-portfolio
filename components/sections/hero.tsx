@@ -56,7 +56,7 @@ export function Hero() {
             {products.map((p) => (
               <li key={p.id}>
                 <a href={`#${p.id}`} className="inline-flex min-h-11 items-center gap-2 hover:text-primary">
-                  <span aria-hidden="true" className="size-2.5 rounded-full" style={{ background: p.brand }} />
+                  <span aria-hidden="true" className="size-2.5 rounded-full bg-primary" />
                   {p.name}
                 </a>
               </li>

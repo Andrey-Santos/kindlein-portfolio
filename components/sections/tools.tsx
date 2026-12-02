@@ -13,25 +13,21 @@ function ToolRow({ product, index }: { product: Product; index: number }) {
   return (
     <article
       id={product.id}
-      className="reveal grid scroll-mt-24 overflow-clip rounded-3xl border border-border shadow-2xl lg:grid-cols-2"
+      className="grid scroll-mt-16 overflow-clip lg:grid-cols-2"
     >
-      <div className={cn("relative aspect-[4/3] overflow-clip sm:aspect-[16/10] lg:aspect-auto lg:min-h-[560px]", flip && "lg:order-2")}>
+      <div className={cn("relative aspect-square overflow-clip sm:aspect-[16/10] lg:aspect-auto lg:min-h-[620px]", flip && "lg:order-2")}>
         <Image
           src={product.card}
           alt={product.image.alt}
           fill
           sizes="(min-width: 1024px) 50vw, 100vw"
-          className="parallax object-cover object-[66%_center]"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/50 to-transparent"
+          className="parallax object-cover object-center"
         />
       </div>
 
-      <div className="light bg-[#efe7da] p-7 text-foreground sm:p-12 lg:p-14">
+      <div className="light flex items-center bg-[#efe7da] px-6 py-12 text-foreground sm:px-12 lg:px-16 lg:py-16 xl:px-24"><div className="reveal max-w-xl">
         <p className="inline-flex items-center gap-2 text-sm font-semibold uppercase tracking-widest">
-          <span aria-hidden="true" className="size-2.5 rounded-full" style={{ background: product.brand }} />
+          <span aria-hidden="true" className="size-2.5 rounded-full bg-primary" />
           {product.name}
         </p>
         <h3 className="mt-4 text-balance font-heading text-3xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl">
@@ -44,8 +40,7 @@ function ToolRow({ product, index }: { product: Product; index: number }) {
             <li key={point} className="flex gap-3 leading-relaxed">
               <span
                 aria-hidden="true"
-                className="mt-2.5 size-1.5 shrink-0 rounded-full"
-                style={{ background: product.brand }}
+                className="mt-2.5 size-1.5 shrink-0 rounded-full bg-primary"
               />
               {point}
             </li>
@@ -71,7 +66,7 @@ function ToolRow({ product, index }: { product: Product; index: number }) {
             </AppLink>
           )}
         </p>
-      </div>
+      </div></div>
     </article>
   );
 }
@@ -79,7 +74,7 @@ function ToolRow({ product, index }: { product: Product; index: number }) {
 export function Tools() {
   return (
     <section id="ferramentas" className="dark grain relative isolate scroll-mt-16 overflow-clip bg-background text-foreground">
-      <div className="shell py-16 sm:py-24">
+      <div className="shell pb-12 pt-16 sm:pb-16 sm:pt-24">
         <div className="reveal">
           <SectionEyebrow>Ferramentas</SectionEyebrow>
           <h2 className="mt-4 max-w-3xl text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl">
@@ -89,12 +84,10 @@ export function Tools() {
             Já estão no ar. Você cria a conta, cadastra o seu negócio e usa. Se preferir, eu configuro junto.
           </p>
         </div>
-        <div className="mt-12 grid gap-8 sm:gap-12">
-          {products.map((product, i) => (
-            <ToolRow key={product.id} product={product} index={i} />
-          ))}
-        </div>
       </div>
+      {products.map((product, i) => (
+        <ToolRow key={product.id} product={product} index={i} />
+      ))}
     </section>
   );
 }
