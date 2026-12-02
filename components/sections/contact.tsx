@@ -5,7 +5,7 @@ import config from "@/lib/site-config.json";
 
 export function Contact() {
   return (
-    <section id="contato" className="grain relative isolate scroll-mt-16 overflow-hidden">
+    <section id="contato" className="grain relative isolate scroll-mt-16 overflow-clip">
       <Image src="/cenas/contato-fundo.webp" alt="" fill sizes="100vw" className="-z-10 object-cover" />
       <div className="shell reveal flex flex-col items-start gap-10 py-20 md:flex-row md:items-center md:justify-between sm:py-28">
         <div>

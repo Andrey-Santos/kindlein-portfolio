@@ -14,7 +14,7 @@ function ToolSection({ product, index }: { product: Product; index: number }) {
   return (
     <section
       id={product.id}
-      className="dark relative isolate scroll-mt-16 overflow-hidden bg-background text-foreground"
+      className="dark relative isolate scroll-mt-16 overflow-clip bg-background text-foreground"
     >
       {index === 0 && (
         <div id="ferramentas" className="shell reveal scroll-mt-20 pb-12 pt-16 sm:pb-16 sm:pt-24">
@@ -28,13 +28,13 @@ function ToolSection({ product, index }: { product: Product; index: number }) {
         </div>
       )}
 
-      <div className="relative min-h-[380px] sm:min-h-[520px]">
+      <div className="relative min-h-[380px] overflow-clip sm:min-h-[520px]">
         <Image
           src={product.scene}
           alt=""
           fill
           sizes="100vw"
-          className="-z-20 object-cover object-[78%_center] sm:object-right"
+          className="parallax -z-20 object-cover object-[78%_center] sm:object-right"
         />
         <div
           aria-hidden="true"

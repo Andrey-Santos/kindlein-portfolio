@@ -35,7 +35,7 @@ function Conversa() {
 
 export function Automations() {
   return (
-    <section id="automacoes" className="dark grain relative isolate scroll-mt-16 overflow-hidden bg-background text-foreground">
+    <section id="automacoes" className="dark grain relative isolate scroll-mt-16 overflow-clip bg-background text-foreground">
       <Image src="/cenas/automacoes-cena.webp" alt="" fill sizes="100vw" className="-z-20 object-cover object-[center_70%] opacity-50" />
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/85 to-background/40" />
       <div className="shell grid gap-12 py-16 sm:py-24 lg:grid-cols-12 lg:items-center lg:gap-x-12">

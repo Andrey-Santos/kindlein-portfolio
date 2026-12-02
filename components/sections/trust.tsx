@@ -23,7 +23,7 @@ export function Trust() {
     <section id="quem-faz" className="scroll-mt-16 border-t border-border bg-[#efe7da]">
       <div className="shell grid gap-12 py-16 sm:py-24 lg:grid-cols-12 lg:items-center lg:gap-x-14">
         <div className="reveal lg:col-span-4">
-          <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border bg-card shadow-xl">
+          <div className="relative aspect-[4/5] overflow-clip rounded-3xl border border-border bg-card shadow-xl">
             <Image
               src="/kindlein-foto.png"
               alt="Andrey Kindlein, desenvolvedor dos sistemas Kindlein"
