@@ -12,10 +12,7 @@ const { bio } = config;
 
 export const metadata: Metadata = { title: bio.titulo, robots: { index: false, follow: false } };
 
-const href: Record<string, string> = {
-  whatsapp: whatsappHref,
-  ferramentas: "/#ferramentas",
-};
+const href = (id: string) => `/#${id}`;
 const externo = { target: "_blank", rel: "noopener noreferrer" } as const;
 const classeIcone =
   "flex size-14 items-center justify-center rounded-full border border-white/15 bg-white/[.07] text-foreground backdrop-blur-md transition-colors hover:border-primary/60 hover:text-primary";
@@ -63,8 +60,7 @@ export default function Bio() {
         {bio.cards.map((c, i) => (
           <a
             key={c.id}
-            href={href[c.id]}
-            {...(href[c.id].startsWith("http") ? externo : {})}
+            href={href(c.id)}
             className={`group flex min-h-40 items-center gap-4 rounded-3xl border border-white/15 bg-gradient-to-br from-white/[.09] to-white/[.03] p-3 backdrop-blur-md transition-colors hover:border-primary/50 ${i % 2 ? "flex-row-reverse" : ""}`}
           >
             <span className="flex min-w-0 flex-1 flex-col items-start gap-2 px-2">

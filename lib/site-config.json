@@ -349,22 +349,40 @@
     "subtitulo": "Agenda online, ingressos e estoque prontos pra usar, mais automações de WhatsApp e sites. Você fala direto com quem desenvolve.",
     "cards": [
       {
-        "id": "whatsapp",
-        "titulo": "Fale comigo",
-        "texto": "Conte do seu negócio e eu digo o que faz sentido.",
-        "botao": "Chamar no WhatsApp",
-        "foto": "/kindlein-foto.png",
-        "alt": "Andrey Kindlein",
-        "posicao": "50% 20%"
+        "id": "booking",
+        "titulo": "Kindlein Booking",
+        "texto": "Agenda online que preenche a vaga de quem cancelou.",
+        "botao": "Testar 14 dias grátis",
+        "foto": "/cenas/foto-booking.webp",
+        "alt": "Mulher sorrindo numa barbearia mostrando a agenda do Kindlein Booking no celular",
+        "posicao": "50% 40%"
       },
       {
-        "id": "ferramentas",
-        "titulo": "Conheça as ferramentas",
-        "texto": "Agenda online, venda de ingressos e controle de estoque, prontos pra testar.",
-        "botao": "Ver",
-        "foto": "/tools/booking.webp",
-        "alt": "Kindlein Booking: conversa de WhatsApp e agenda do dia",
-        "posicao": "30% 50%"
+        "id": "tickets",
+        "titulo": "Kindlein Tickets",
+        "texto": "Venda ingressos online e leia o QR code na portaria pelo celular.",
+        "botao": "Criar meu evento",
+        "foto": "/cenas/foto-tickets.webp",
+        "alt": "Produtor lendo o QR code de uma pulseira de ingresso com o celular",
+        "posicao": "50% 40%"
+      },
+      {
+        "id": "stock",
+        "titulo": "Kindlein Stock",
+        "texto": "Estoque e caixa simples, com o site ligado ao mesmo estoque.",
+        "botao": "Testar 30 dias grátis",
+        "foto": "/cenas/foto-stock.webp",
+        "alt": "Kindlein Stock: impressora de etiquetas e tablet com a lista de estoque",
+        "posicao": "50% 40%"
+      },
+      {
+        "id": "automacoes",
+        "titulo": "Automações de WhatsApp",
+        "texto": "Seu WhatsApp respondendo e confirmando enquanto você atende.",
+        "botao": "Ver como funciona",
+        "foto": "/cenas/automacoes-cena.webp",
+        "alt": "Celular com o WhatsApp sobre uma mesa, em luz quente",
+        "posicao": "50% 60%"
       }
     ],
     "fechamento": {
