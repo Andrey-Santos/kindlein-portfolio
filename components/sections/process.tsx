@@ -6,7 +6,7 @@ const { processo } = config;
 
 export function Process() {
   return (
-    <section id="processo" className="scroll-mt-16 snap-start">
+    <section id="processo" className="scroll-mt-16">
       <div className="shell py-16">
         <div className="reveal">
           <SectionEyebrow>{processo.eyebrow}</SectionEyebrow>
@@ -20,7 +20,7 @@ export function Process() {
               key={passo.titulo}
               className={cn("border-t-2 pt-5", i === 0 ? "border-primary" : "border-border")}
             >
-              <span className="font-mono text-sm text-primary">{String(i + 1).padStart(2, "0")}</span>
+              <span className="text-sm text-primary">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="mt-3 font-heading text-xl font-semibold tracking-tight">{passo.titulo}</h3>
               <p className="mt-2 leading-relaxed text-muted-foreground">{passo.texto}</p>
             </li>

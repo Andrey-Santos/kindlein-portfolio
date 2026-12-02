@@ -1,3 +1,4 @@
+import { SectionEyebrow } from "@/components/section-eyebrow";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
 import { AppLink } from "@/components/base/app-link";
 import { ServiceChooser } from "@/components/service-chooser";
@@ -35,7 +36,7 @@ function ServiceRow({ item, destacado }: { item: Item; destacado: boolean }) {
             const [antes, depois] = campo.link ? campo.texto.split(campo.link.trecho) : [campo.texto, ""];
             return (
               <div key={campo.rotulo} className="sm:grid sm:grid-cols-[5.5rem_minmax(0,1fr)] sm:gap-3">
-                <dt className="font-mono text-xs uppercase leading-7 tracking-wider text-muted-foreground">
+                <dt className="text-xs uppercase leading-7 tracking-wider text-muted-foreground">
                   {campo.rotulo}
                 </dt>
                 <dd className="leading-relaxed">
@@ -50,7 +51,7 @@ function ServiceRow({ item, destacado }: { item: Item; destacado: boolean }) {
       </div>
       {mostrarPrecos && (
         <div className="flex flex-col gap-0.5 border-t border-dashed border-border pt-4 md:col-span-2 lg:col-span-1 lg:items-end lg:border-t-0 lg:pt-0 lg:text-right">
-          <small className="font-mono text-xs text-muted-foreground">{preco.rotulo}</small>
+          <small className="text-xs text-muted-foreground">{preco.rotulo}</small>
           <strong className="font-heading text-2xl font-bold tabular-nums">{preco.valor}</strong>
           {preco.nota && <span className="text-sm text-muted-foreground">{preco.nota}</span>}
         </div>
@@ -64,15 +65,13 @@ export function Services() {
   const destacados = escolha.opcoes[0].destaca;
 
   return (
-    <section id="servicos" className="scroll-mt-16 snap-start">
+    <section id="servicos" className="scroll-mt-16">
       <div className="shell py-16">
         <div className="reveal">
-          <p className="font-mono text-sm text-muted-foreground">
-            <span className="text-primary">$</span> serviços
-          </p>
+          <SectionEyebrow>Sites, landing pages e tráfego pago</SectionEyebrow>
           <h2 className="mt-4 max-w-4xl text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl lg:text-[3.5rem]">
             O site é a porta de entrada.{" "}
-            <em className="text-primary">O resto entra conforme você cresce.</em>
+            <em className="not-italic text-primary">O resto entra conforme você cresce.</em>
           </h2>
         </div>
 
@@ -87,7 +86,7 @@ export function Services() {
 
         {servicos.grupos.map((grupo) => (
           <div key={grupo.titulo} className="mt-10">
-            <p className="reveal font-mono text-xs uppercase tracking-widest text-muted-foreground">
+            <p className="reveal text-xs uppercase tracking-widest text-muted-foreground">
               {grupo.titulo}
             </p>
             <div className="mt-4 grid gap-4">
@@ -100,7 +99,7 @@ export function Services() {
 
         <div className="reveal mt-12 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
           <p className="text-foreground/80">Não achou o que precisa? Me conta.</p>
-          <WhatsAppCta source="servicos" />
+          <WhatsAppCta variant="outline" source="servicos" />
         </div>
       </div>
     </section>

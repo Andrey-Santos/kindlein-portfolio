@@ -1,0 +1,536 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "Kindlein." [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - navigation "Principal" [ref=f1e5]:
+        - link "Ferramentas" [ref=f1e6] [cursor=pointer]:
+          - /url: /#ferramentas
+        - link "Automações" [ref=f1e7] [cursor=pointer]:
+          - /url: /#automacoes
+        - link "Sites e anúncios" [ref=f1e8] [cursor=pointer]:
+          - /url: /#servicos
+        - link "Dúvidas" [ref=f1e9] [cursor=pointer]:
+          - /url: /#duvidas
+      - link "WhatsApp (abre em nova aba)" [ref=f1e10] [cursor=pointer]:
+        - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto.
+        - text: WhatsApp
+        - generic [ref=f1e11]: (abre em nova aba)
+  - main [ref=f1e12]:
+    - generic [ref=f1e13]:
+      - generic [ref=f1e14]:
+        - generic [ref=f1e15]:
+          - paragraph [ref=f1e16]: Sistemas prontos para o seu negócio
+          - heading "Agenda, ingressos e estoque, prontos pra usar." [level=1] [ref=f1e18]
+          - paragraph [ref=f1e19]: Sistemas que já rodam negócios reais. Teste de graça, sem cartão, ou me chama no WhatsApp que eu configuro com você.
+          - generic [ref=f1e20]:
+            - link "Falar no WhatsApp (abre em nova aba)" [ref=f1e21] [cursor=pointer]:
+              - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Quero%20saber%20qual%20ferramenta%20Kindlein%20serve%20pro%20meu%20neg%C3%B3cio.
+              - text: Falar no WhatsApp
+              - generic [ref=f1e22]: (abre em nova aba)
+            - link "Ver as ferramentas" [ref=f1e23] [cursor=pointer]:
+              - /url: "#ferramentas"
+        - generic [ref=f1e27]:
+          - generic [ref=f1e29]:
+            - img "Conversa de WhatsApp oferecendo uma vaga às 14h ao lado da agenda do dia no Kindlein Booking" [ref=f1e33]
+            - generic [ref=f1e36]:
+              - generic [ref=f1e42]: tickets.kindlein.business
+              - img "Página inicial do Kindlein Tickets com eventos e categorias" [ref=f1e43]
+            - generic [ref=f1e46]:
+              - generic [ref=f1e52]: stock.kindlein.business
+              - img "Painel do Kindlein Stock com indicadores de estoque, produtos em falta e central de gestão" [ref=f1e53]
+          - generic [ref=f1e54]:
+            - group "Escolher ferramenta" [ref=f1e55]:
+              - button "Kindlein Booking" [pressed] [ref=f1e56]
+              - button "Kindlein Tickets" [ref=f1e58]
+              - button "Kindlein Stock" [ref=f1e60]
+            - link "Kindlein Booking" [ref=f1e62] [cursor=pointer]:
+              - /url: "#booking"
+      - list [ref=f1e66]:
+        - listitem [ref=f1e67]:
+          - strong [ref=f1e68]: 14 dias
+          - text: grátis no Booking
+        - listitem [ref=f1e69]:
+          - strong [ref=f1e70]: 30 dias
+          - text: grátis no Stock
+        - listitem [ref=f1e71]:
+          - strong [ref=f1e72]: Sem mensalidade
+          - text: no Tickets
+        - listitem [ref=f1e73]:
+          - strong [ref=f1e74]: Sem cartão
+          - text: para testar
+    - generic [ref=f1e76]:
+      - generic [ref=f1e77]:
+        - paragraph [ref=f1e78]: Ferramentas
+        - heading "Três sistemas que eu uso e mantenho todos os dias." [level=2] [ref=f1e80]
+        - paragraph [ref=f1e81]: Já estão no ar. Você cria a conta, cadastra o seu negócio e usa. Se preferir, eu configuro junto.
+      - generic [ref=f1e82]:
+        - paragraph [ref=f1e83]: Kindlein Booking
+        - heading "Agenda online que preenche a vaga de quem cancelou." [level=3] [ref=f1e85]
+        - paragraph [ref=f1e86]: "Para: salões, barbearias, estúdios e profissionais de serviço."
+        - list [ref=f1e87]:
+          - listitem [ref=f1e88]: Sua cliente agenda sozinha por um link ou QR code, sem depender de resposta.
+          - listitem [ref=f1e90]: Você marca, consulta e remarca pelo WhatsApp, por texto ou áudio.
+          - listitem [ref=f1e92]: Cancelou? A próxima da lista de espera recebe a vaga no WhatsApp.
+          - listitem [ref=f1e94]: Lembrete e confirmação automáticos, e aviso de retorno por serviço.
+        - paragraph [ref=f1e96]: A partir de R$ 39,99/mês · 14 dias grátis, sem cartão
+        - generic [ref=f1e97]:
+          - link "Testar 14 dias grátis (abre em nova aba)" [ref=f1e98] [cursor=pointer]:
+            - /url: https://booking.kindlein.business/cadastro
+            - text: Testar 14 dias grátis
+            - generic [ref=f1e99]: (abre em nova aba)
+          - link "Quero contratar (abre em nova aba)" [ref=f1e100] [cursor=pointer]:
+            - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Quero%20contratar%20o%20Kindlein%20Booking%20(agenda%20online).
+            - text: Quero contratar
+            - generic [ref=f1e101]: (abre em nova aba)
+      - img "Conversa de WhatsApp oferecendo uma vaga às 14h ao lado da agenda do dia no Kindlein Booking" [ref=f1e106]
+    - generic [ref=f1e108]:
+      - generic [ref=f1e109]:
+        - paragraph [ref=f1e110]: Kindlein Tickets
+        - heading "Venda ingressos online e controle a entrada pelo celular." [level=3] [ref=f1e112]
+        - paragraph [ref=f1e113]: "Para: produtores de baladas, festas, shows e eventos."
+        - list [ref=f1e114]:
+          - listitem [ref=f1e115]: Ingressos em lotes, com Pix e cartão, e página própria do evento.
+          - listitem [ref=f1e117]: Acompanhe vendas e receita em tempo real, num painel só.
+          - listitem [ref=f1e119]: "Portaria por QR code: leia o ingresso no celular, sem lista de papel."
+          - listitem [ref=f1e121]: 10% de taxa por ingresso (mínimo R$ 3,99). Evento gratuito não paga taxa.
+        - paragraph [ref=f1e123]: Sem mensalidade · 10% por ingresso pago
+        - generic [ref=f1e124]:
+          - link "Criar meu evento (abre em nova aba)" [ref=f1e125] [cursor=pointer]:
+            - /url: https://tickets.kindlein.business/para-produtores
+            - text: Criar meu evento
+            - generic [ref=f1e126]: (abre em nova aba)
+          - link "Quero contratar (abre em nova aba)" [ref=f1e127] [cursor=pointer]:
+            - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Quero%20vender%20os%20ingressos%20do%20meu%20evento%20no%20Kindlein%20Tickets.
+            - text: Quero contratar
+            - generic [ref=f1e128]: (abre em nova aba)
+      - generic [ref=f1e132]:
+        - generic [ref=f1e138]: tickets.kindlein.business
+        - img "Página inicial do Kindlein Tickets com eventos e categorias" [ref=f1e139]
+    - generic [ref=f1e141]:
+      - generic [ref=f1e142]:
+        - paragraph [ref=f1e143]: Kindlein Stock
+        - heading "Estoque e caixa simples, com o site conectado ao mesmo estoque." [level=3] [ref=f1e145]
+        - paragraph [ref=f1e146]: "Para: lojas e revendas com muitos produtos e variações."
+        - list [ref=f1e147]:
+          - listitem [ref=f1e148]: Venda de balcão em poucos cliques, com sabor, cor e tamanho por produto.
+          - listitem [ref=f1e150]: Seu site vende e o estoque baixa sozinho, sem planilha de sincronização.
+          - listitem [ref=f1e152]: Compras, contas a pagar e receber e fechamento de caixa no mesmo lugar.
+          - listitem [ref=f1e154]: Resultado do mês (DRE) pronto, pra saber o lucro de verdade.
+        - paragraph [ref=f1e156]: A partir de R$ 79,90/mês no plano anual · 30 dias grátis, sem cartão
+        - generic [ref=f1e157]:
+          - link "Testar 30 dias grátis (abre em nova aba)" [ref=f1e158] [cursor=pointer]:
+            - /url: https://stock.kindlein.business/sign-up
+            - text: Testar 30 dias grátis
+            - generic [ref=f1e159]: (abre em nova aba)
+          - link "Quero contratar (abre em nova aba)" [ref=f1e160] [cursor=pointer]:
+            - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Quero%20contratar%20o%20Kindlein%20Stock%20(estoque%20e%20caixa).
+            - text: Quero contratar
+            - generic [ref=f1e161]: (abre em nova aba)
+      - generic [ref=f1e165]:
+        - generic [ref=f1e171]: stock.kindlein.business
+        - img "Painel do Kindlein Stock com indicadores de estoque, produtos em falta e central de gestão" [ref=f1e172]
+    - generic [ref=f1e174]:
+      - generic [ref=f1e175]:
+        - paragraph [ref=f1e176]: Automações de WhatsApp
+        - heading "Seu WhatsApp trabalhando enquanto você atende." [level=2] [ref=f1e178]
+        - paragraph [ref=f1e179]: Já usamos nas ferramentas acima. Se o seu negócio repete a mesma tarefa todo dia, eu monto a automação sob medida, sob orçamento.
+        - list [ref=f1e180]:
+          - listitem [ref=f1e181]:
+            - generic [ref=f1e185]:
+              - strong [ref=f1e186]: Atendimento por mensagem
+              - text: Marcar, consultar e remarcar horários por texto ou áudio, sem abrir sistema.
+          - listitem [ref=f1e187]:
+            - generic [ref=f1e192]:
+              - strong [ref=f1e193]: Lembretes e confirmações
+              - text: O cliente recebe o aviso no WhatsApp e confirma ou remarca pelo link.
+          - listitem [ref=f1e194]:
+            - generic [ref=f1e200]:
+              - strong [ref=f1e201]: Vaga que abriu vai pro próximo
+              - text: Alguém cancelou? A fila de espera é avisada e a agenda se preenche sozinha.
+          - listitem [ref=f1e202]:
+            - generic [ref=f1e207]:
+              - strong [ref=f1e208]: Sistemas que se falam
+              - text: A venda da loja virtual baixa o estoque e entra no caixa, sem ninguém digitar.
+        - link "Quero automatizar o meu (abre em nova aba)" [ref=f1e209] [cursor=pointer]:
+          - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Quero%20uma%20automa%C3%A7%C3%A3o%20de%20WhatsApp%20pro%20meu%20neg%C3%B3cio.
+          - text: Quero automatizar o meu
+          - generic [ref=f1e210]: (abre em nova aba)
+      - 'figure "Exemplo de conversa: a profissional pede para marcar um horário e o sistema confirma" [ref=f1e212]':
+        - generic [ref=f1e213]:
+          - paragraph [ref=f1e214]: Marca o João amanhã às 15h para corte e barba.
+          - paragraph [ref=f1e215]:
+            - strong [ref=f1e216]: João · Amanhã, 15h às 16h
+            - text: Corte e barba. Posso confirmar?
+          - paragraph [ref=f1e217]: Confirmar
+          - paragraph [ref=f1e218]: Pronto, agendamento confirmado.
+    - generic [ref=f1e220]:
+      - generic [ref=f1e221]:
+        - paragraph [ref=f1e222]: Por que ter um site
+        - heading "A decisão de compra começa no celular." [level=2] [ref=f1e224]
+      - generic [ref=f1e225]:
+        - paragraph [ref=f1e226]:
+          - text: Antes de ligar, o cliente pesquisa, olha as fotos, confere o horário e compara com quem apareceu do lado.
+          - strong [ref=f1e227]: Quem não aparece nem entra na comparação.
+        - paragraph [ref=f1e228]:
+          - text: E nem todo cliente procura. Tem negócio que precisa chegar até o cliente com um anúncio na hora certa.
+          - strong [ref=f1e229]: Cada caso pede uma ferramenta diferente.
+        - generic [ref=f1e230]:
+          - link "Falar no WhatsApp (abre em nova aba)" [ref=f1e231] [cursor=pointer]:
+            - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto.
+            - text: Falar no WhatsApp
+            - generic [ref=f1e232]: (abre em nova aba)
+          - link "Descobrir o que meu negócio precisa" [ref=f1e233] [cursor=pointer]:
+            - /url: "#escolha"
+    - generic [ref=f1e235]:
+      - generic [ref=f1e236]:
+        - paragraph [ref=f1e237]: Sites, landing pages e tráfego pago
+        - heading [level=2] [ref=f1e239]:
+          - text: O site é a porta de entrada.
+          - emphasis [ref=f1e240]: O resto entra conforme você cresce.
+      - generic [ref=f1e242]:
+        - heading "Qual é o seu caso?" [level=3] [ref=f1e243]
+        - generic [ref=f1e244]:
+          - group "Qual é o seu caso?" [ref=f1e245]:
+            - button "Quero que me encontrem quando procuram pelo meu serviço" [pressed] [ref=f1e246]
+            - button "Quero divulgar um serviço ou uma promoção" [ref=f1e247]
+            - button "Meu cliente não me procura, preciso chegar até ele" [ref=f1e248]
+            - button "Quero vender meus produtos pela internet" [ref=f1e249]
+            - button "Quero organizar a empresa por dentro" [ref=f1e250]
+          - generic [ref=f1e251]:
+            - generic [ref=f1e252]:
+              - heading "Site institucional + Google Meu Negócio" [level=4] [ref=f1e253]
+              - paragraph [ref=f1e254]: O perfil no Google coloca você no mapa de quem está perto. O site mostra quem você é, o que faz e leva o cliente direto para o WhatsApp.
+              - link "Ver os detalhes" [ref=f1e255] [cursor=pointer]:
+                - /url: "#institucional"
+            - generic [ref=f1e258]:
+              - heading "Landing page" [level=4] [ref=f1e259]
+              - paragraph [ref=f1e260]: Uma página só, focada em um serviço ou promoção, com um botão que leva o cliente a chamar no WhatsApp ou agendar.
+              - link "Ver os detalhes" [ref=f1e261] [cursor=pointer]:
+                - /url: "#landing"
+            - generic [ref=f1e264]:
+              - heading "Tráfego pago + Landing page" [level=4] [ref=f1e265]
+              - paragraph [ref=f1e266]: O anúncio chega no cliente enquanto ele está no Instagram. A página convence e leva a conversa para o WhatsApp.
+              - link "Ver os detalhes" [ref=f1e267] [cursor=pointer]:
+                - /url: "#trafego"
+            - generic [ref=f1e270]:
+              - heading "Loja virtual ou página de vendas" [level=4] [ref=f1e271]
+              - paragraph [ref=f1e272]: Muitos produtos pedem uma loja virtual, com carrinho e frete. Um produto só, como um curso, pede uma página de vendas.
+              - link "Ver os detalhes" [ref=f1e273] [cursor=pointer]:
+                - /url: "#loja"
+            - generic [ref=f1e276]:
+              - heading "Sistema sob medida + Automações" [level=4] [ref=f1e277]
+              - paragraph [ref=f1e278]: Um sistema feito para o jeito que a sua empresa trabalha, e automações que tiram do seu dia o trabalho repetitivo.
+              - link "Ver os detalhes" [ref=f1e279] [cursor=pointer]:
+                - /url: "#sistema"
+      - paragraph [ref=f1e282]: Todos os sites incluem texto, design próprio, versão para celular e botão de WhatsApp. Os valores são o ponto de partida. O preço final depende do tamanho do projeto.
+      - generic [ref=f1e283]:
+        - paragraph [ref=f1e284]: Sites e sistemas · pagamento único
+        - generic [ref=f1e285]:
+          - article [ref=f1e286]:
+            - generic [ref=f1e297]:
+              - heading "Landing page" [level=3] [ref=f1e298]
+              - generic [ref=f1e299]:
+                - generic [ref=f1e300]:
+                  - term [ref=f1e301]: É
+                  - definition [ref=f1e302]: Uma página só, com um objetivo.
+                - generic [ref=f1e303]:
+                  - term [ref=f1e304]: Serve pra
+                  - definition [ref=f1e305]: Divulgar um serviço e fazer o cliente chamar no WhatsApp ou agendar.
+                - generic [ref=f1e306]:
+                  - term [ref=f1e307]: Exemplo
+                  - definition [ref=f1e308]: Estúdio de cílios, clínica de estética, campanha de anúncios.
+            - generic [ref=f1e309]:
+              - generic [ref=f1e310]: a partir de
+              - strong [ref=f1e311]: R$ 800
+          - article [ref=f1e312]:
+            - generic [ref=f1e329]:
+              - heading "Site institucional" [level=3] [ref=f1e330]
+              - generic [ref=f1e331]:
+                - generic [ref=f1e332]:
+                  - term [ref=f1e333]: É
+                  - definition [ref=f1e334]: O endereço da sua empresa na internet, com até 5 páginas.
+                - generic [ref=f1e335]:
+                  - term [ref=f1e336]: Serve pra
+                  - definition [ref=f1e337]: Aparecer no Google e passar confiança antes do primeiro contato.
+                - generic [ref=f1e338]:
+                  - term [ref=f1e339]: Exemplo
+                  - definition [ref=f1e340]: Oficina, escritório de contabilidade, clínica, loja de bairro.
+            - generic [ref=f1e341]:
+              - generic [ref=f1e342]: a partir de
+              - strong [ref=f1e343]: R$ 1.500
+          - article [ref=f1e344]:
+            - generic [ref=f1e358]:
+              - heading "Página de vendas" [level=3] [ref=f1e359]
+              - generic [ref=f1e360]:
+                - generic [ref=f1e361]:
+                  - term [ref=f1e362]: É
+                  - definition [ref=f1e363]: Uma página longa, feita para vender na hora, com botão de pagamento.
+                - generic [ref=f1e364]:
+                  - term [ref=f1e365]: Serve pra
+                  - definition [ref=f1e366]: Responder todas as dúvidas e levar direto à compra, sem conversa.
+                - generic [ref=f1e367]:
+                  - term [ref=f1e368]: Exemplo
+                  - definition [ref=f1e369]: Curso online, mentoria, produto digital.
+            - generic [ref=f1e370]:
+              - generic [ref=f1e371]: a partir de
+              - strong [ref=f1e372]: R$ 2.000
+          - article [ref=f1e373]:
+            - generic [ref=f1e390]:
+              - heading "Loja virtual" [level=3] [ref=f1e391]
+              - generic [ref=f1e392]:
+                - generic [ref=f1e393]:
+                  - term [ref=f1e394]: É
+                  - definition [ref=f1e395]: Catálogo, carrinho, pagamento online e cálculo de frete.
+                - generic [ref=f1e396]:
+                  - term [ref=f1e397]: Serve pra
+                  - definition [ref=f1e398]: Vender seus produtos a qualquer hora, com opção de ligar ao controle de estoque.
+                - generic [ref=f1e399]:
+                  - term [ref=f1e400]: Exemplo
+                  - definition [ref=f1e401]: Loja de roupas, autopeças, produtos artesanais.
+            - generic [ref=f1e402]:
+              - generic [ref=f1e403]: a partir de
+              - strong [ref=f1e404]: R$ 3.000
+          - article [ref=f1e405]:
+            - generic [ref=f1e423]:
+              - heading "Sistema sob medida" [level=3] [ref=f1e424]
+              - generic [ref=f1e425]:
+                - generic [ref=f1e426]:
+                  - term [ref=f1e427]: É
+                  - definition [ref=f1e428]: Um programa que roda no navegador, com login. É para trabalhar, não para divulgar.
+                - generic [ref=f1e429]:
+                  - term [ref=f1e430]: Serve pra
+                  - definition [ref=f1e431]: Organizar estoque, pedidos, agenda e relatórios do jeito que a sua empresa funciona.
+                - generic [ref=f1e432]:
+                  - term [ref=f1e433]: Exemplo
+                  - definition [ref=f1e434]:
+                    - text: O
+                    - link "Kindlein Stock" [ref=f1e435] [cursor=pointer]:
+                      - /url: "#stock"
+                    - text: ", nosso sistema de controle de estoque."
+            - generic [ref=f1e436]:
+              - generic [ref=f1e437]: valor
+              - strong [ref=f1e438]: Sob orçamento
+              - generic [ref=f1e439]: cada sistema é único
+          - article [ref=f1e440]:
+            - generic [ref=f1e450]:
+              - heading "Automações" [level=3] [ref=f1e451]
+              - generic [ref=f1e452]:
+                - generic [ref=f1e453]:
+                  - term [ref=f1e454]: É
+                  - definition [ref=f1e455]: Integrações que fazem seus sistemas conversarem sozinhos.
+                - generic [ref=f1e456]:
+                  - term [ref=f1e457]: Serve pra
+                  - definition [ref=f1e458]: Tirar do seu dia o trabalho manual e repetitivo.
+                - generic [ref=f1e459]:
+                  - term [ref=f1e460]: Exemplo
+                  - definition [ref=f1e461]: Pedido da loja virtual que já baixa o estoque sozinho.
+            - generic [ref=f1e462]:
+              - generic [ref=f1e463]: valor
+              - strong [ref=f1e464]: Sob orçamento
+      - generic [ref=f1e465]:
+        - paragraph [ref=f1e466]: Aparecer e atrair · mensal
+        - generic [ref=f1e467]:
+          - article [ref=f1e468]:
+            - generic [ref=f1e484]:
+              - heading "Google Meu Negócio" [level=3] [ref=f1e485]
+              - generic [ref=f1e486]:
+                - generic [ref=f1e487]:
+                  - term [ref=f1e488]: É
+                  - definition [ref=f1e489]: O perfil que aparece no mapa e na busca local do Google.
+                - generic [ref=f1e490]:
+                  - term [ref=f1e491]: Serve pra
+                  - definition [ref=f1e492]: Ser achado por quem está perto, com fotos, horário, avaliações e rota até você.
+                - generic [ref=f1e493]:
+                  - term [ref=f1e494]: Inclui
+                  - definition [ref=f1e495]: Criação e otimização do perfil. Na gestão, 4 publicações por mês e respostas às avaliações.
+            - generic [ref=f1e496]:
+              - generic [ref=f1e497]: criação a partir de
+              - strong [ref=f1e498]: R$ 300
+              - generic [ref=f1e499]: gestão a partir de R$ 150/mês
+          - article [ref=f1e500]:
+            - generic [ref=f1e506]: Patrocinado
+            - generic [ref=f1e513]:
+              - heading "Tráfego pago" [level=3] [ref=f1e514]
+              - generic [ref=f1e515]:
+                - generic [ref=f1e516]:
+                  - term [ref=f1e517]: É
+                  - definition [ref=f1e518]: Anúncios no Instagram e no Facebook.
+                - generic [ref=f1e519]:
+                  - term [ref=f1e520]: Serve pra
+                  - definition [ref=f1e521]: Chegar em quem ainda não está te procurando, na hora em que ele está no celular.
+                - generic [ref=f1e522]:
+                  - term [ref=f1e523]: Inclui
+                  - definition [ref=f1e524]: 1 campanha por mês, até 4 anúncios, ajustes semanais e resumo mensal.
+            - generic [ref=f1e525]:
+              - generic [ref=f1e526]: a partir de
+              - strong [ref=f1e527]: R$ 500/mês
+              - generic [ref=f1e528]: + verba paga direto à Meta
+      - generic [ref=f1e529]:
+        - paragraph [ref=f1e530]: Não achou o que precisa? Me conta.
+        - link "Falar no WhatsApp (abre em nova aba)" [ref=f1e531] [cursor=pointer]:
+          - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto.
+          - text: Falar no WhatsApp
+          - generic [ref=f1e532]: (abre em nova aba)
+    - generic [ref=f1e534]:
+      - generic [ref=f1e535]:
+        - paragraph [ref=f1e536]: Sites que já entregamos
+        - heading "Projetos entregues" [level=2] [ref=f1e538]
+      - generic [ref=f1e539]:
+        - list "Projetos entregues" [ref=f1e540]:
+          - listitem [ref=f1e541]:
+            - link [ref=f1e542] [cursor=pointer]:
+              - /url: /projetos/kabum-puffs
+              - generic [ref=f1e546]:
+                - heading "Kabum Puffs" [level=3] [ref=f1e547]
+                - paragraph [ref=f1e548]: E-commerce
+                - paragraph [ref=f1e550]: Venda de pods com catálogo por marca e sabor, carrinho e opção de entrega ou retirada.
+              - generic [ref=f1e551]: Ver detalhes
+          - listitem [ref=f1e554]:
+            - link [ref=f1e555] [cursor=pointer]:
+              - /url: /projetos/goetten-store
+              - generic [ref=f1e559]:
+                - heading "Goetten Store" [level=3] [ref=f1e560]
+                - paragraph [ref=f1e561]: E-commerce
+                - paragraph [ref=f1e563]: Produtos profissionais para lash designers, organizados por coleção.
+              - generic [ref=f1e564]: Ver detalhes
+          - listitem [ref=f1e567]:
+            - link [ref=f1e568] [cursor=pointer]:
+              - /url: /projetos/studio-eliane-goetten
+              - generic [ref=f1e572]:
+                - heading "Studio Eliane Goetten" [level=3] [ref=f1e573]
+                - paragraph [ref=f1e574]: Site com agendamento
+                - paragraph [ref=f1e576]: Site de extensão de cílios em Rio do Sul, com 13 técnicas, avaliações do Google e agendamento pelo WhatsApp ou online.
+              - generic [ref=f1e577]: Ver detalhes
+          - listitem [ref=f1e580]:
+            - link "Projeto conceito Fabula E-commerce Moda feminina da loja física de Rio do Sul, com carrinho e checkout. Ver detalhes" [ref=f1e581] [cursor=pointer]:
+              - /url: /projetos/fabula
+              - generic [ref=f1e582]: Projeto conceito
+              - generic [ref=f1e586]:
+                - heading "Fabula" [level=3] [ref=f1e587]
+                - paragraph [ref=f1e588]: E-commerce
+                - paragraph [ref=f1e590]: Moda feminina da loja física de Rio do Sul, com carrinho e checkout.
+              - generic [ref=f1e591]: Ver detalhes
+          - listitem [ref=f1e594]:
+            - link "Projeto conceito Metálica 3W Site institucional Estruturas metálicas, com o galpão se montando na tela, obras entregues e avaliações. Ver detalhes" [ref=f1e595] [cursor=pointer]:
+              - /url: /projetos/metalica-3w
+              - generic [ref=f1e596]: Projeto conceito
+              - generic [ref=f1e600]:
+                - heading "Metálica 3W" [level=3] [ref=f1e601]
+                - paragraph [ref=f1e602]: Site institucional
+                - paragraph [ref=f1e604]: Estruturas metálicas, com o galpão se montando na tela, obras entregues e avaliações.
+              - generic [ref=f1e605]: Ver detalhes
+        - generic [ref=f1e608]:
+          - button "Projeto anterior" [ref=f1e609]
+          - button "Próximo projeto" [ref=f1e612]
+      - generic [ref=f1e615]:
+        - paragraph [ref=f1e616]: Precisa de algo parecido?
+        - link "Falar no WhatsApp (abre em nova aba)" [ref=f1e617] [cursor=pointer]:
+          - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto.
+          - text: Falar no WhatsApp
+          - generic [ref=f1e618]: (abre em nova aba)
+    - generic [ref=f1e620]:
+      - generic [ref=f1e621]:
+        - paragraph [ref=f1e622]: Como fazemos os sites
+        - heading "Do primeiro contato ao site no ar." [level=2] [ref=f1e624]
+      - list [ref=f1e625]:
+        - listitem [ref=f1e626]:
+          - text: "01"
+          - heading "Conversa" [level=3] [ref=f1e627]
+          - paragraph [ref=f1e628]: Entendo o seu negócio, quem é o seu cliente e o que você precisa resolver.
+        - listitem [ref=f1e629]:
+          - text: "02"
+          - heading "Prévia" [level=3] [ref=f1e630]
+          - paragraph [ref=f1e631]: Você vê uma prévia com a cara do seu negócio antes de qualquer decisão.
+        - listitem [ref=f1e632]:
+          - text: "03"
+          - heading "Ajustes" [level=3] [ref=f1e633]
+          - paragraph [ref=f1e634]: Ajustamos textos, fotos e detalhes até ficar do jeito que você quer ser visto.
+        - listitem [ref=f1e635]:
+          - text: "04"
+          - heading "No ar" [level=3] [ref=f1e636]
+          - paragraph [ref=f1e637]: O site vai ao ar e segue com manutenção mensal, a partir de R$ 80.
+    - generic [ref=f1e639]:
+      - generic [ref=f1e640]:
+        - paragraph [ref=f1e641]: dúvidas
+        - heading "Antes de fechar." [level=2] [ref=f1e643]
+      - generic [ref=f1e644]:
+        - generic [ref=f1e645]:
+          - heading [level=3] [ref=f1e646]:
+            - button "Posso testar uma ferramenta antes de pagar?" [ref=f1e647]
+          - region "Posso testar uma ferramenta antes de pagar?":
+            - paragraph [ref=f1e651]: "Sim. O Kindlein Booking tem 14 dias grátis e o Kindlein Stock, 30 dias, os dois sem cartão. O Kindlein Tickets não tem mensalidade: você só paga a taxa quando vende ingresso."
+        - generic [ref=f1e652]:
+          - heading [level=3] [ref=f1e653]:
+            - button "Preciso instalar alguma coisa?" [ref=f1e654]
+          - region "Preciso instalar alguma coisa?":
+            - paragraph [ref=f1e658]: Não. As ferramentas funcionam no navegador, no computador e no celular. Você cria a conta e já usa.
+        - generic [ref=f1e659]:
+          - heading [level=3] [ref=f1e660]:
+            - button "Vocês ajudam a configurar?" [ref=f1e661]
+          - region "Vocês ajudam a configurar?":
+            - paragraph [ref=f1e665]: Sim. Chame no WhatsApp que eu ajudo a cadastrar serviços, produtos ou o seu primeiro evento, e a tirar as dúvidas do começo.
+        - generic [ref=f1e666]:
+          - heading [level=3] [ref=f1e667]:
+            - button "E se eu precisar de algo que a ferramenta não faz?" [ref=f1e668]
+          - region "E se eu precisar de algo que a ferramenta não faz?":
+            - paragraph [ref=f1e672]: Me conte. Posso conectar ao WhatsApp, integrar com o seu site ou desenvolver um sistema sob medida para o seu negócio.
+        - generic [ref=f1e673]:
+          - heading [level=3] [ref=f1e674]:
+            - button "Preciso ter fotos boas do meu negócio?" [ref=f1e675]
+          - region "Preciso ter fotos boas do meu negócio?":
+            - paragraph [ref=f1e679]: Ajuda, mas não é obrigatório. Quando faltam fotos, usamos imagens produzidas para o seu site, com a cara do seu negócio.
+        - generic [ref=f1e680]:
+          - heading [level=3] [ref=f1e681]:
+            - button "A verba dos anúncios está no valor do tráfego pago?" [ref=f1e682]
+          - region "A verba dos anúncios está no valor do tráfego pago?":
+            - paragraph [ref=f1e686]: Não. Você paga a verba direto à Meta, no seu cartão, e decide quanto investe. O valor mensal é o trabalho de criar, acompanhar e ajustar os anúncios.
+        - generic [ref=f1e687]:
+          - heading [level=3] [ref=f1e688]:
+            - button "Vocês garantem um número de vendas?" [ref=f1e689]
+          - region "Vocês garantem um número de vendas?":
+            - paragraph [ref=f1e693]: Não, e desconfie de quem garante. O compromisso é a estrutura bem feita, o acompanhamento e um resumo claro todo mês do que aconteceu.
+        - generic [ref=f1e694]:
+          - heading [level=3] [ref=f1e695]:
+            - button "Tem custo depois que o site fica pronto?" [ref=f1e696]
+          - region "Tem custo depois que o site fica pronto?":
+            - paragraph [ref=f1e700]: Sim. A manutenção mensal, a partir de R$ 80, mantém o site no ar e cobre pequenos ajustes. O domínio (o endereço .com.br) é pago à parte.
+    - generic [ref=f1e701]:
+      - generic [ref=f1e703]:
+        - generic [ref=f1e704]:
+          - paragraph [ref=f1e705]: Contato
+          - heading "Qual ferramenta combina com o seu negócio?" [level=2] [ref=f1e707]
+          - paragraph [ref=f1e708]: Sem intermediário. Conte o que o seu negócio precisa e eu indico a ferramenta certa, ou monto algo sob medida.
+        - link "Falar no WhatsApp (abre em nova aba)" [ref=f1e709] [cursor=pointer]:
+          - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto.
+          - text: Falar no WhatsApp
+          - generic [ref=f1e710]: (abre em nova aba)
+      - generic [ref=f1e711]:
+        - generic [ref=f1e714]:
+          - generic [ref=f1e715]:
+            - term [ref=f1e716]: Contato
+            - definition [ref=f1e717]:
+              - link "(47) 98876-2959" [ref=f1e718] [cursor=pointer]:
+                - /url: https://wa.me/5547988762959?text=Ol%C3%A1!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto.
+          - generic [ref=f1e719]:
+            - term [ref=f1e720]: E-mail
+            - definition [ref=f1e721]:
+              - link "kindlein.business@gmail.com" [ref=f1e722] [cursor=pointer]:
+                - /url: mailto:kindlein.business@gmail.com
+          - generic [ref=f1e723]:
+            - term [ref=f1e724]: Onde
+            - definition [ref=f1e725]: Rio do Sul – SC, Brasil
+        - generic [ref=f1e728]:
+          - paragraph [ref=f1e729]: © 2026 Andrey Kindlein
+          - generic [ref=f1e730]:
+            - link "Instagram" [ref=f1e731] [cursor=pointer]:
+              - /url: https://www.instagram.com/kindlein.sites/
+            - link "LinkedIn" [ref=f1e736] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/andrey-c-santos/
+            - link "GitHub" [ref=f1e741] [cursor=pointer]:
+              - /url: https://github.com/Andrey-Santos
+          - link "Desenvolvido por ~/kindlein" [ref=f1e745] [cursor=pointer]:
+            - /url: https://kindlein.business
+            - text: Desenvolvido por
+            - generic [ref=f1e746]: ~/kindlein
+  - alert [ref=f1e747]

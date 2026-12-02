@@ -7,40 +7,46 @@
 web
 
 ## Users
-Donos de pequenas empresas que chegam por indicação ou redes sociais. Querem saber, em poucos segundos, se o Andrey (marca Kindlein) é confiável e entrega o que precisam, e então chamar no WhatsApp pra pedir orçamento.
+Donos de pequenas empresas (salão, barbearia, estúdio, loja, produtor de eventos) que chegam por indicação, Instagram ou anúncio. Querem saber em poucos segundos qual ferramenta resolve o problema deles e testar ou chamar no WhatsApp.
 
 ## Product Purpose
-Portfólio comercial da Kindlein, marca de Andrey Kindlein: desenvolvimento de sites institucionais, e-commerce e sistemas sob medida (estoque, financeiro, automações) pra pequenas empresas. Sucesso = visitante inicia conversa no WhatsApp (ou e-mail) pedindo orçamento.
+Portfólio comercial da Kindlein (Andrey Kindlein). O foco é vender as ferramentas prontas, não prestar serviço sob medida:
+- **Kindlein Booking**: agenda online com lista de espera e agenda pelo WhatsApp (booking.kindlein.business).
+- **Kindlein Tickets**: venda de ingressos e portaria por QR code (tickets.kindlein.business).
+- **Kindlein Stock**: estoque, caixa e site integrado (stock.kindlein.business).
+- Automações de WhatsApp sob medida.
+- Secundário: sites, landing pages, Google Meu Negócio e tráfego pago (seção "Sites e tráfego pago").
+O Kindlein Wallet (finanças) é de uso pessoal e fica fora do site.
+Sucesso = visitante cria conta de teste numa ferramenta ou chama no WhatsApp.
 
 ## Positioning
-- Experiência real de mercado como desenvolvedor em empresas de tecnologia: começou no backend (PHP, Delphi, SQL, APIs REST) e evoluiu pra full-stack moderno (React, Next.js). Não é iniciante.
-- Entrega sistemas que rodam o negócio (estoque, financeiro, automação), não só sites.
-- Atendimento direto: o cliente fala com quem escreve o código, sem intermediário.
-- Tem produtos próprios em produção (Kindlein Stock, Kindlein Wallet).
+- Sistemas que já rodam negócios reais, não projeto do zero.
+- Atendimento direto: o cliente fala com quem escreve o código.
+- Experiência de mercado como desenvolvedor (backend e full-stack). Sem nomes de empresas nem datas.
 
 ## Operating Context
-Visitante chega majoritariamente pelo celular, vindo de link compartilhado. Avalia rápido, abre um ou dois projetos ao vivo, decide se chama no WhatsApp.
+Visitante chega majoritariamente pelo celular, vindo de link compartilhado ou da bio do Instagram (`/bio`).
 
 ## Capabilities and Constraints
-- Next.js (App Router) + TypeScript + Tailwind + shadcn/ui, só front-end estático, sem backend nem CMS; conteúdo em arquivo de dados local.
-- Contato por link direto de WhatsApp e mailto; sem formulário com backend.
-- Domínio final: kindlein.business.
-- Seções: Hero, Sobre, Projetos, Serviços, Contato.
+- Next.js (App Router) + TypeScript + Tailwind v4 + shadcn/ui, só front-end estático; conteúdo em `lib/products.ts` (ferramentas), `lib/data.ts` (projetos e contato) e `lib/site-config.json` (textos de sites, tráfego, processo, dúvidas, bio).
+- Contato por link de WhatsApp (mensagem pronta por ferramenta) e mailto. Cadastro de teste vai direto ao app.
+- Métricas: eventos `whatsapp_click` (origem) e `trial_click` (ferramenta) no Vercel Analytics.
+- Home: Hero, Ferramentas, Automações, Sites e tráfego pago (Problema, Serviços com seletor, Projetos), Processo, Dúvidas, Contato.
+- `/sites` é uma página estática à parte (`public/sites.html`), com paleta própria.
 
 ## Brand Commitments
-- Nome: Kindlein (pessoa: Andrey Kindlein). Idioma: português do Brasil.
-- Paleta definida no brief (`prompt-portfolio-kindlein.md`): fundo grafite #0F1115, texto off-white #E8E6E1, accent único verde-esmeralda #10B981, superfície #1A1D23. Dark mode padrão, sem versão light.
-- Não usar preto/dourado da Fabula (identidade do cliente).
-- Evitar gradiente roxo/azul genérico, ícones clichê (foguete, lâmpada), texto de preenchimento.
-- Sobre: citar experiência de mercado sem nomes de empresas nem datas.
+- Nome: Kindlein. Idioma: português do Brasil.
+- Paleta: papel quente `#FAF7F2`, texto `#1C1917`, accent brasa `#C2410C` (`#FB7A35` nas faixas escuras). Faixas escuras (`#14110F`) usam a classe `dark`, que só troca os tokens de `globals.css`. Cada ferramenta tem a cor da própria marca só num ponto de identificação (Booking violeta, Tickets verde, Stock índigo).
+- Tipografia: Bricolage Grotesque (títulos) e DM Sans (texto).
+- Evitar gradiente roxo/azul genérico, ícones clichê, texto de preenchimento.
 
 ## Evidence on Hand
-- 7 projetos reais ao vivo: Studio Eliane Goetten (eliane-goetten.kindlein.business), Fabula (fabula-delta.vercel.app), Metálica 3W (3wsite.vercel.app), Kindlein Stock (stock.kindlein.business), Kindlein Wallet (finance.kindlein.business), Puffs (puffs.kindlein.business), Goetten Store (goetten-store.kindlein.business).
-- Screenshots reais dos projetos (existentes ou a adicionar).
-- NÃO existem depoimentos de clientes nem métricas/resultados. Não inventar.
+- Os três apps estão no ar, com planos reais: Booking R$ 39,99/mês (14 dias grátis), Stock a partir de R$ 79,90/mês no anual (30 dias grátis), Tickets sem mensalidade e 10% por ingresso pago.
+- Projetos de site entregues: Studio Eliane Goetten, Kabum Puffs, Goetten Store, Fabula e Metálica 3W (os dois últimos são conceito).
+- NÃO existem depoimentos de clientes nem métricas de resultado. Não inventar.
 
 ## Product Principles
-1. Confiança em segundos: projetos reais e experiência concreta pesam mais que adjetivos.
-2. Um caminho só: todo bloco leva ao WhatsApp.
-3. Mostrar sistemas, não só vitrines: o diferencial é software que opera o negócio.
-4. Falar como pessoa, não como agência: direto, primeira pessoa, sem jargão.
+1. Mostrar a ferramenta funcionando antes de falar de serviço.
+2. Dois caminhos por bloco: testar no app ou chamar no WhatsApp.
+3. Preço e prazo de teste sempre visíveis e iguais aos da página do app.
+4. Falar como pessoa, não como agência: direto, sem jargão.

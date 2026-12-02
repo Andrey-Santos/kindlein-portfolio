@@ -128,10 +128,10 @@ export function ZoomViewer({
       role="dialog"
       aria-modal="true"
       aria-label={`${name}: ${screen.label} ampliada`}
-      className="fixed inset-0 z-[60] flex flex-col bg-[#050507]"
+      className="fixed inset-0 z-[60] dark flex flex-col bg-background text-foreground"
     >
       <div className="flex shrink-0 items-center gap-2 border-b border-white/10 px-3 py-2 sm:gap-3 sm:px-6">
-        <span className="min-w-0 flex-1 truncate font-mono text-xs text-muted-foreground">
+        <span className="min-w-0 flex-1 truncate text-xs text-muted-foreground">
           {screen.label}
           {total > 1 && (
             <span className="ml-2 tabular-nums">
@@ -148,7 +148,7 @@ export function ZoomViewer({
             type="button"
             onClick={() => zoomTo(1)}
             aria-label="Voltar ao tamanho inteiro"
-            className="min-h-11 w-14 font-mono text-xs tabular-nums text-white transition-colors hover:text-primary"
+            className="min-h-11 w-14 text-xs tabular-nums text-white transition-colors hover:text-primary"
           >
             {Math.round(scale * 100)}%
           </button>
@@ -210,7 +210,7 @@ export function ZoomViewer({
           <button type="button" onClick={onPrev} aria-label="Tela anterior" className={iconButton}>
             <ChevronLeft className="size-5" />
           </button>
-          <span className="font-mono text-xs text-muted-foreground">toque duplo ou pinça pra zoom</span>
+          <span className="text-xs text-muted-foreground">toque duplo ou pinça pra zoom</span>
           <button type="button" onClick={onNext} aria-label="Próxima tela" className={iconButton}>
             <ChevronRight className="size-5" />
           </button>

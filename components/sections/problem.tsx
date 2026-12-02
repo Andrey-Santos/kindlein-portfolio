@@ -8,7 +8,7 @@ const { problema } = config;
 // Faixa sobre o fundo de fumaca, logo depois do Hero. Altura so pelo conteudo.
 export function Problem() {
   return (
-    <section id="problema" className="scroll-mt-16 snap-start">
+    <section id="problema" className="scroll-mt-16">
       <div className="shell grid gap-8 py-16 lg:grid-cols-12 lg:gap-x-8">
         <div className="reveal lg:col-span-5">
           <SectionEyebrow>{problema.eyebrow}</SectionEyebrow>

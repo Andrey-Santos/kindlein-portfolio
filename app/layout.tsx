@@ -1,45 +1,49 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono } from "next/font/google";
-import { SiteGlow } from "@/components/site-glow";
-import { SlideScroll } from "@/components/slide-scroll";
+import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { siteUrl } from "@/lib/site";
 import { contact } from "@/lib/data";
 import "./globals.css";
 
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
-  style: ["normal", "italic"],
 });
 
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",
+  subsets: ["latin"],
+});
 
+const title = "Kindlein — Agenda, ingressos e estoque prontos pra usar";
 const description =
-  "Andrey Kindlein desenvolve sites institucionais, e-commerce e sistemas sob medida — estoque, financeiro, automações — pra pequenas empresas.";
+  "Kindlein Booking (agenda online), Kindlein Tickets (venda de ingressos) e Kindlein Stock (estoque e caixa), mais automações de WhatsApp, sites e tráfego pago pra pequenas empresas.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Andrey Kindlein — Sites e sistemas sob medida",
+  title,
   description,
   keywords: [
-    "desenvolvimento web",
-    "sites sob medida",
-    "e-commerce",
-    "sistemas para pequenas empresas",
-    "Next.js",
-    "desenvolvedor web",
+    "agenda online",
+    "sistema de agendamento",
+    "venda de ingressos online",
+    "controle de estoque",
+    "automação de WhatsApp",
+    "sites para pequenas empresas",
+    "tráfego pago",
+    "Rio do Sul",
   ],
   openGraph: {
-    title: "Andrey Kindlein — Sites e sistemas sob medida",
+    title,
     description,
     url: siteUrl,
-    siteName: "Andrey Kindlein",
+    siteName: "Kindlein",
     locale: "pt_BR",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Andrey Kindlein — Sites e sistemas sob medida",
+    title,
     description,
   },
 };
@@ -62,22 +66,23 @@ const jsonLd = {
   },
   areaServed: "BR",
   sameAs: [contact.linkedin, contact.github],
-  knowsAbout: ["Sites institucionais", "E-commerce", "Sistemas de gestão", "Automações"],
+  knowsAbout: [
+    "Agendamento online",
+    "Venda de ingressos",
+    "Controle de estoque",
+    "Automação de WhatsApp",
+    "Sites institucionais",
+    "Tráfego pago",
+  ],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`dark ${jetbrainsMono.variable} h-full scroll-pt-16 snap-y snap-mandatory antialiased`}
+      className={`${bricolage.variable} ${dmSans.variable} h-full scroll-pt-16 scroll-smooth antialiased motion-reduce:scroll-auto`}
     >
       <body className="min-h-full flex flex-col overflow-x-hidden bg-background text-foreground">
-        <SiteGlow />
-        <SlideScroll />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none fixed inset-x-0 top-0 z-40 h-40 bg-gradient-to-b from-background/70 via-background/25 to-transparent"
-        />
         {children}
         <script
           type="application/ld+json"

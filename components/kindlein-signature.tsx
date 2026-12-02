@@ -18,7 +18,7 @@ export function KindleinSignature() {
     >
       Desenvolvido por
       <span style={{ fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace", fontWeight: 600 }}>
-        <span style={{ color: "#10B981" }}>~/</span>kindlein
+        <span style={{ color: "#fb7a35" }}>~/</span>kindlein
       </span>
     </a>
   );

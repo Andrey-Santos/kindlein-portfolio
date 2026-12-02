@@ -1,0 +1,74 @@
+import { Bell, CalendarClock, Link2, MessageCircle } from "lucide-react";
+import { SectionEyebrow } from "@/components/section-eyebrow";
+import { WhatsAppCta } from "@/components/whatsapp-cta";
+
+const itens = [
+  { Icone: MessageCircle, titulo: "Atendimento por mensagem", texto: "Marcar, consultar e remarcar horários por texto ou áudio, sem abrir sistema." },
+  { Icone: Bell, titulo: "Lembretes e confirmações", texto: "O cliente recebe o aviso no WhatsApp e confirma ou remarca pelo link." },
+  { Icone: CalendarClock, titulo: "Vaga que abriu vai pro próximo", texto: "Alguém cancelou? A fila de espera é avisada e a agenda se preenche sozinha." },
+  { Icone: Link2, titulo: "Sistemas que se falam", texto: "A venda da loja virtual baixa o estoque e entra no caixa, sem ninguém digitar." },
+];
+
+// Exemplo real do Kindlein Booking (agenda pelo WhatsApp): só desenho, sem imagem.
+function Conversa() {
+  return (
+    <figure
+      className="mx-auto w-full max-w-sm rounded-3xl border border-border bg-card p-4 shadow-2xl"
+      aria-label="Exemplo de conversa: a profissional pede para marcar um horário e o sistema confirma"
+    >
+      <div className="flex flex-col gap-2.5 text-sm leading-snug">
+        <p style={{ "--i": 0 } as React.CSSProperties} className="bubble ml-auto max-w-[80%] rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">
+          Marca o João amanhã às 15h para corte e barba.
+        </p>
+        <p style={{ "--i": 1 } as React.CSSProperties} className="bubble max-w-[85%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">
+          <strong className="block">João · Amanhã, 15h às 16h</strong>
+          Corte e barba. Posso confirmar?
+        </p>
+        <p style={{ "--i": 2 } as React.CSSProperties} className="bubble ml-auto rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">Confirmar</p>
+        <p style={{ "--i": 3 } as React.CSSProperties} className="bubble max-w-[85%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">Pronto, agendamento confirmado.</p>
+      </div>
+    </figure>
+  );
+}
+
+export function Automations() {
+  return (
+    <section id="automacoes" className="dark scroll-mt-16 bg-background text-foreground">
+      <div className="shell grid gap-12 py-16 sm:py-24 lg:grid-cols-12 lg:items-center lg:gap-x-12">
+        <div className="reveal lg:col-span-7">
+          <SectionEyebrow>Automações de WhatsApp</SectionEyebrow>
+          <h2 className="mt-4 text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl">
+            Seu WhatsApp trabalhando enquanto você atende.
+          </h2>
+          <p className="mt-4 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
+            Já usamos nas ferramentas acima. Se o seu negócio repete a mesma tarefa todo dia, eu monto
+            a automação sob medida, sob orçamento.
+          </p>
+          <ul className="mt-8 grid gap-5 sm:grid-cols-2">
+            {itens.map(({ Icone, titulo, texto }) => (
+              <li key={titulo} className="flex gap-4">
+                <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-card text-primary">
+                  <Icone aria-hidden="true" className="size-5" />
+                </span>
+                <span>
+                  <strong className="block font-heading text-lg">{titulo}</strong>
+                  <span className="text-sm leading-relaxed text-muted-foreground">{texto}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+          <WhatsAppCta
+            className="mt-10"
+            source="automacoes"
+            message="Olá! Quero uma automação de WhatsApp pro meu negócio."
+          >
+            Quero automatizar o meu
+          </WhatsAppCta>
+        </div>
+        <div className="reveal lg:col-span-5">
+          <Conversa />
+        </div>
+      </div>
+    </section>
+  );
+}

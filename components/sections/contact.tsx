@@ -1,23 +1,17 @@
+import { SectionEyebrow } from "@/components/section-eyebrow";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
 import config from "@/lib/site-config.json";
 
 export function Contact() {
   return (
-    <section
-      id="contato"
-      className="flex flex-1 scroll-mt-16 flex-col justify-center"
-    >
-      <div className="shell reveal flex flex-col items-start gap-12 py-16 md:flex-row md:items-center md:justify-between">
+    <section id="contato" className="scroll-mt-16">
+      <div className="shell reveal flex flex-col items-start gap-10 py-20 md:flex-row md:items-center md:justify-between sm:py-28">
         <div>
-          <p className="font-mono text-sm text-muted-foreground">
-            <span className="text-primary">$</span> contato
-          </p>
-          <h2 className="mt-4 font-heading text-[2.75rem] font-bold leading-[0.95] tracking-tight sm:text-7xl lg:text-8xl">
-            Me conta
-            <br />
-            seu projeto.
+          <SectionEyebrow>Contato</SectionEyebrow>
+          <h2 className="mt-4 text-balance font-heading text-5xl font-extrabold leading-[0.98] tracking-tight sm:text-7xl">
+            Qual ferramenta combina com o seu negócio?
           </h2>
-          <p className="mt-10 max-w-md text-pretty text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-8 max-w-md text-pretty text-lg leading-relaxed text-muted-foreground">
             {config.contato.apoio}
           </p>
         </div>

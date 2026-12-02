@@ -9,7 +9,7 @@ export function ProjectCard({ project }: { project: Project }) {
   return (
     <Link
       href={`/projetos/${project.slug}`}
-      className="group relative flex w-full flex-col overflow-hidden rounded-2xl border border-white/15 bg-[#0a0b0e] outline-offset-4 transition-colors hover:border-primary/50"
+      className="group relative flex w-full flex-col overflow-hidden rounded-2xl border border-white/15 bg-card outline-offset-4 transition-colors hover:border-primary/50"
     >
       <div className="relative aspect-video overflow-hidden">
         <Image
@@ -20,14 +20,14 @@ export function ProjectCard({ project }: { project: Project }) {
           className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
         />
         {project.concept && (
-          <span className="absolute right-3 top-3 z-10 rounded-full border border-white/25 bg-black/60 px-3 py-1 font-mono text-xs uppercase tracking-[0.18em] text-white backdrop-blur-sm">
+          <span className="absolute right-3 top-3 z-10 rounded-full border border-white/25 bg-black/60 px-3 py-1 text-xs uppercase tracking-[0.18em] text-white backdrop-blur-sm">
             Projeto conceito
           </span>
         )}
         {/* Dissolve a capa no fundo do card; o texto so comeca onde ja esta escuro. */}
         <div
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 h-3/5 bg-[linear-gradient(to_bottom,transparent,rgb(10_11_14/0.55)_45%,rgb(10_11_14/0.9)_75%,#0a0b0e)]"
+          className="absolute inset-x-0 bottom-0 h-3/5 bg-[linear-gradient(to_bottom,transparent,rgb(30_26_23/0.55)_45%,rgb(30_26_23/0.9)_75%,#1e1a17)]"
         />
       </div>
 
@@ -36,7 +36,7 @@ export function ProjectCard({ project }: { project: Project }) {
           <h3 className="font-heading text-2xl font-semibold tracking-tight text-white sm:text-3xl">
             {project.name}
           </h3>
-          <p className="mt-2 font-mono text-xs uppercase tracking-[0.18em] text-white/55">
+          <p className="mt-2 text-xs uppercase tracking-[0.18em] text-white/55">
             {project.kind}
             {project.own && " · produto próprio"}
           </p>
@@ -49,7 +49,7 @@ export function ProjectCard({ project }: { project: Project }) {
 
       {/* Rodape do proprio card. Parado fica neutro (a capa ja traz a cor do projeto);
           o verde da marca aparece so no hover. */}
-      <span className="relative mt-2 flex items-center justify-center gap-2 pb-4 pt-3 text-sm font-medium text-white/85 transition-colors before:absolute before:inset-0 before:bg-[radial-gradient(ellipse_70%_140%_at_50%_100%,rgb(16_185_129/0.2),transparent_70%)] before:opacity-0 before:transition-opacity group-hover:text-primary group-hover:before:opacity-100">
+      <span className="relative mt-2 flex items-center justify-center gap-2 pb-4 pt-3 text-sm font-medium text-white/85 transition-colors before:absolute before:inset-0 before:bg-[radial-gradient(ellipse_70%_140%_at_50%_100%,rgb(251_122_53/0.22),transparent_70%)] before:opacity-0 before:transition-opacity group-hover:text-primary group-hover:before:opacity-100">
         Ver detalhes
         <ArrowRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-1" />
       </span>

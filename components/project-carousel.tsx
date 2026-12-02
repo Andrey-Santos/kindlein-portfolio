@@ -19,7 +19,7 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
   };
 
   const arrow =
-    "hidden size-11 items-center justify-center rounded-full border border-white/20 bg-black/50 text-white backdrop-blur-sm transition-colors hover:border-primary/60 hover:text-primary sm:flex";
+    "hidden size-11 items-center justify-center rounded-full border border-border bg-card text-foreground transition-colors hover:border-primary hover:text-primary sm:flex";
 
   return (
     <div className="mt-12">

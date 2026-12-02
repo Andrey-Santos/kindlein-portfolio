@@ -1,207 +1,367 @@
 {
   "problema": {
-    "eyebrow": "por que",
-    "titulo": "A decisÃ£o de compra comeÃ§a no celular.",
+    "eyebrow": "Por que ter um site",
+    "titulo": "A decisão de compra começa no celular.",
     "paragrafos": [
       {
-        "texto": "Antes de ligar, o cliente pesquisa, olha as fotos, confere o horÃ¡rio e compara com quem apareceu do lado. Quem nÃ£o aparece nem entra na comparaÃ§Ã£o.",
-        "destaque": "Quem nÃ£o aparece nem entra na comparaÃ§Ã£o."
+        "texto": "Antes de ligar, o cliente pesquisa, olha as fotos, confere o horário e compara com quem apareceu do lado. Quem não aparece nem entra na comparação.",
+        "destaque": "Quem não aparece nem entra na comparação."
       },
       {
-        "texto": "E nem todo cliente procura. Tem negÃ³cio que precisa chegar atÃ© o cliente com um anÃºncio na hora certa. Cada caso pede uma ferramenta diferente.",
+        "texto": "E nem todo cliente procura. Tem negócio que precisa chegar até o cliente com um anúncio na hora certa. Cada caso pede uma ferramenta diferente.",
         "destaque": "Cada caso pede uma ferramenta diferente."
       }
     ],
-    "cta": "Descobrir o que meu negÃ³cio precisa"
+    "cta": "Descobrir o que meu negócio precisa"
   },
   "escolha": {
-    "subtitulo": "Qual Ã© o seu caso?",
+    "subtitulo": "Qual é o seu caso?",
     "linkDetalhes": "Ver os detalhes",
     "eventoOpcao": "click_escolha_",
     "eventoDetalhe": "click_servico_detalhe",
     "opcoes": [
       {
         "id": "encontrado",
-        "rotulo": "Quero que me encontrem quando procuram pelo meu serviÃ§o",
-        "titulo": "Site institucional + Google Meu NegÃ³cio",
-        "texto": "O perfil no Google coloca vocÃª no mapa de quem estÃ¡ perto. O site mostra quem vocÃª Ã©, o que faz e leva o cliente direto para o WhatsApp.",
-        "destaca": ["institucional", "google"]
+        "rotulo": "Quero que me encontrem quando procuram pelo meu serviço",
+        "titulo": "Site institucional + Google Meu Negócio",
+        "texto": "O perfil no Google coloca você no mapa de quem está perto. O site mostra quem você é, o que faz e leva o cliente direto para o WhatsApp.",
+        "destaca": [
+          "institucional",
+          "google"
+        ]
       },
       {
         "id": "divulgar",
-        "rotulo": "Quero divulgar um serviÃ§o ou uma promoÃ§Ã£o",
+        "rotulo": "Quero divulgar um serviço ou uma promoção",
         "titulo": "Landing page",
-        "texto": "Uma pÃ¡gina sÃ³, focada em um serviÃ§o ou promoÃ§Ã£o, com um botÃ£o que leva o cliente a chamar no WhatsApp ou agendar.",
-        "destaca": ["landing"]
+        "texto": "Uma página só, focada em um serviço ou promoção, com um botão que leva o cliente a chamar no WhatsApp ou agendar.",
+        "destaca": [
+          "landing"
+        ]
       },
       {
         "id": "atrair",
-        "rotulo": "Meu cliente nÃ£o me procura, preciso chegar atÃ© ele",
-        "titulo": "TrÃ¡fego pago + Landing page",
-        "texto": "O anÃºncio chega no cliente enquanto ele estÃ¡ no Instagram. A pÃ¡gina convence e leva a conversa para o WhatsApp.",
-        "destaca": ["trafego", "landing"]
+        "rotulo": "Meu cliente não me procura, preciso chegar até ele",
+        "titulo": "Tráfego pago + Landing page",
+        "texto": "O anúncio chega no cliente enquanto ele está no Instagram. A página convence e leva a conversa para o WhatsApp.",
+        "destaca": [
+          "trafego",
+          "landing"
+        ]
       },
       {
         "id": "vender",
         "rotulo": "Quero vender meus produtos pela internet",
-        "titulo": "Loja virtual ou pÃ¡gina de vendas",
-        "texto": "Muitos produtos pedem uma loja virtual, com carrinho e frete. Um produto sÃ³, como um curso, pede uma pÃ¡gina de vendas.",
-        "destaca": ["loja", "vendas"]
+        "titulo": "Loja virtual ou página de vendas",
+        "texto": "Muitos produtos pedem uma loja virtual, com carrinho e frete. Um produto só, como um curso, pede uma página de vendas.",
+        "destaca": [
+          "loja",
+          "vendas"
+        ]
       },
       {
         "id": "organizar",
         "rotulo": "Quero organizar a empresa por dentro",
-        "titulo": "Sistema sob medida + AutomaÃ§Ãµes",
-        "texto": "Um sistema feito para o jeito que a sua empresa trabalha, e automaÃ§Ãµes que tiram do seu dia o trabalho repetitivo.",
-        "destaca": ["sistema", "automacoes"]
+        "titulo": "Sistema sob medida + Automações",
+        "texto": "Um sistema feito para o jeito que a sua empresa trabalha, e automações que tiram do seu dia o trabalho repetitivo.",
+        "destaca": [
+          "sistema",
+          "automacoes"
+        ]
       }
     ]
   },
   "servicos": {
     "mostrarPrecos": true,
     "rotuloPatrocinado": "Patrocinado",
-    "intro": "Todos os sites incluem texto, design prÃ³prio, versÃ£o para celular e botÃ£o de WhatsApp.",
-    "introPrecos": "Os valores sÃ£o o ponto de partida. O preÃ§o final depende do tamanho do projeto.",
+    "intro": "Todos os sites incluem texto, design próprio, versão para celular e botão de WhatsApp.",
+    "introPrecos": "Os valores são o ponto de partida. O preço final depende do tamanho do projeto.",
     "grupos": [
       {
-        "titulo": "Sites e sistemas Â· pagamento Ãºnico",
+        "titulo": "Sites e sistemas · pagamento único",
         "itens": [
           {
             "id": "landing",
             "nome": "Landing page",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "Uma pÃ¡gina sÃ³, com um objetivo." },
-              { "rotulo": "Serve pra", "texto": "Divulgar um serviÃ§o e fazer o cliente chamar no WhatsApp ou agendar." },
-              { "rotulo": "Exemplo", "texto": "EstÃºdio de cÃ­lios, clÃ­nica de estÃ©tica, campanha de anÃºncios." }
+              {
+                "rotulo": "É",
+                "texto": "Uma página só, com um objetivo."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Divulgar um serviço e fazer o cliente chamar no WhatsApp ou agendar."
+              },
+              {
+                "rotulo": "Exemplo",
+                "texto": "Estúdio de cílios, clínica de estética, campanha de anúncios."
+              }
             ],
-            "preco": { "rotulo": "a partir de", "valor": "R$ 800" }
+            "preco": {
+              "rotulo": "a partir de",
+              "valor": "R$ 800"
+            }
           },
           {
             "id": "institucional",
             "nome": "Site institucional",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "O endereÃ§o da sua empresa na internet, com atÃ© 5 pÃ¡ginas." },
-              { "rotulo": "Serve pra", "texto": "Aparecer no Google e passar confianÃ§a antes do primeiro contato." },
-              { "rotulo": "Exemplo", "texto": "Oficina, escritÃ³rio de contabilidade, clÃ­nica, loja de bairro." }
+              {
+                "rotulo": "É",
+                "texto": "O endereço da sua empresa na internet, com até 5 páginas."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Aparecer no Google e passar confiança antes do primeiro contato."
+              },
+              {
+                "rotulo": "Exemplo",
+                "texto": "Oficina, escritório de contabilidade, clínica, loja de bairro."
+              }
             ],
-            "preco": { "rotulo": "a partir de", "valor": "R$ 1.500" }
+            "preco": {
+              "rotulo": "a partir de",
+              "valor": "R$ 1.500"
+            }
           },
           {
             "id": "vendas",
-            "nome": "PÃ¡gina de vendas",
+            "nome": "Página de vendas",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "Uma pÃ¡gina longa, feita para vender na hora, com botÃ£o de pagamento." },
-              { "rotulo": "Serve pra", "texto": "Responder todas as dÃºvidas e levar direto Ã  compra, sem conversa." },
-              { "rotulo": "Exemplo", "texto": "Curso online, mentoria, produto digital." }
+              {
+                "rotulo": "É",
+                "texto": "Uma página longa, feita para vender na hora, com botão de pagamento."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Responder todas as dúvidas e levar direto à compra, sem conversa."
+              },
+              {
+                "rotulo": "Exemplo",
+                "texto": "Curso online, mentoria, produto digital."
+              }
             ],
-            "preco": { "rotulo": "a partir de", "valor": "R$ 2.000" }
+            "preco": {
+              "rotulo": "a partir de",
+              "valor": "R$ 2.000"
+            }
           },
           {
             "id": "loja",
             "nome": "Loja virtual",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "CatÃ¡logo, carrinho, pagamento online e cÃ¡lculo de frete." },
-              { "rotulo": "Serve pra", "texto": "Vender seus produtos a qualquer hora, com opÃ§Ã£o de ligar ao controle de estoque." },
-              { "rotulo": "Exemplo", "texto": "Loja de roupas, autopeÃ§as, produtos artesanais." }
+              {
+                "rotulo": "É",
+                "texto": "Catálogo, carrinho, pagamento online e cálculo de frete."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Vender seus produtos a qualquer hora, com opção de ligar ao controle de estoque."
+              },
+              {
+                "rotulo": "Exemplo",
+                "texto": "Loja de roupas, autopeças, produtos artesanais."
+              }
             ],
-            "preco": { "rotulo": "a partir de", "valor": "R$ 3.000" }
+            "preco": {
+              "rotulo": "a partir de",
+              "valor": "R$ 3.000"
+            }
           },
           {
             "id": "sistema",
             "nome": "Sistema sob medida",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "Um programa que roda no navegador, com login. Ã‰ para trabalhar, nÃ£o para divulgar." },
-              { "rotulo": "Serve pra", "texto": "Organizar estoque, pedidos, agenda e relatÃ³rios do jeito que a sua empresa funciona." },
+              {
+                "rotulo": "É",
+                "texto": "Um programa que roda no navegador, com login. É para trabalhar, não para divulgar."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Organizar estoque, pedidos, agenda e relatórios do jeito que a sua empresa funciona."
+              },
               {
                 "rotulo": "Exemplo",
                 "texto": "O Kindlein Stock, nosso sistema de controle de estoque.",
-                "link": { "trecho": "Kindlein Stock", "href": "#projeto-kindlein-stock" }
+                "link": {
+                  "trecho": "Kindlein Stock",
+                  "href": "#stock"
+                }
               }
             ],
-            "preco": { "rotulo": "valor", "valor": "Sob orÃ§amento", "nota": "cada sistema Ã© Ãºnico" }
+            "preco": {
+              "rotulo": "valor",
+              "valor": "Sob orçamento",
+              "nota": "cada sistema é único"
+            }
           },
           {
             "id": "automacoes",
-            "nome": "AutomaÃ§Ãµes",
+            "nome": "Automações",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "IntegraÃ§Ãµes que fazem seus sistemas conversarem sozinhos." },
-              { "rotulo": "Serve pra", "texto": "Tirar do seu dia o trabalho manual e repetitivo." },
-              { "rotulo": "Exemplo", "texto": "Pedido da loja virtual que jÃ¡ baixa o estoque sozinho." }
+              {
+                "rotulo": "É",
+                "texto": "Integrações que fazem seus sistemas conversarem sozinhos."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Tirar do seu dia o trabalho manual e repetitivo."
+              },
+              {
+                "rotulo": "Exemplo",
+                "texto": "Pedido da loja virtual que já baixa o estoque sozinho."
+              }
             ],
-            "preco": { "rotulo": "valor", "valor": "Sob orÃ§amento" }
+            "preco": {
+              "rotulo": "valor",
+              "valor": "Sob orçamento"
+            }
           }
         ]
       },
       {
-        "titulo": "Aparecer e atrair Â· mensal",
+        "titulo": "Aparecer e atrair · mensal",
         "itens": [
           {
             "id": "google",
-            "nome": "Google Meu NegÃ³cio",
+            "nome": "Google Meu Negócio",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "O perfil que aparece no mapa e na busca local do Google." },
-              { "rotulo": "Serve pra", "texto": "Ser achado por quem estÃ¡ perto, com fotos, horÃ¡rio, avaliaÃ§Ãµes e rota atÃ© vocÃª." },
-              { "rotulo": "Inclui", "texto": "CriaÃ§Ã£o e otimizaÃ§Ã£o do perfil. Na gestÃ£o, 4 publicaÃ§Ãµes por mÃªs e respostas Ã s avaliaÃ§Ãµes." }
+              {
+                "rotulo": "É",
+                "texto": "O perfil que aparece no mapa e na busca local do Google."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Ser achado por quem está perto, com fotos, horário, avaliações e rota até você."
+              },
+              {
+                "rotulo": "Inclui",
+                "texto": "Criação e otimização do perfil. Na gestão, 4 publicações por mês e respostas às avaliações."
+              }
             ],
-            "preco": { "rotulo": "criaÃ§Ã£o a partir de", "valor": "R$ 300", "nota": "gestÃ£o a partir de R$ 150/mÃªs" }
+            "preco": {
+              "rotulo": "criação a partir de",
+              "valor": "R$ 300",
+              "nota": "gestão a partir de R$ 150/mês"
+            }
           },
           {
             "id": "trafego",
-            "nome": "TrÃ¡fego pago",
+            "nome": "Tráfego pago",
             "campos": [
-              { "rotulo": "Ã‰", "texto": "AnÃºncios no Instagram e no Facebook." },
-              { "rotulo": "Serve pra", "texto": "Chegar em quem ainda nÃ£o estÃ¡ te procurando, na hora em que ele estÃ¡ no celular." },
-              { "rotulo": "Inclui", "texto": "1 campanha por mÃªs, atÃ© 4 anÃºncios, ajustes semanais e resumo mensal." }
+              {
+                "rotulo": "É",
+                "texto": "Anúncios no Instagram e no Facebook."
+              },
+              {
+                "rotulo": "Serve pra",
+                "texto": "Chegar em quem ainda não está te procurando, na hora em que ele está no celular."
+              },
+              {
+                "rotulo": "Inclui",
+                "texto": "1 campanha por mês, até 4 anúncios, ajustes semanais e resumo mensal."
+              }
             ],
-            "preco": { "rotulo": "a partir de", "valor": "R$ 500/mÃªs", "nota": "+ verba paga direto Ã  Meta" }
+            "preco": {
+              "rotulo": "a partir de",
+              "valor": "R$ 500/mês",
+              "nota": "+ verba paga direto à Meta"
+            }
           }
         ]
       }
     ]
   },
   "processo": {
-    "eyebrow": "como funciona",
+    "eyebrow": "Como fazemos os sites",
     "titulo": "Do primeiro contato ao site no ar.",
     "passos": [
-      { "titulo": "Conversa", "texto": "Entendo o seu negÃ³cio, quem Ã© o seu cliente e o que vocÃª precisa resolver." },
-      { "titulo": "PrÃ©via", "texto": "VocÃª vÃª uma prÃ©via com a cara do seu negÃ³cio antes de qualquer decisÃ£o." },
-      { "titulo": "Ajustes", "texto": "Ajustamos textos, fotos e detalhes atÃ© ficar do jeito que vocÃª quer ser visto." },
-      { "titulo": "No ar", "texto": "O site vai ao ar e segue com manutenÃ§Ã£o mensal, a partir de R$ 80." }
+      {
+        "titulo": "Conversa",
+        "texto": "Entendo o seu negócio, quem é o seu cliente e o que você precisa resolver."
+      },
+      {
+        "titulo": "Prévia",
+        "texto": "Você vê uma prévia com a cara do seu negócio antes de qualquer decisão."
+      },
+      {
+        "titulo": "Ajustes",
+        "texto": "Ajustamos textos, fotos e detalhes até ficar do jeito que você quer ser visto."
+      },
+      {
+        "titulo": "No ar",
+        "texto": "O site vai ao ar e segue com manutenção mensal, a partir de R$ 80."
+      }
     ]
   },
   "faq": {
-    "eyebrow": "dÃºvidas",
+    "eyebrow": "dúvidas",
     "titulo": "Antes de fechar.",
     "itens": [
       {
-        "pergunta": "Preciso ter fotos boas do meu negÃ³cio?",
-        "resposta": "Ajuda, mas nÃ£o Ã© obrigatÃ³rio. Quando faltam fotos, usamos imagens produzidas para o seu site, com a cara do seu negÃ³cio."
+        "pergunta": "Posso testar uma ferramenta antes de pagar?",
+        "resposta": "Sim. O Kindlein Booking tem 14 dias grátis e o Kindlein Stock, 30 dias, os dois sem cartão. O Kindlein Tickets não tem mensalidade: você só paga a taxa quando vende ingresso."
       },
       {
-        "pergunta": "A verba dos anÃºncios estÃ¡ no valor do trÃ¡fego pago?",
-        "resposta": "NÃ£o. VocÃª paga a verba direto Ã  Meta, no seu cartÃ£o, e decide quanto investe. O valor mensal Ã© o trabalho de criar, acompanhar e ajustar os anÃºncios."
+        "pergunta": "Preciso instalar alguma coisa?",
+        "resposta": "Não. As ferramentas funcionam no navegador, no computador e no celular. Você cria a conta e já usa."
       },
       {
-        "pergunta": "VocÃªs garantem um nÃºmero de vendas?",
-        "resposta": "NÃ£o, e desconfie de quem garante. O compromisso Ã© a estrutura bem feita, o acompanhamento e um resumo claro todo mÃªs do que aconteceu."
+        "pergunta": "Vocês ajudam a configurar?",
+        "resposta": "Sim. Chame no WhatsApp que eu ajudo a cadastrar serviços, produtos ou o seu primeiro evento, e a tirar as dúvidas do começo."
+      },
+      {
+        "pergunta": "E se eu precisar de algo que a ferramenta não faz?",
+        "resposta": "Me conte. Posso conectar ao WhatsApp, integrar com o seu site ou desenvolver um sistema sob medida para o seu negócio."
+      },
+      {
+        "pergunta": "Preciso ter fotos boas do meu negócio?",
+        "resposta": "Ajuda, mas não é obrigatório. Quando faltam fotos, usamos imagens produzidas para o seu site, com a cara do seu negócio."
+      },
+      {
+        "pergunta": "A verba dos anúncios está no valor do tráfego pago?",
+        "resposta": "Não. Você paga a verba direto à Meta, no seu cartão, e decide quanto investe. O valor mensal é o trabalho de criar, acompanhar e ajustar os anúncios."
+      },
+      {
+        "pergunta": "Vocês garantem um número de vendas?",
+        "resposta": "Não, e desconfie de quem garante. O compromisso é a estrutura bem feita, o acompanhamento e um resumo claro todo mês do que aconteceu."
       },
       {
         "pergunta": "Tem custo depois que o site fica pronto?",
-        "resposta": "Sim. A manutenÃ§Ã£o mensal, a partir de R$ 80, mantÃ©m o site no ar e cobre pequenos ajustes. O domÃ­nio (o endereÃ§o .com.br) Ã© pago Ã  parte."
+        "resposta": "Sim. A manutenção mensal, a partir de R$ 80, mantém o site no ar e cobre pequenos ajustes. O domínio (o endereço .com.br) é pago à parte."
       }
     ]
   },
   "contato": {
-    "apoio": "Sem intermediÃ¡rio. Os valores sÃ£o o ponto de partida e cada projeto Ã© ajustado ao seu negÃ³cio. VocÃª explica o que precisa, eu desenvolvo."
+    "apoio": "Sem intermediário. Conte o que o seu negócio precisa e eu indico a ferramenta certa, ou monto algo sob medida."
   },
   "bio": {
     "titulo": "Andrey Kindlein | Links",
     "nome": "Kindlein",
-    "subtitulo": "Sites e sistemas sob medida para pequenas empresas de Rio do Sul e região. Você fala direto com quem desenvolve.",
+    "subtitulo": "Agenda online, ingressos e estoque prontos pra usar, mais automações de WhatsApp e sites. Você fala direto com quem desenvolve.",
     "cards": [
-      { "id": "whatsapp", "titulo": "Fale comigo", "texto": "Conte do seu negócio e eu digo o que faz sentido.", "botao": "Chamar no WhatsApp", "foto": "/kindlein-foto.png", "alt": "Andrey Kindlein", "posicao": "50% 20%" },
-      { "id": "escolha", "titulo": "O que meu negócio precisa?", "texto": "Escolha o seu caso e veja o tipo de site indicado.", "botao": "Descobrir", "foto": "/projects/stock-capa.webp", "alt": "Capa do sistema Kindlein Stock", "posicao": "50% 50%" }
+      {
+        "id": "whatsapp",
+        "titulo": "Fale comigo",
+        "texto": "Conte do seu negócio e eu digo o que faz sentido.",
+        "botao": "Chamar no WhatsApp",
+        "foto": "/kindlein-foto.png",
+        "alt": "Andrey Kindlein",
+        "posicao": "50% 20%"
+      },
+      {
+        "id": "ferramentas",
+        "titulo": "Conheça as ferramentas",
+        "texto": "Agenda online, venda de ingressos e controle de estoque, prontos pra testar.",
+        "botao": "Ver",
+        "foto": "/tools/booking.webp",
+        "alt": "Kindlein Booking: conversa de WhatsApp e agenda do dia",
+        "posicao": "30% 50%"
+      }
     ],
-    "fechamento": { "frase": "Me conta seu projeto.", "assinatura": "Kindlein · Rio do Sul – SC" }
+    "fechamento": {
+      "frase": "Me conta seu projeto.",
+      "assinatura": "Kindlein · Rio do Sul – SC"
+    }
   }
 }

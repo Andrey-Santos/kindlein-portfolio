@@ -2,6 +2,7 @@ import Link from "next/link";
 import { contact, whatsappHref } from "@/lib/data";
 import { LinkedinIcon } from "@/components/icons/linkedin-icon";
 import { GithubIcon } from "@/components/icons/github-icon";
+import { InstagramIcon } from "@/components/icons/instagram-icon";
 import { KindleinSignature } from "@/components/kindlein-signature";
 
 const iconLink =
@@ -55,6 +56,16 @@ export function SiteFooter() {
       <div className="shell flex flex-col items-center gap-4 py-8 text-sm text-muted-foreground sm:flex-row sm:justify-between">
         <p>© {new Date().getFullYear()} Andrey Kindlein</p>
         <div className="flex items-center gap-1">
+          <Link
+            href={contact.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+            title="Instagram"
+            className={iconLink}
+          >
+            <InstagramIcon className="size-4" />
+          </Link>
           <Link
             href={contact.linkedin}
             target="_blank"

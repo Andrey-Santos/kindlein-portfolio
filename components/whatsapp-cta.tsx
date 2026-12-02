@@ -9,16 +9,18 @@ import { cn } from "@/lib/utils";
 export function WhatsAppCta({
   children = "Falar no WhatsApp",
   featured = false,
+  variant,
   message,
   source,
   className,
 }: {
   children?: React.ReactNode;
-  /** Brilho verde + feixe animado: so no CTA final (Contato) e no da pagina de projeto. */
+  /** Brilho + feixe animado: so no CTA final (Contato) e no da pagina de projeto. */
   featured?: boolean;
+  variant?: React.ComponentProps<typeof AppButton>["variant"];
   /** Mensagem pronta especifica; sem ela usa a padrao do portfolio. */
   message?: string;
-  /** De onde veio o clique, pras metricas (ex.: "hero", "projeto:kabum-puffs"). */
+  /** De onde veio o clique, pras metricas (ex.: "hero", "ferramenta:booking"). */
   source: string;
   className?: string;
 }) {
@@ -27,12 +29,11 @@ export function WhatsAppCta({
       href={whatsappLink(message)}
       target="_blank"
       rel="noopener noreferrer"
+      variant={variant}
       onClick={() => track("whatsapp_click", { origem: source })}
       className={cn(
-        "text-sm text-foreground",
-        featured
-          ? "cta-beam border-primary/35 shadow-[0_0_40px_-8px_var(--primary)] hover:bg-card"
-          : "border-white/20 hover:border-primary/60 hover:text-primary",
+        "text-sm",
+        featured && "cta-beam shadow-[0_0_40px_-8px_var(--primary)]",
         className
       )}
     >

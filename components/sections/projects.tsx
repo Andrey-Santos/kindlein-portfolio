@@ -1,24 +1,22 @@
 import { ProjectCarousel } from "@/components/project-carousel";
+import { SectionEyebrow } from "@/components/section-eyebrow";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
 import { projects } from "@/lib/data";
 
+// Sites e lojas entregues: prova do serviço de site. Os apps próprios têm seção à parte.
+const entregues = projects.filter((p) => !p.own);
+
 export function Projects() {
   return (
-    <section
-      id="projetos"
-      // Fundo preto solido por cima da fumaca/brilho, com bordas esfumadas pra entrar e sair suave.
-      className="flex min-h-[calc(100svh-4rem)] snap-start scroll-mt-16 flex-col justify-center bg-[linear-gradient(to_bottom,transparent,#050507_10rem,#050507_calc(100%-10rem),transparent)]"
-    >
-      <div className="py-16">
+    <section id="projetos" className="dark scroll-mt-16 bg-background text-foreground">
+      <div className="py-16 sm:py-24">
         <div className="reveal shell">
-          <p className="font-mono text-sm text-muted-foreground">
-            <span className="text-primary">$</span> projetos
-          </p>
-          <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight sm:text-4xl">
+          <SectionEyebrow>Sites que já entregamos</SectionEyebrow>
+          <h2 className="mt-4 text-balance font-heading text-4xl font-bold tracking-tight sm:text-5xl">
             Projetos entregues
           </h2>
         </div>
-        <ProjectCarousel projects={projects} />
+        <ProjectCarousel projects={entregues} />
         <div className="reveal shell mt-12 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-6">
           <p className="text-foreground/80">Precisa de algo parecido?</p>
           <WhatsAppCta source="projetos" />

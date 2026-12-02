@@ -6,7 +6,7 @@ const { faq } = config;
 
 export function Faq() {
   return (
-    <section id="duvidas" className="scroll-mt-16 snap-start">
+    <section id="duvidas" className="scroll-mt-16">
       <div className="shell py-16">
         <div className="reveal">
           <SectionEyebrow>{faq.eyebrow}</SectionEyebrow>

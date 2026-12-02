@@ -122,7 +122,7 @@ export function ProjectShowcase({
             <span className="size-2.5 rounded-full bg-foreground/15" />
             <span className="size-2.5 rounded-full bg-foreground/15" />
           </span>
-          <span aria-live="polite" className="min-w-0 flex-1 truncate font-mono text-xs text-muted-foreground">
+          <span aria-live="polite" className="min-w-0 flex-1 truncate text-xs text-muted-foreground">
             {/* No celular so o nome da tela; o dominio ja aparece no link "ver ao vivo". */}
             <span className="hidden sm:inline">
               {domain} <span className="text-foreground/40">/</span>{" "}
@@ -130,7 +130,7 @@ export function ProjectShowcase({
             {screen.label}
           </span>
           {hasMany && (
-            <span className="font-mono text-xs tabular-nums text-muted-foreground">
+            <span className="text-xs tabular-nums text-muted-foreground">
               {index + 1} / {screens.length}
             </span>
           )}
@@ -139,7 +139,7 @@ export function ProjectShowcase({
             type="button"
             onClick={() => setZoomed(true)}
             aria-label={`Ampliar ${screen.label}`}
-            className="-my-2 inline-flex min-h-11 items-center gap-1.5 px-1 font-mono text-xs text-muted-foreground transition-colors hover:text-primary"
+            className="-my-2 inline-flex min-h-11 items-center gap-1.5 px-1 text-xs text-muted-foreground transition-colors hover:text-primary"
           >
             <Maximize2 className="size-3.5" />
             <span className="hidden sm:inline">ampliar</span>

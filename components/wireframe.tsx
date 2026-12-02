@@ -113,7 +113,7 @@ const bodies: Record<string, { className?: string; children: React.ReactNode }> 
       <>
         <Block className="w-2/5" />
         <div className="grid gap-1 rounded-[5px] border border-primary p-1.5">
-          <span className="font-mono text-[8px] leading-none text-primary">{config.servicos.rotuloPatrocinado}</span>
+          <span className="text-[8px] leading-none text-primary">{config.servicos.rotuloPatrocinado}</span>
           <Block className="!h-[26px]" />
           <i className={cn("block", pill)} />
         </div>

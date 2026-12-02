@@ -50,24 +50,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "Kindlein Wallet",
-    description: "Controle financeiro com contas, cartões e faturas, e app Android que lança Pix e compras pela notificação.",
-    kind: "Sistema",
-    stack: ["Next.js", "TypeScript", "PostgreSQL"],
-    url: "https://finance.kindlein.business/",
-    cover: "/projects/wallet-capa.webp",
-    own: true,
-    slug: "kindlein-wallet",
-    about:
-      "Quem toca o próprio negócio raramente sabe, com certeza, se o mês vai fechar no azul. O Kindlein Wallet junta contas bancárias, cartões, faturas e transações planejadas num só lugar e mostra o saldo previsto antes de o mês terminar — pra decidir com dado, não no aperto. O app Android lê a notificação de Pix e de cartão na hora que ela chega e já lança a transação sozinho, sem digitar nada.",
-    screens: [
-      screen("kindlein-wallet-dashboard", "Dashboard", 1920, 1306),
-      screen("kindlein-wallet-relatorio", "Relatório", 1920, 2884),
-      screen("kindlein-wallet-lancamento", "Nova transação", 1920, 959),
-      screen("kindlein-wallet-contas", "Contas bancárias", 1920, 2044),
-    ],
-  },
-  {
     name: "Kabum Puffs",
     description: "Venda de pods com catálogo por marca e sabor, carrinho e opção de entrega ou retirada.",
     kind: "E-commerce",

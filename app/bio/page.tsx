@@ -14,7 +14,7 @@ export const metadata: Metadata = { title: bio.titulo, robots: { index: false, f
 
 const href: Record<string, string> = {
   whatsapp: whatsappHref,
-  escolha: "/sites#escolha",
+  ferramentas: "/#ferramentas",
 };
 const externo = { target: "_blank", rel: "noopener noreferrer" } as const;
 const classeIcone =
@@ -30,7 +30,7 @@ const icones = [
 /** Pagina de links para a bio do Instagram. */
 export default function Bio() {
   return (
-    <main className="mx-auto min-h-svh w-full max-w-[430px] bg-background">
+    <main className="dark mx-auto min-h-svh w-full max-w-[430px] bg-background text-foreground">
       <section className="relative h-[82svh] max-h-[680px] min-h-[520px]">
         <Image
           src="/kindlein-foto.png"
@@ -43,8 +43,7 @@ export default function Bio() {
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 via-35% to-transparent" />
         <div className="absolute inset-x-0 bottom-0 px-6 pb-10 text-center">
           <h1 translate="no" className="font-heading text-3xl font-bold tracking-tight">
-            <span className="text-primary">~/</span>
-            {bio.nome}
+            {bio.nome}<span className="text-primary">.</span>
           </h1>
           <p className="mx-auto mt-3 max-w-[22rem] text-pretty text-sm leading-relaxed text-muted-foreground">
             {bio.subtitulo}
@@ -92,7 +91,7 @@ export default function Bio() {
       <div className="flex flex-col items-center px-6 pb-12 text-center">
         <p className="font-heading text-2xl font-semibold leading-snug">{bio.fechamento.frase}</p>
         <WhatsAppCta featured source="bio" className="mt-6 w-full max-w-xs justify-center" />
-        <p className="mt-6 font-mono text-xs uppercase tracking-widest text-muted-foreground">
+        <p className="mt-6 text-xs uppercase tracking-widest text-muted-foreground">
           {bio.fechamento.assinatura}
         </p>
       </div>
