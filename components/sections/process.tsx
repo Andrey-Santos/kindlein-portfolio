@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionEyebrow } from "@/components/section-eyebrow";
 import config from "@/lib/site-config.json";
 import { cn } from "@/lib/utils";
@@ -6,7 +7,9 @@ const { processo } = config;
 
 export function Process() {
   return (
-    <section id="processo" className="scroll-mt-16">
+    <section id="processo" className="dark grain relative isolate scroll-mt-16 overflow-clip bg-background text-foreground">
+      <Image src="/cenas/escala-fundo.webp" alt="" fill sizes="100vw" className="-z-20 object-cover opacity-30 " />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-background/70" />
       <div className="shell py-16">
         <div className="reveal">
           <SectionEyebrow>{processo.eyebrow}</SectionEyebrow>

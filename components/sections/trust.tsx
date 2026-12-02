@@ -20,7 +20,9 @@ const emUso = [
 
 export function Trust() {
   return (
-    <section id="quem-faz" className="scroll-mt-16 border-t border-border bg-[#efe7da]">
+    <section id="quem-faz" className="dark grain relative isolate scroll-mt-16 overflow-clip bg-background text-foreground">
+      <Image src="/cenas/contato-fundo.webp" alt="" fill sizes="100vw" className="-z-20 object-cover opacity-40 -scale-x-100" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-background/70" />
       <div className="shell grid gap-12 py-16 sm:py-24 lg:grid-cols-12 lg:items-center lg:gap-x-14">
         <div className="reveal lg:col-span-4">
           <div className="relative aspect-[4/5] overflow-clip rounded-3xl border border-border bg-card shadow-xl">

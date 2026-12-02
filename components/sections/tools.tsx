@@ -105,7 +105,7 @@ function ToolSection({ product, index }: { product: Product; index: number }) {
               width={product.image.width}
               height={product.image.height}
               sizes="(min-width: 1024px) 700px, 100vw"
-              className="rounded-3xl shadow-2xl transition-transform duration-500 ease-site hover:-translate-y-1.5 motion-reduce:transition-none"
+              className="max-sm:aspect-square max-sm:object-cover max-sm:object-[40%_50%] rounded-3xl shadow-2xl transition-transform duration-500 ease-site hover:-translate-y-1.5 motion-reduce:transition-none"
             />
           ) : (
             <DeviceFrame

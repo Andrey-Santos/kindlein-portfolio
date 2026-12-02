@@ -50,23 +50,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "Kabum Puffs",
-    description: "Venda de pods com catálogo por marca e sabor, carrinho e opção de entrega ou retirada.",
-    kind: "E-commerce",
-    stack: ["Next.js", "Tailwind CSS", "E-commerce"],
-    url: "https://puffs.kindlein.business/",
-    cover: "/projects/kabum-capa.webp",
-    slug: "kabum-puffs",
-    about:
-      "Loja de nicho precisa parecer loja de nicho, não um template genérico com produtos trocados. Construí o catálogo com filtro por marca, estoque e faixa de preço, ficha de produto com escolha de sabor e um carrinho que já resolve entrega ou retirada. O pagamento é integrado à InfinitePay e ao Asaas — tudo com a identidade visual pesada que a marca pedia, não a de uma loja qualquer.",
-    screens: [
-      screen("kabum-puffs-home", "Home", 1920, 1788),
-      screen("kabum-puffs-catalogo", "Catálogo", 1920, 1513),
-      screen("kabum-puffs-produto", "Página de produto", 1920, 3382),
-      screen("kabum-puffs-carrinho", "Carrinho", 1920, 1067),
-    ],
-  },
-  {
     name: "Goetten Store",
     description: "Produtos profissionais para lash designers, organizados por coleção.",
     kind: "E-commerce",

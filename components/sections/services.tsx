@@ -2,7 +2,7 @@ import { SectionEyebrow } from "@/components/section-eyebrow";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
 import { AppLink } from "@/components/base/app-link";
 import { ServiceChooser } from "@/components/service-chooser";
-import { Wireframe } from "@/components/wireframe";
+import Image from "next/image";
 import config from "@/lib/site-config.json";
 import { cn } from "@/lib/utils";
 
@@ -24,11 +24,10 @@ function ServiceRow({ item, destacado }: { item: Item; destacado: boolean }) {
       data-servico={item.id}
       data-destaque={destacado ? "" : undefined}
       className={cn(
-        "reveal grid scroll-mt-24 gap-5 rounded-2xl border border-border bg-card p-5 transition-colors duration-400 ease-site data-destaque:border-primary sm:p-6 md:grid-cols-[200px_minmax(0,1fr)] md:gap-x-7 motion-reduce:transition-none",
-        mostrarPrecos ? "lg:grid-cols-[200px_minmax(0,1fr)_190px]" : "lg:grid-cols-[200px_minmax(0,1fr)]"
+        "reveal grid scroll-mt-24 gap-5 rounded-2xl border border-border bg-card/80 p-5 backdrop-blur transition-colors duration-400 ease-site data-destaque:border-primary sm:p-6 md:gap-x-7 motion-reduce:transition-none",
+        mostrarPrecos ? "lg:grid-cols-[minmax(0,1fr)_190px]" : "lg:grid-cols-1"
       )}
     >
-      <Wireframe kind={item.id} className="max-w-[220px] md:max-w-none" />
       <div>
         <h3 className="font-heading text-2xl font-semibold tracking-tight">{item.nome}</h3>
         <dl className="mt-3 grid gap-3">
@@ -50,7 +49,7 @@ function ServiceRow({ item, destacado }: { item: Item; destacado: boolean }) {
         </dl>
       </div>
       {mostrarPrecos && (
-        <div className="flex flex-col gap-0.5 border-t border-dashed border-border pt-4 md:col-span-2 lg:col-span-1 lg:items-end lg:border-t-0 lg:pt-0 lg:text-right">
+        <div className="flex flex-col gap-0.5 border-t border-dashed border-border pt-4 lg:col-span-1 lg:items-end lg:border-t-0 lg:pt-0 lg:text-right">
           <small className="text-xs text-muted-foreground">{preco.rotulo}</small>
           <strong className="font-heading text-2xl font-bold tabular-nums">{preco.valor}</strong>
           {preco.nota && <span className="text-sm text-muted-foreground">{preco.nota}</span>}
@@ -65,7 +64,9 @@ export function Services() {
   const destacados = escolha.opcoes[0].destaca;
 
   return (
-    <section id="servicos" className="scroll-mt-16">
+    <section id="servicos" className="dark grain relative isolate scroll-mt-16 overflow-clip bg-background text-foreground">
+      <Image src="/cenas/contato-fundo.webp" alt="" fill sizes="100vw" className="-z-20 object-cover opacity-30 " />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-background/70" />
       <div className="shell py-16">
         <div className="reveal">
           <SectionEyebrow>Sites, landing pages e tráfego pago</SectionEyebrow>

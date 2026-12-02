@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { AppLink } from "@/components/base/app-link";
 import { SectionEyebrow } from "@/components/section-eyebrow";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
@@ -8,8 +9,10 @@ const { problema } = config;
 // Faixa sobre o fundo de fumaca, logo depois do Hero. Altura so pelo conteudo.
 export function Problem() {
   return (
-    <section id="problema" className="scroll-mt-16">
-      <div className="shell grid gap-8 py-16 lg:grid-cols-12 lg:gap-x-8">
+    <section id="problema" className="dark grain relative isolate scroll-mt-16 overflow-clip bg-background text-foreground">
+      <Image src="/cenas/escala-fundo.webp" alt="" fill sizes="100vw" className="-z-20 object-cover opacity-40 -scale-x-100" />
+      <div aria-hidden="true" className="absolute inset-0 -z-10 bg-background/70" />
+      <div className="shell grid gap-8 py-20 sm:py-28 lg:grid-cols-12 lg:gap-x-8">
         <div className="reveal lg:col-span-5">
           <SectionEyebrow>{problema.eyebrow}</SectionEyebrow>
           <h2 className="mt-4 text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl">

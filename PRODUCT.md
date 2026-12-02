@@ -42,7 +42,7 @@ Visitante chega majoritariamente pelo celular, vindo de link compartilhado ou da
 
 ## Evidence on Hand
 - Os três apps estão no ar, com planos reais: Booking R$ 39,99/mês (14 dias grátis), Stock a partir de R$ 79,90/mês no anual (30 dias grátis), Tickets sem mensalidade e 10% por ingresso pago.
-- Projetos de site entregues: Studio Eliane Goetten, Kabum Puffs, Goetten Store, Fabula e Metálica 3W (os dois últimos são conceito).
+- Projetos de site entregues: Studio Eliane Goetten, Goetten Store, Fabula e Metálica 3W (os dois últimos são conceito).
 - NÃO existem depoimentos de clientes nem métricas de resultado. Não inventar.
 
 ## Product Principles
