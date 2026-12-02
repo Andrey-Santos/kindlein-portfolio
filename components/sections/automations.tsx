@@ -4,31 +4,35 @@ import { SectionEyebrow } from "@/components/section-eyebrow";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
 
 const itens = [
-  { Icone: MessageCircle, titulo: "Atendimento por mensagem", texto: "Marcar, consultar e remarcar horários por texto ou áudio, sem abrir sistema." },
+  { Icone: MessageCircle, titulo: "Responde na hora", texto: "A cliente pergunta o horário no WhatsApp e recebe resposta e confirmação sem você parar o atendimento." },
   { Icone: Bell, titulo: "Lembretes e confirmações", texto: "O cliente recebe o aviso no WhatsApp e confirma ou remarca pelo link." },
   { Icone: CalendarClock, titulo: "Vaga que abriu vai pro próximo", texto: "Alguém cancelou? A fila de espera é avisada e a agenda se preenche sozinha." },
   { Icone: Link2, titulo: "Sistemas que se falam", texto: "A venda da loja virtual baixa o estoque e entra no caixa, sem ninguém digitar." },
 ];
 
-// Exemplo real do Kindlein Booking (agenda pelo WhatsApp): só desenho, sem imagem.
+// A cliente escreve e o WhatsApp responde sozinho, enquanto o profissional atende.
 function Conversa() {
   return (
     <figure
       className="mx-auto w-full max-w-sm rounded-3xl border border-border bg-card p-4 shadow-2xl"
-      aria-label="Exemplo de conversa: a profissional pede para marcar um horário e o sistema confirma"
+      aria-label="Exemplo de conversa: a cliente pergunta por um horário e o WhatsApp responde e confirma sozinho"
     >
       <div className="flex flex-col gap-2.5 text-sm leading-snug">
-        <p style={{ "--i": 0 } as React.CSSProperties} className="bubble ml-auto max-w-[80%] rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">
-          Marca o João amanhã às 15h para corte e barba.
+        <p style={{ "--i": 0 } as React.CSSProperties} className="bubble max-w-[80%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">
+          Oi! Tem horário amanhã de tarde?
         </p>
-        <p style={{ "--i": 1 } as React.CSSProperties} className="bubble max-w-[85%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">
-          <strong className="block">João · Amanhã, 15h às 16h</strong>
-          Corte e barba. Posso confirmar?
+        <p style={{ "--i": 1 } as React.CSSProperties} className="bubble ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">
+          <strong className="block">Tenho 15h ou 17h.</strong>
+          Qual você prefere?
         </p>
-        <p style={{ "--i": 2 } as React.CSSProperties} className="bubble ml-auto rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">Confirmar</p>
-        <p style={{ "--i": 3 } as React.CSSProperties} className="bubble max-w-[85%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">Pronto, agendamento confirmado.</p>
+        <p style={{ "--i": 2 } as React.CSSProperties} className="bubble max-w-[60%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">15h, por favor.</p>
+        <p style={{ "--i": 3 } as React.CSSProperties} className="bubble ml-auto max-w-[85%] rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">
+          Confirmado para amanhã às 15h. Eu te lembro antes.
+        </p>
       </div>
-      <figcaption className="mt-4 text-center text-xs text-muted-foreground">Exemplo ilustrativo</figcaption>
+      <figcaption className="mt-4 text-center text-xs text-muted-foreground">
+        Resposta automática, enquanto você atende. Exemplo ilustrativo.
+      </figcaption>
     </figure>
   );
 }

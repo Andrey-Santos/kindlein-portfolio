@@ -8,6 +8,8 @@ export type Product = {
   /** Preço real, como está na página de planos do próprio app. */
   price: string;
   image: { src: string; alt: string; width: number; height: number };
+  /** Arte de apresentação que já traz os aparelhos: aparece sem a moldura de dispositivo. */
+  art?: boolean;
   /** Domínio mostrado na moldura de navegador (só em telas reais do app). */
   browser?: string;
   /** Cena cinematográfica da faixa de abertura da seção (public/cenas). */
@@ -65,12 +67,12 @@ export const products: Product[] = [
     ],
     price: "Sem mensalidade · 10% por ingresso pago",
     image: {
-      src: "/tools/tickets-eventos.webp",
-      alt: "Página inicial do Kindlein Tickets com eventos e categorias",
-      width: 1234,
-      height: 500,
+      src: "/tools/tickets-arte.webp",
+      alt: "Kindlein Tickets no celular, com a lista de eventos, e no tablet, com o painel de vendas e os lotes de ingressos",
+      width: 1672,
+      height: 941,
     },
-    browser: "tickets.kindlein.business",
+    art: true,
     brand: "#10b981",
     siteUrl: "https://tickets.kindlein.business/",
     trialUrl: "https://tickets.kindlein.business/para-produtores",
@@ -91,12 +93,12 @@ export const products: Product[] = [
     ],
     price: "A partir de R$ 79,90/mês no plano anual · 30 dias grátis",
     image: {
-      src: "/tools/stock-painel.webp",
-      alt: "Painel do Kindlein Stock com indicadores de estoque, produtos em falta e central de gestão",
-      width: 1232,
-      height: 575,
+      src: "/tools/stock-arte.webp",
+      alt: "Kindlein Stock no celular, na tela de venda de balcão, e no tablet, com o painel de estoque e as vendas da semana",
+      width: 1672,
+      height: 941,
     },
-    browser: "stock.kindlein.business",
+    art: true,
     brand: "#4f46e5",
     siteUrl: "https://stock.kindlein.business/",
     casePath: "/projetos/kindlein-stock",

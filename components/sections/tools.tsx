@@ -98,11 +98,22 @@ function ToolSection({ product, index }: { product: Product; index: number }) {
             className="absolute inset-x-8 inset-y-10 -z-10 rounded-full opacity-40 blur-3xl"
             style={{ background: product.brand }}
           />
-          <DeviceFrame
-            image={product.image}
-            browser={product.browser}
-            className="transition-transform duration-500 ease-site hover:-translate-y-1.5 motion-reduce:transition-none"
-          />
+          {product.art ? (
+            <Image
+              src={product.image.src}
+              alt={product.image.alt}
+              width={product.image.width}
+              height={product.image.height}
+              sizes="(min-width: 1024px) 700px, 100vw"
+              className="rounded-3xl shadow-2xl transition-transform duration-500 ease-site hover:-translate-y-1.5 motion-reduce:transition-none"
+            />
+          ) : (
+            <DeviceFrame
+              image={product.image}
+              browser={product.browser}
+              className="transition-transform duration-500 ease-site hover:-translate-y-1.5 motion-reduce:transition-none"
+            />
+          )}
         </div>
       </div>
     </section>
