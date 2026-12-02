@@ -318,20 +318,6 @@
   }
 }
 
-@keyframes faixa {
-  to {
-    transform: translateX(-50%);
-  }
-}
-.faixa {
-  animation: faixa 40s linear infinite;
-}
-@media (prefers-reduced-motion: reduce) {
-  .faixa {
-    animation: none;
-  }
-}
-
 /* Barra de progresso da leitura no topo da página. */
 @keyframes progresso {
   to {

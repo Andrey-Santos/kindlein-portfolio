@@ -4,7 +4,6 @@ import { Hero } from "@/components/sections/hero";
 import { CursorGlow } from "@/components/motion/cursor-glow";
 import { SmoothScroll } from "@/components/motion/smooth-scroll";
 import { Palco } from "@/components/sections/palco";
-import { Faixa } from "@/components/sections/faixa";
 import { Tools } from "@/components/sections/tools";
 import { Escala } from "@/components/sections/escala";
 import { Trust } from "@/components/sections/trust";
@@ -29,7 +28,6 @@ export default function Home() {
           <Palco />
           <Tools />
         </div>
-        <Faixa />
         <Escala />
         <Trust />
         <Automations />
