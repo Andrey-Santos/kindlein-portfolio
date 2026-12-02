@@ -3,7 +3,6 @@ import { SiteFooter } from "@/components/site-footer";
 import { Hero } from "@/components/sections/hero";
 import { CursorGlow } from "@/components/motion/cursor-glow";
 import { SmoothScroll } from "@/components/motion/smooth-scroll";
-import { Palco } from "@/components/sections/palco";
 import { Tools } from "@/components/sections/tools";
 import { Escala } from "@/components/sections/escala";
 import { Trust } from "@/components/sections/trust";
@@ -24,10 +23,7 @@ export default function Home() {
       <SiteHeader />
       <main className="flex-1">
         <Hero />
-        <div id="ferramentas" className="scroll-mt-16">
-          <Palco />
-          <Tools />
-        </div>
+        <Tools />
         <Escala />
         <Trust />
         <Automations />

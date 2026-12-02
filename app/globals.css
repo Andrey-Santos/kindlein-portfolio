@@ -37,7 +37,7 @@
 
 /* Papel quente + brasa. Faixas escuras da pagina usam a classe "dark", que so
    troca estes tokens: todo componente semantico (bg-card, text-primary...) acompanha. */
-:root {
+:root, .light {
   --background: #faf7f2;
   --foreground: #1c1917;
   --card: #ffffff;

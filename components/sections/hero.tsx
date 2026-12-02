@@ -13,34 +13,32 @@ const garantias = [
 export function Hero() {
   return (
     <section id="top" className="dark grain relative isolate overflow-clip bg-background text-foreground">
-      {/* Cena de abertura: versão vertical no celular (aparelhos em cima, texto embaixo) e horizontal no desktop. */}
-      <picture>
-        <source media="(min-width: 640px)" srcSet="/cenas/hero-cena-desktop.webp" />
-        <img
-          src="/cenas/hero-cena-mobile.webp"
-          alt=""
-          fetchPriority="high"
-          className="absolute inset-x-0 top-0 -z-20 h-auto w-full sm:inset-0 sm:size-full sm:object-cover sm:object-right kenburns"
-        />
-      </picture>
+      {/* Cena de abertura: objetos reais do negócio (calendário, pulseira de ingresso, etiquetas). */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src="/cenas/hero-objetos.webp"
+        alt=""
+        fetchPriority="high"
+        className="absolute inset-x-0 top-0 -z-20 h-[320px] w-full object-cover object-[78%_center] sm:inset-0 sm:h-full sm:object-right kenburns"
+      />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-background via-background/75 via-45% to-transparent sm:bg-gradient-to-r sm:via-background/45 sm:via-30% sm:to-transparent"
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-background via-background/80 via-40% to-transparent sm:bg-gradient-to-r sm:via-background/30 sm:via-30% sm:to-transparent"
       />
 
-      <div className="shell relative flex items-end pb-12 pt-[290px] sm:min-h-[760px] sm:items-center sm:py-24">
+      <div className="shell relative flex items-end pb-12 pt-[300px] sm:min-h-[760px] sm:items-center sm:py-24">
         <div className="max-w-xl">
           <div className="animate-fade-in">
             <SectionEyebrow>
-              Sistemas prontos<span className="hidden sm:inline"> para o seu negócio</span>
+              Sistemas prontos<span className="hidden sm:inline">para o seu negócio</span>
             </SectionEyebrow>
           </div>
           <h1 className="animate-fade-in animation-delay-1 mt-5 text-balance font-heading text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
-            Seu negócio organizado <span className="text-primary">desde o primeiro dia.</span>
+            Agenda, ingressos <span className="text-primary">e estoque.</span>
           </h1>
           <p className="animate-fade-in animation-delay-2 mt-6 max-w-md text-pretty text-lg leading-relaxed text-muted-foreground">
-            Agenda online, venda de ingressos e controle de estoque, prontos pra usar. Teste de graça, sem
-            cartão.
+            Três sistemas prontos pra usar, com o seu negócio organizado desde o primeiro dia. Teste de graça,
+            sem cartão.
           </p>
           <div className="animate-fade-in animation-delay-3 mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <WhatsAppCta source="hero" message="Olá! Quero saber qual ferramenta Kindlein serve pro meu negócio.">
