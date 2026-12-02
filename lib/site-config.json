@@ -307,6 +307,14 @@
         "resposta": "Não. As ferramentas funcionam no navegador, no computador e no celular. Você cria a conta e já usa."
       },
       {
+        "pergunta": "Posso cancelar quando quiser?",
+        "resposta": "No Kindlein Booking e no Kindlein Stock, sim: sem fidelidade e sem multa. O Kindlein Tickets não tem mensalidade, então não há o que cancelar."
+      },
+      {
+        "pergunta": "Quem me atende se eu tiver um problema?",
+        "resposta": "Eu, direto pelo WhatsApp. Quem desenvolve os sistemas é quem atende, sem intermediário e sem fila de chamado."
+      },
+      {
         "pergunta": "Vocês ajudam a configurar?",
         "resposta": "Sim. Chame no WhatsApp que eu ajudo a cadastrar serviços, produtos ou o seu primeiro evento, e a tirar as dúvidas do começo."
       },

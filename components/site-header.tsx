@@ -4,6 +4,7 @@ import { WhatsAppCta } from "@/components/whatsapp-cta";
 const navItems = [
   { href: "/#ferramentas", label: "Ferramentas" },
   { href: "/#automacoes", label: "Automações" },
+  { href: "/#quem-faz", label: "Quem faz" },
   { href: "/#servicos", label: "Sites e anúncios" },
   { href: "/#duvidas", label: "Dúvidas" },
 ];

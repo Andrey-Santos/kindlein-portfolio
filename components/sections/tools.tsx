@@ -1,3 +1,4 @@
+import { AppLink } from "@/components/base/app-link";
 import { DeviceFrame } from "@/components/base/device-frame";
 import { SectionEyebrow } from "@/components/section-eyebrow";
 import { TrialCta } from "@/components/trial-cta";
@@ -60,6 +61,16 @@ function ToolSection({ product, index }: { product: Product; index: number }) {
               Quero contratar
             </WhatsAppCta>
           </div>
+          <p className="mt-5 flex flex-wrap gap-x-6 gap-y-1 text-sm">
+            <AppLink href={product.siteUrl} target="_blank" rel="noopener noreferrer" className="py-2">
+              Ver o {product.name.replace("Kindlein ", "")} no ar
+            </AppLink>
+            {product.casePath && (
+              <AppLink href={product.casePath} className="py-2">
+                Ver mais telas
+              </AppLink>
+            )}
+          </p>
         </div>
         <div className={cn("reveal relative isolate lg:col-span-7", flip ? "lg:order-1 lg:col-start-1" : "lg:col-start-6")}>
           <div

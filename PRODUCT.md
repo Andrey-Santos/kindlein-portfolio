@@ -50,3 +50,12 @@ Visitante chega majoritariamente pelo celular, vindo de link compartilhado ou da
 2. Dois caminhos por bloco: testar no app ou chamar no WhatsApp.
 3. Preço e prazo de teste sempre visíveis e iguais aos da página do app.
 4. Falar como pessoa, não como agência: direto, sem jargão.
+
+## Críticas de confiança (2026-12-02)
+Avaliação como cliente que não conhece a Kindlein: a home ainda não passa confiança suficiente.
+- Falta rosto e história de quem desenvolve (a seção Sobre saiu no redesign).
+- "Rodam negócios reais" sem nome nem link que prove.
+- Telas dos apps pequenas e hero com ilustração de IA, que parece banco de imagem.
+- Sem resposta pra suporte, cancelamento e quem atende se der problema.
+- Sinais de amadorismo: e-mail @gmail.com e sem identidade da empresa (CNPJ, endereço).
+Pendências que dependem do Andrey: confirmar quem usa o Booking (nome publicável), e-mail com domínio próprio, CNPJ, depoimentos e prints atuais dos apps.

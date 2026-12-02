@@ -14,6 +14,10 @@ export type Product = {
   heroImage?: Product["image"];
   /** Cor da marca do app, só no selo do card. */
   brand: string;
+  /** Site público do app, pra ver funcionando sem criar conta. */
+  siteUrl: string;
+  /** Página com mais telas do app neste portfólio, quando existe. */
+  casePath?: string;
   /** Cadastro/teste no próprio app. */
   trialUrl: string;
   trialLabel: string;
@@ -48,6 +52,7 @@ export const products: Product[] = [
       height: 941,
     },
     brand: "#7c3aed",
+    siteUrl: "https://booking.kindlein.business/",
     trialUrl: "https://booking.kindlein.business/cadastro",
     trialLabel: "Testar 14 dias grátis",
     whatsappMessage: "Olá! Quero contratar o Kindlein Booking (agenda online).",
@@ -72,6 +77,7 @@ export const products: Product[] = [
     },
     browser: "tickets.kindlein.business",
     brand: "#10b981",
+    siteUrl: "https://tickets.kindlein.business/",
     trialUrl: "https://tickets.kindlein.business/para-produtores",
     trialLabel: "Criar meu evento",
     whatsappMessage: "Olá! Quero vender os ingressos do meu evento no Kindlein Tickets.",
@@ -96,6 +102,8 @@ export const products: Product[] = [
     },
     browser: "stock.kindlein.business",
     brand: "#4f46e5",
+    siteUrl: "https://stock.kindlein.business/",
+    casePath: "/projetos/kindlein-stock",
     trialUrl: "https://stock.kindlein.business/sign-up",
     trialLabel: "Testar 30 dias grátis",
     whatsappMessage: "Olá! Quero contratar o Kindlein Stock (estoque e caixa).",
