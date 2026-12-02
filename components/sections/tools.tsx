@@ -17,7 +17,7 @@ function ToolSection({ product, index }: { product: Product; index: number }) {
       className="dark relative isolate scroll-mt-16 overflow-clip bg-background text-foreground"
     >
       {index === 0 && (
-        <div id="ferramentas" className="shell reveal scroll-mt-20 pb-12 pt-16 sm:pb-16 sm:pt-24">
+        <div className="shell reveal pb-12 pt-16 sm:pb-16 sm:pt-24 lg:hidden">
           <SectionEyebrow>Ferramentas</SectionEyebrow>
           <h2 className="mt-4 max-w-3xl text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl">
             Três sistemas que eu uso e mantenho todos os dias.

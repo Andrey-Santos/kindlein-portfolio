@@ -317,3 +317,34 @@
     }
   }
 }
+
+@keyframes faixa {
+  to {
+    transform: translateX(-50%);
+  }
+}
+.faixa {
+  animation: faixa 40s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faixa {
+    animation: none;
+  }
+}
+
+/* Barra de progresso da leitura no topo da página. */
+@keyframes progresso {
+  to {
+    transform: scaleX(1);
+  }
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .progresso {
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: progresso linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
