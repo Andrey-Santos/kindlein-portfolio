@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { AppLink } from "@/components/base/app-link";
 import { DeviceFrame } from "@/components/base/device-frame";
 import { SectionEyebrow } from "@/components/section-eyebrow";
@@ -6,41 +7,60 @@ import { WhatsAppCta } from "@/components/whatsapp-cta";
 import { products, type Product } from "@/lib/products";
 import { cn } from "@/lib/utils";
 
-// Cada ferramenta é uma faixa inteira, alternando claro e escuro, com a cor da marca
-// do app no brilho atrás da tela e nos detalhes.
+// Cada ferramenta abre com uma cena de tela cheia (luz da marca do app) e, logo abaixo,
+// os pontos, o preço e a tela real do sistema. A ordem esquerda/direita alterna.
 function ToolSection({ product, index }: { product: Product; index: number }) {
-  const dark = index % 2 === 1;
   const flip = index % 2 === 1;
   return (
     <section
       id={product.id}
-      className={cn("relative scroll-mt-16 overflow-hidden bg-background text-foreground", dark && "dark")}
+      className="dark relative isolate scroll-mt-16 overflow-hidden bg-background text-foreground"
     >
-      <div className="shell grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-12 lg:gap-x-14">
-        {index === 0 && (
-          <div id="ferramentas" className="reveal max-w-3xl scroll-mt-20 lg:col-span-12 lg:mb-8">
-            <SectionEyebrow>Ferramentas</SectionEyebrow>
-            <h2 className="mt-4 text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl">
-              Três sistemas que eu uso e mantenho todos os dias.
-            </h2>
-            <p className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground">
-              Já estão no ar. Você cria a conta, cadastra o seu negócio e usa. Se preferir, eu configuro junto.
-            </p>
-          </div>
-        )}
-        <div className={cn("reveal lg:col-span-5", flip ? "lg:order-2 lg:col-start-8" : "lg:col-start-1")}>
+      {index === 0 && (
+        <div id="ferramentas" className="shell reveal scroll-mt-20 pb-12 pt-16 sm:pb-16 sm:pt-24">
+          <SectionEyebrow>Ferramentas</SectionEyebrow>
+          <h2 className="mt-4 max-w-3xl text-balance font-heading text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl">
+            Três sistemas que eu uso e mantenho todos os dias.
+          </h2>
+          <p className="mt-5 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
+            Já estão no ar. Você cria a conta, cadastra o seu negócio e usa. Se preferir, eu configuro junto.
+          </p>
+        </div>
+      )}
+
+      <div className="relative min-h-[380px] sm:min-h-[520px]">
+        <Image
+          src={product.scene}
+          alt=""
+          fill
+          sizes="100vw"
+          className="-z-20 object-cover object-[78%_center] sm:object-right"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-background via-background/70 to-background/10 sm:via-background/40 sm:to-transparent"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0 -z-10 h-1/2 bg-gradient-to-t from-background to-transparent"
+        />
+        <div className="shell reveal flex min-h-[380px] flex-col justify-end pb-12 sm:min-h-[520px] sm:justify-center sm:pb-0">
           <p
-            className="inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 text-sm font-semibold"
-            style={{ background: `color-mix(in oklab, ${product.brand} 16%, transparent)` }}
+            className="inline-flex w-fit items-center gap-2 rounded-full border border-border bg-background/50 px-3.5 py-1.5 text-sm font-semibold backdrop-blur-sm"
           >
             <span aria-hidden="true" className="size-2.5 rounded-full" style={{ background: product.brand }} />
             {product.name}
           </p>
-          <h3 className="mt-5 text-balance font-heading text-3xl font-bold leading-[1.08] tracking-tight sm:text-4xl">
+          <h3 className="mt-5 max-w-xl text-balance font-heading text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-6xl">
             {product.headline}
           </h3>
-          <p className="mt-3 text-muted-foreground">Para: {product.forWho.toLowerCase()}.</p>
-          <ul className="mt-6 grid gap-3">
+          <p className="mt-4 max-w-md text-lg text-muted-foreground">Para: {product.forWho.toLowerCase()}.</p>
+        </div>
+      </div>
+
+      <div className="shell grid items-center gap-10 pb-16 pt-10 sm:pb-24 lg:grid-cols-12 lg:gap-x-14">
+        <div className={cn("reveal lg:col-span-5", flip ? "lg:order-2 lg:col-start-8" : "lg:col-start-1")}>
+          <ul className="grid gap-3">
             {product.points.map((point) => (
               <li key={point} className="flex gap-3 leading-relaxed">
                 <span
@@ -75,10 +95,7 @@ function ToolSection({ product, index }: { product: Product; index: number }) {
         <div className={cn("reveal relative isolate lg:col-span-7", flip ? "lg:order-1 lg:col-start-1" : "lg:col-start-6")}>
           <div
             aria-hidden="true"
-            className={cn(
-              "absolute inset-x-8 inset-y-10 -z-10 rounded-full blur-3xl",
-              dark ? "opacity-40" : "opacity-25"
-            )}
+            className="absolute inset-x-8 inset-y-10 -z-10 rounded-full opacity-40 blur-3xl"
             style={{ background: product.brand }}
           />
           <DeviceFrame

@@ -2,6 +2,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Hero } from "@/components/sections/hero";
 import { Tools } from "@/components/sections/tools";
+import { Escala } from "@/components/sections/escala";
 import { Trust } from "@/components/sections/trust";
 import { Automations } from "@/components/sections/automations";
 import { Problem } from "@/components/sections/problem";
@@ -18,6 +19,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <Tools />
+        <Escala />
         <Trust />
         <Automations />
         {/* Sites, landing pages e tráfego pago: serviço complementar, depois das ferramentas. */}

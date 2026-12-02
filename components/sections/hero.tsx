@@ -1,7 +1,7 @@
 import { ArrowRight } from "lucide-react";
-import { HeroShowcase } from "@/components/hero-showcase";
 import { SectionEyebrow } from "@/components/section-eyebrow";
 import { WhatsAppCta } from "@/components/whatsapp-cta";
+import { products } from "@/lib/products";
 
 const garantias = [
   { destaque: "14 dias", texto: "grátis no Booking" },
@@ -12,20 +12,33 @@ const garantias = [
 
 export function Hero() {
   return (
-    <section id="top" className="dark grain relative overflow-hidden bg-background text-foreground">
+    <section id="top" className="dark grain relative isolate overflow-hidden bg-background text-foreground">
+      {/* Cena de abertura: versão vertical no celular (aparelhos em cima, texto embaixo) e horizontal no desktop. */}
+      <picture>
+        <source media="(min-width: 640px)" srcSet="/cenas/hero-cena-desktop.webp" />
+        <img
+          src="/cenas/hero-cena-mobile.webp"
+          alt=""
+          fetchPriority="high"
+          className="absolute inset-x-0 top-0 -z-20 h-auto w-full sm:inset-0 sm:size-full sm:object-cover sm:object-right"
+        />
+      </picture>
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -left-40 -top-40 size-[34rem] rounded-full bg-primary opacity-[0.12] blur-3xl"
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-background via-background/75 via-45% to-transparent sm:bg-gradient-to-r sm:via-background/45 sm:via-30% sm:to-transparent"
       />
-      <div className="shell relative grid gap-14 py-14 sm:py-20 lg:grid-cols-12 lg:items-center lg:gap-x-12 lg:py-24">
-        <div className="animate-fade-in lg:col-span-5">
-          <SectionEyebrow>Sistemas prontos</SectionEyebrow>
-          <h1 className="mt-5 text-balance font-heading text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-6xl">
-            Agenda, ingressos e estoque, <span className="text-primary">prontos pra usar.</span>
+
+      <div className="shell relative flex items-end pb-12 pt-[290px] sm:min-h-[760px] sm:items-center sm:py-24">
+        <div className="animate-fade-in max-w-xl">
+          <SectionEyebrow>
+            Sistemas prontos<span className="hidden sm:inline"> para o seu negócio</span>
+          </SectionEyebrow>
+          <h1 className="mt-5 text-balance font-heading text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-6xl lg:text-7xl">
+            Seu negócio organizado <span className="text-primary">desde o primeiro dia.</span>
           </h1>
           <p className="mt-6 max-w-md text-pretty text-lg leading-relaxed text-muted-foreground">
-            Sistemas que já rodam negócios reais. Teste de graça, sem cartão, ou me chama no WhatsApp
-            que eu configuro com você.
+            Agenda online, venda de ingressos e controle de estoque, prontos pra usar. Teste de graça, sem
+            cartão.
           </p>
           <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
             <WhatsAppCta source="hero" message="Olá! Quero saber qual ferramenta Kindlein serve pro meu negócio.">
@@ -39,13 +52,20 @@ export function Hero() {
               <ArrowRight aria-hidden="true" className="size-4" />
             </a>
           </div>
-        </div>
-        <div className="animate-fade-in animation-delay-2 lg:col-span-7">
-          <HeroShowcase />
+          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-1 text-sm">
+            {products.map((p) => (
+              <li key={p.id}>
+                <a href={`#${p.id}`} className="inline-flex min-h-11 items-center gap-2 hover:text-primary">
+                  <span aria-hidden="true" className="size-2.5 rounded-full" style={{ background: p.brand }} />
+                  {p.name}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
 
-      <div className="relative border-t border-border">
+      <div className="relative border-t border-border bg-background/60 backdrop-blur-sm">
         <ul className="shell grid grid-cols-2 gap-x-6 gap-y-5 py-6 lg:grid-cols-4">
           {garantias.map((g) => (
             <li key={g.destaque} className="text-sm leading-snug text-muted-foreground">

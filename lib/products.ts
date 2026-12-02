@@ -10,8 +10,8 @@ export type Product = {
   image: { src: string; alt: string; width: number; height: number };
   /** Domínio mostrado na moldura de navegador (só em telas reais do app). */
   browser?: string;
-  /** Arte própria do hero, quando a tela da seção é outra. */
-  heroImage?: Product["image"];
+  /** Cena cinematográfica da faixa de abertura da seção (public/cenas). */
+  scene: string;
   /** Cor da marca do app, só no selo do card. */
   brand: string;
   /** Site público do app, pra ver funcionando sem criar conta. */
@@ -28,6 +28,7 @@ export type Product = {
 export const products: Product[] = [
   {
     id: "booking",
+    scene: "/cenas/booking-cena.webp",
     name: "Kindlein Booking",
     forWho: "Salões, barbearias, estúdios e profissionais de serviço",
     headline: "Agenda online que preenche a vaga de quem cancelou.",
@@ -44,12 +45,6 @@ export const products: Product[] = [
       width: 1880,
       height: 548,
     },
-    heroImage: {
-      src: "/tools/booking.webp",
-      alt: "Conversa de WhatsApp oferecendo uma vaga às 14h ao lado da agenda do dia no Kindlein Booking",
-      width: 1672,
-      height: 941,
-    },
     brand: "#7c3aed",
     siteUrl: "https://booking.kindlein.business/",
     trialUrl: "https://booking.kindlein.business/cadastro",
@@ -58,6 +53,7 @@ export const products: Product[] = [
   },
   {
     id: "tickets",
+    scene: "/cenas/tickets-cena.webp",
     name: "Kindlein Tickets",
     forWho: "Produtores de baladas, festas, shows e eventos",
     headline: "Venda ingressos online e controle a entrada pelo celular.",
@@ -83,6 +79,7 @@ export const products: Product[] = [
   },
   {
     id: "stock",
+    scene: "/cenas/stock-cena.webp",
     name: "Kindlein Stock",
     forWho: "Lojas e revendas com muitos produtos e variações",
     headline: "Estoque e caixa simples, com o site conectado ao mesmo estoque.",
