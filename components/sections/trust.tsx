@@ -8,11 +8,8 @@ import { WhatsAppCta } from "@/components/whatsapp-cta";
 const emUso = [
   {
     app: "Kindlein Stock",
-    texto: "Roda o estoque e o caixa de duas lojas: a Kabum Puffs e a Goetten Store.",
-    links: [
-      { label: "Kabum Puffs", href: "https://puffs.kindlein.business/" },
-      { label: "Goetten Store", href: "https://goetten-store.kindlein.business/" },
-    ],
+    texto: "Roda o estoque e o caixa da Goetten Store, loja de produtos para lash designers.",
+    links: [{ label: "Goetten Store", href: "https://goetten-store.kindlein.business/" }],
   },
   {
     app: "Kindlein Tickets",
@@ -23,7 +20,7 @@ const emUso = [
 
 export function Trust() {
   return (
-    <section id="quem-faz" className="scroll-mt-16 border-t border-border bg-secondary/60">
+    <section id="quem-faz" className="scroll-mt-16 border-t border-border bg-[#efe7da]">
       <div className="shell grid gap-12 py-16 sm:py-24 lg:grid-cols-12 lg:items-center lg:gap-x-14">
         <div className="reveal lg:col-span-4">
           <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border bg-card shadow-xl">

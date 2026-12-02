@@ -27,13 +27,14 @@ function Conversa() {
         <p style={{ "--i": 2 } as React.CSSProperties} className="bubble ml-auto rounded-2xl rounded-br-sm bg-primary px-4 py-2.5 text-primary-foreground">Confirmar</p>
         <p style={{ "--i": 3 } as React.CSSProperties} className="bubble max-w-[85%] rounded-2xl rounded-bl-sm bg-background px-4 py-2.5">Pronto, agendamento confirmado.</p>
       </div>
+      <figcaption className="mt-4 text-center text-xs text-muted-foreground">Exemplo ilustrativo</figcaption>
     </figure>
   );
 }
 
 export function Automations() {
   return (
-    <section id="automacoes" className="dark scroll-mt-16 bg-background text-foreground">
+    <section id="automacoes" className="dark grain scroll-mt-16 bg-background text-foreground">
       <div className="shell grid gap-12 py-16 sm:py-24 lg:grid-cols-12 lg:items-center lg:gap-x-12">
         <div className="reveal lg:col-span-7">
           <SectionEyebrow>Automações de WhatsApp</SectionEyebrow>

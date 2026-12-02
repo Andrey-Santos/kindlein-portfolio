@@ -312,7 +312,7 @@
       },
       {
         "pergunta": "Quem me atende se eu tiver um problema?",
-        "resposta": "Eu, direto pelo WhatsApp. Quem desenvolve os sistemas é quem atende, sem intermediário e sem fila de chamado."
+        "resposta": "Eu, direto pelo WhatsApp, sem fila de chamado."
       },
       {
         "pergunta": "Vocês ajudam a configurar?",
@@ -341,7 +341,7 @@
     ]
   },
   "contato": {
-    "apoio": "Sem intermediário. Conte o que o seu negócio precisa e eu indico a ferramenta certa, ou monto algo sob medida."
+    "apoio": "Conte o que o seu negócio precisa e eu indico a ferramenta certa, ou monto algo sob medida."
   },
   "bio": {
     "titulo": "Andrey Kindlein | Links",
@@ -369,7 +369,7 @@
     ],
     "fechamento": {
       "frase": "Me conta seu projeto.",
-      "assinatura": "Kindlein · Rio do Sul – SC"
+      "assinatura": "Kindlein · Rio do Sul, SC"
     }
   }
 }

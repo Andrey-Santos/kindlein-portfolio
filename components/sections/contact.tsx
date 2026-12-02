@@ -4,7 +4,11 @@ import config from "@/lib/site-config.json";
 
 export function Contact() {
   return (
-    <section id="contato" className="scroll-mt-16">
+    <section id="contato" className="grain relative scroll-mt-16 overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-32 top-1/2 size-[32rem] -translate-y-1/2 rounded-full bg-primary opacity-[0.15] blur-3xl"
+      />
       <div className="shell reveal flex flex-col items-start gap-10 py-20 md:flex-row md:items-center md:justify-between sm:py-28">
         <div>
           <SectionEyebrow>Contato</SectionEyebrow>

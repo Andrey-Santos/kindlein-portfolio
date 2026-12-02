@@ -141,7 +141,7 @@ export const projects: Project[] = [
 export const contact = {
   whatsapp: "5547988762959",
   whatsappDisplay: "(47) 98876-2959",
-  location: "Rio do Sul – SC, Brasil",
+  location: "Rio do Sul, SC, Brasil",
   email: "kindlein.business@gmail.com",
   instagram: "https://www.instagram.com/kindlein.sites/",
   linkedin: "https://www.linkedin.com/in/andrey-c-santos/",

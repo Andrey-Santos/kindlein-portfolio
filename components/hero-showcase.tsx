@@ -12,12 +12,13 @@ import { cn } from "@/lib/utils";
 export function HeroShowcase() {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [touched, setTouched] = useState(false);
 
   useEffect(() => {
-    if (paused || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (paused || touched || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const timer = setInterval(() => setActive((i) => (i + 1) % products.length), 5000);
     return () => clearInterval(timer);
-  }, [paused]);
+  }, [paused, touched]);
 
   const current = products[active];
 
@@ -34,7 +35,7 @@ export function HeroShowcase() {
         className="absolute inset-x-6 top-8 -z-10 h-3/4 rounded-full opacity-45 blur-3xl transition-colors duration-700"
         style={{ background: current.brand }}
       />
-      <div className="animate-float grid">
+      <div className="grid">
         {products.map((p, i) => (
           <div
             key={p.id}
@@ -55,10 +56,13 @@ export function HeroShowcase() {
             <button
               key={p.id}
               type="button"
-              onClick={() => setActive(i)}
+              onClick={() => {
+                setActive(i);
+                setTouched(true);
+              }}
               aria-pressed={i === active}
               aria-label={p.name}
-              className="flex min-h-11 items-center px-1"
+              className="flex min-h-11 min-w-12 items-center justify-center px-1"
             >
               <span
                 className={cn(

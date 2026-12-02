@@ -37,14 +37,13 @@ export const products: Product[] = [
       "Cancelou? A próxima da lista de espera recebe a vaga no WhatsApp.",
       "Lembrete e confirmação automáticos, e aviso de retorno por serviço.",
     ],
-    price: "A partir de R$ 39,99/mês · 14 dias grátis, sem cartão",
+    price: "A partir de R$ 39,99/mês · 14 dias grátis",
     image: {
       src: "/tools/booking-agenda.webp",
       alt: "Agenda da equipe no Kindlein Booking, com horários de três profissionais lado a lado",
       width: 1880,
       height: 548,
     },
-    browser: "booking.kindlein.business",
     heroImage: {
       src: "/tools/booking.webp",
       alt: "Conversa de WhatsApp oferecendo uma vaga às 14h ao lado da agenda do dia no Kindlein Booking",
@@ -93,7 +92,7 @@ export const products: Product[] = [
       "Compras, contas a pagar e receber e fechamento de caixa no mesmo lugar.",
       "Resultado do mês (DRE) pronto, pra saber o lucro de verdade.",
     ],
-    price: "A partir de R$ 79,90/mês no plano anual · 30 dias grátis, sem cartão",
+    price: "A partir de R$ 79,90/mês no plano anual · 30 dias grátis",
     image: {
       src: "/tools/stock-painel.webp",
       alt: "Painel do Kindlein Stock com indicadores de estoque, produtos em falta e central de gestão",

@@ -10,7 +10,7 @@ export function Faq() {
       <div className="shell py-16">
         <div className="reveal">
           <SectionEyebrow>{faq.eyebrow}</SectionEyebrow>
-          <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight sm:text-4xl">
+          <h2 className="mt-4 font-heading text-3xl font-bold tracking-tight sm:text-5xl">
             {faq.titulo}
           </h2>
         </div>

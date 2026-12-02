@@ -15,7 +15,7 @@ const dmSans = DM_Sans({
   subsets: ["latin"],
 });
 
-const title = "Kindlein — Agenda, ingressos e estoque prontos pra usar";
+const title = "Kindlein | Agenda, ingressos e estoque prontos pra usar";
 const description =
   "Kindlein Booking (agenda online), Kindlein Tickets (venda de ingressos) e Kindlein Stock (estoque e caixa), mais automações de WhatsApp, sites e tráfego pago pra pequenas empresas.";
 
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "Kindlein — Andrey Kindlein",
+  name: "Kindlein | Andrey Kindlein",
   description,
   url: siteUrl,
   image: `${siteUrl}/opengraph-image.jpg`,
