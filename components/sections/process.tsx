@@ -17,11 +17,12 @@ export function Process() {
             {processo.titulo}
           </h2>
         </div>
-        <ol className="reveal mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-6">
+        <ol className="mt-10 grid gap-8 md:grid-cols-2 lg:grid-cols-4 lg:gap-6">
           {processo.passos.map((passo, i) => (
             <li
               key={passo.titulo}
-              className={cn("border-t-2 pt-5", i === 0 ? "border-primary" : "border-border")}
+              style={{ "--i": i } as React.CSSProperties}
+              className={cn("rise-line border-t-2 pt-5", i === 0 ? "border-primary" : "border-border")}
             >
               <span className="text-sm text-primary">{String(i + 1).padStart(2, "0")}</span>
               <h3 className="mt-3 font-heading text-xl font-semibold tracking-tight">{passo.titulo}</h3>

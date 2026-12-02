@@ -1,6 +1,7 @@
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Hero } from "@/components/sections/hero";
+import { CursorGlow } from "@/components/motion/cursor-glow";
 import { SmoothScroll } from "@/components/motion/smooth-scroll";
 import { Palco } from "@/components/sections/palco";
 import { Faixa } from "@/components/sections/faixa";
@@ -19,6 +20,7 @@ export default function Home() {
   return (
     <>
       <SmoothScroll />
+      <CursorGlow />
       <div aria-hidden="true" className="progresso fixed inset-x-0 top-0 z-[60] h-0.5 bg-primary" />
       <SiteHeader />
       <main className="flex-1">
