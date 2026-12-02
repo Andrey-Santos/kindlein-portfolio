@@ -52,7 +52,7 @@ export function Hero() {
               <ArrowRight aria-hidden="true" className="size-4" />
             </a>
           </div>
-          <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-1 text-sm">
+          <ul className="mt-8 flex flex-wrap gap-x-4 gap-y-1 text-[13px] sm:gap-x-6 sm:text-sm">
             {products.map((p) => (
               <li key={p.id}>
                 <a href={`#${p.id}`} className="inline-flex min-h-11 items-center gap-2 hover:text-primary">

@@ -34,7 +34,10 @@ function ServiceRow({ item, destacado }: { item: Item; destacado: boolean }) {
           {item.campos.map((campo) => {
             const [antes, depois] = campo.link ? campo.texto.split(campo.link.trecho) : [campo.texto, ""];
             return (
-              <div key={campo.rotulo} className="sm:grid sm:grid-cols-[5.5rem_minmax(0,1fr)] sm:gap-3">
+              <div
+                key={campo.rotulo}
+                className={cn("sm:grid sm:grid-cols-[5.5rem_minmax(0,1fr)] sm:gap-3", campo.rotulo !== "É" && campo.rotulo !== "Serve pra" && "max-sm:hidden")}
+              >
                 <dt className="text-xs uppercase leading-7 tracking-wider text-muted-foreground">
                   {campo.rotulo}
                 </dt>
