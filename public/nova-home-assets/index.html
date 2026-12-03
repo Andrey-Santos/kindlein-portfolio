@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d0b">
+<meta name="description" content="Sistemas para agenda, ingressos e estoque. Conheça também os projetos de sites, anúncios e automações da Kindlein.">
+<title>Kindlein | Agenda, ingressos e estoque prontos pra usar</title>
+<link rel="icon" href="/favicon.ico">
+<meta property="og:title" content="Kindlein | Agenda, ingressos e estoque prontos pra usar">
+<meta property="og:description" content="Conheça os sistemas Kindlein e os projetos de sites, anúncios e automações.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="stylesheet" href="/nova-home-assets/style.css">
+<script src="/nova-home-assets/scene.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top" id="inicio"><span id="top" class="sr" aria-hidden="true"></span>
+  <a href="#inicio" class="wordmark" aria-label="Kindlein, início">Kindlein<span>.</span></a>
+  <a class="top-link" href="#solucoes">Ver soluções</a>
+</header>
+<main id="conteudo">
+<section class="hero" aria-labelledby="hero-title">
+  <picture class="hero-art"><img src="/nova-home-assets/hero.webp" alt="" fetchpriority="high" width="1672" height="941"></picture>
+  <div class="hero-shade"></div>
+  <div class="hero-copy wrap">
+    <p class="eyebrow"><i></i> Sistemas prontos para usar</p>
+    <h1 id="hero-title">Seu negócio<br>em <em>movimento.</em></h1>
+    <p class="hero-sub">Organize agendamentos, venda ingressos e controle o estoque com sistemas prontos para usar.</p>
+    <div class="hero-actions"><a class="button" href="#solucoes">Ver os sistemas</a><a class="text-link" href="#booking">Ver a agenda em ação</a></div>
+  </div>
+  <div class="hero-stamp" aria-hidden="true"><b>14:00</b><small>Um horário livre</small></div>
+  <div class="hero-credit"><span></span> Kindlein Booking <b>/</b> Agenda online</div>
+</section>
+
+<nav class="solutions-nav" id="solucoes" aria-label="Soluções Kindlein"><span id="ferramentas" class="sr" aria-hidden="true"></span><div class="wrap solutions-inner">
+<a href="#booking"><b>Booking</b><span>Agenda</span></a><a href="#tickets"><b>Tickets</b><span>Eventos</span></a><a href="#stock"><b>Stock</b><span>Estoque</span></a><a href="#servicos"><b>Serviços</b><span>Sob medida</span></a>
+</div></nav>
+
+<section class="intro" id="booking" aria-labelledby="booking-title">
+  <div class="wrap intro-grid">
+    <span class="intro-time" aria-hidden="true">14:00</span>
+    <p class="eyebrow"><i></i> Kindlein Booking</p>
+    <h2 id="booking-title">O cliente cancelou.<br><em>A vaga pode voltar.</em></h2>
+    <div class="booking-benefits"><p>A cadeira ficou livre às 14h. Veja como a lista de espera do Booking encontra quem quer o horário.</p><small>Agendamento online · Lembretes no WhatsApp</small></div>
+  </div>
+</section>
+
+<section class="sequence" id="demonstracao" aria-label="Demonstração da lista de espera" data-step="0">
+  <div class="stage">
+    <div class="wrap stage-inner">
+      <div class="stage-copy">
+        <p class="eyebrow scene-label"><i></i> Demonstração</p>
+        <h3 id="phase-title">Abriu uma vaga.</h3>
+        <p id="phase-line">Um cliente desmarca o corte das 14h. O horário fica livre na agenda.</p>
+      </div>
+      <div class="instrument" aria-label="Agenda demonstrativa das 14h">
+        <div class="instrument-top"><strong>Agenda</strong><span>Barbearia · Exemplo</span></div>
+        <div class="ghost"><span>13:30</span><span>Corte</span><span>Confirmado</span></div>
+        <div class="slot"><span class="slot-time">14:00</span><div class="slot-body"><strong id="slot-title">Horário livre</strong><span id="slot-sub">Corte · 30 min</span></div><span class="slot-icon" id="slot-icon" aria-hidden="true">○</span></div>
+        <div class="ghost"><span>14:30</span><span>Barba</span><span>Confirmado</span></div>
+        <div class="signal"><span class="signal-mark" aria-hidden="true">✦</span><div><strong id="signal-title">Cancelamento registrado</strong><span id="signal-line">O horário voltou para a agenda.</span></div><button class="accept" id="accept" type="button" aria-label="Aceitar vaga na demonstração" hidden>Aceitar vaga</button></div>
+      </div>
+      <div class="phase-nav" role="group" aria-label="Etapas da demonstração">
+        <button type="button" aria-pressed="true" data-phase="0"><span>01</span> Cancela</button>
+        <button type="button" aria-pressed="false" data-phase="1"><span>02</span> Oferece</button>
+        <button type="button" aria-pressed="false" data-phase="2"><span>03</span> Confirma</button>
+      </div>
+      <p id="phase-status" class="sr" role="status"></p>
+      <noscript><p class="fallback">Depois do cancelamento, o Booking oferece a vaga à lista de espera. Quando outra pessoa aceita, o horário fica ocupado novamente.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="proof proof-booking" aria-labelledby="booking-proof-title">
+  <div class="wrap proof-grid">
+    <div class="proof-copy">
+      <p class="eyebrow"><i></i> Tela real · Kindlein Booking</p>
+      <h3 id="booking-proof-title">É assim que o cliente escolhe o horário.</h3>
+      <p>No celular, ele vê os horários disponíveis. Se nenhum servir, entra na lista de espera pela mesma tela.</p>
+      <a class="button" href="https://wa.me/5547988762959?text=Oi%2C%20Andrey%21%20Quero%20testar%20o%20Kindlein%20Booking%20e%20conhecer%20os%20planos.">Pedir teste do Booking</a>
+    </div>
+    <figure class="proof-visual">
+      <a href="/nova-home-assets/assets/booking.webp" target="_blank" rel="noopener" aria-label="Abrir em tamanho maior: Kindlein Booking">
+        <img src="/nova-home-assets/assets/booking.webp" width="600" height="1190" loading="lazy" decoding="async" alt="Seleção de dia e horário na página pública do Booking, com opção de entrar na lista de espera.">
+      </a>
+      <figcaption>Captura da interface com dados demonstrativos. Toque na imagem para ampliar.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="chapter tickets" id="tickets" aria-labelledby="ticket-title">
+  <div class="wrap chapter-grid">
+    <div class="chapter-copy">
+      <p class="eyebrow"><i></i> Kindlein Tickets</p>
+      <h2 id="ticket-title">Da compra<br><em>à entrada.</em></h2>
+      <p>Venda ingressos pela internet. Na portaria, a equipe lê o código e confirma quem pode entrar, sem procurar o nome numa planilha.</p>
+      <ul class="features"><li>Página de venda</li><li>Ingresso digital</li><li>Validação na entrada</li></ul>
+
+    </div>
+    <div class="ticket-scene" id="ticket-scene" aria-label="Demonstração fictícia de um ingresso">
+      <div class="ticket-art">
+        <div class="ticket-top"><strong>SESSÃO <em>AO VIVO</em></strong><span>INGRESSO<br>DEMO</span></div>
+        <div class="ticket-info"><span><b>Evento exemplo</b><br>Entrada individual</span><span class="ticket-id"><b>A–042</b><br>Portaria</span></div>
+        <div class="ticket-stub">
+          <svg class="ticket-code" viewBox="0 0 46 46" width="52" height="52" aria-hidden="true"><path d="M2 2h14v14H2zm28 0h14v14H30zM2 30h14v14H2zM20 2h4v12h-4zM2 20h10v6H2zm14 0h10v4H16zm14 0h4v8h-4zm8 0h6v4h-6zM20 28h6v8h-6zm10 4h14v4H30zm-10 8h10v4H20zm18 0h6v4h-6z" fill="#21120d"/><path d="M6 6h6v6H6zm28 0h6v6h-6zM6 34h6v6H6z" fill="#ffb183"/></svg>
+          <div><strong id="ticket-state" role="status">Pronto para validar</strong><span>Simulação de portaria</span></div>
+        </div>
+      </div>
+      <button class="mini-control" id="ticket-demo" type="button">Validar ingresso de teste</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="proof proof-tickets" aria-labelledby="tickets-proof-title">
+  <div class="wrap proof-grid">
+    <div class="proof-copy">
+      <p class="eyebrow"><i></i> Tela real · Kindlein Tickets</p>
+      <h3 id="tickets-proof-title">O ingresso chega por e-mail.</h3>
+      <p>A pessoa preenche os dados, confirma a inscrição e recebe o ingresso por e-mail, sem precisar combinar a compra por mensagem.</p>
+      <a class="button" href="https://wa.me/5547988762959?text=Oi%2C%20Andrey%21%20Quero%20ver%20uma%20demonstra%C3%A7%C3%A3o%20do%20Kindlein%20Tickets%20para%20o%20meu%20evento.">Pedir demonstração do Tickets</a>
+    </div>
+    <figure class="proof-visual">
+      <a href="/nova-home-assets/assets/tickets.webp" target="_blank" rel="noopener" aria-label="Abrir em tamanho maior: Kindlein Tickets">
+        <img src="/nova-home-assets/assets/tickets.webp" width="780" height="758" loading="lazy" decoding="async" alt="Formulário de inscrição do Kindlein Tickets com campos de comprador e confirmação de ingresso.">
+      </a>
+      <figcaption>Captura da interface com dados demonstrativos. Toque na imagem para ampliar.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="chapter stock" id="stock" aria-labelledby="stock-title">
+  <div class="wrap chapter-grid stock-grid">
+    <div class="chapter-copy">
+      <p class="eyebrow"><i></i> Kindlein Stock</p>
+      <h2 id="stock-title">Saiba o que<br><em>ainda tem.</em></h2>
+      <p>Registre entradas e saídas, gere etiquetas com QR code e confira o saldo sem depender de anotações espalhadas.</p>
+      <ul class="features"><li>Etiquetas e QR code</li><li>Contagem de estoque</li><li>Relatórios</li></ul>
+
+    </div>
+    <div class="stock-scene" aria-label="Demonstração fictícia de saldo do estoque">
+      <div class="stock-slip">
+        <div class="stock-head"><strong>Movimentação</strong><span>Exemplo</span></div>
+        <div class="stock-item"><span class="box-drawing" aria-hidden="true"><svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m24 5 16 9v20l-16 9-16-9V14zm0 18 16-9m-16 9L8 14m16 9v20m-8-33 16 9v8"/></svg></span><div><strong>Produto exemplo</strong><small>SKU · 014</small></div><p class="stock-number"><strong id="stock-qty">12</strong><span>unidades</span></p></div>
+        <p class="stock-note" id="stock-note" role="status">Saldo inicial: 12 unidades.</p>
+      </div>
+      <button class="mini-control" id="stock-demo" type="button">Simular saída de 2 itens</button>
+    </div>
+  </div>
+</section>
+
+
+<section class="proof proof-stock" aria-labelledby="stock-proof-title">
+  <div class="wrap proof-grid">
+    <div class="proof-copy">
+      <p class="eyebrow"><i></i> Tela real · Kindlein Stock</p>
+      <h3 id="stock-proof-title">Veja quais produtos mais saem.</h3>
+      <p>O relatório compara as variações vendidas no período. Dá pra ver o que gira mais antes de decidir o que repor.</p>
+      <a class="button" href="https://wa.me/5547988762959?text=Oi%2C%20Andrey%21%20Quero%20testar%20o%20Kindlein%20Stock%20e%20entender%20como%20configurar%20meu%20estoque.">Pedir teste do Stock</a>
+    </div>
+    <figure class="proof-visual">
+      <a href="/nova-home-assets/assets/stock.webp" target="_blank" rel="noopener" aria-label="Abrir em tamanho maior: Kindlein Stock">
+        <img src="/nova-home-assets/assets/stock.webp" width="980" height="294" loading="lazy" decoding="async" alt="Relatório do Kindlein Stock com barras e quantidades por variação de produto.">
+      </a>
+      <figcaption>Captura da interface com dados demonstrativos. Toque na imagem para ampliar.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="services" id="servicos" aria-labelledby="service-title">
+  <div class="wrap">
+    <span id="problema" class="sr" aria-hidden="true"></span><span id="escolha" class="sr" aria-hidden="true"></span><p class="eyebrow"><i></i> Projetos sob medida</p>
+    <h2 id="service-title">O cliente pesquisa.<br><em>O que ele encontra?</em></h2>
+    <p class="services-lead">Um bom site ajuda a decidir. Anúncios levam a oferta até quem precisa dela. Automações cuidam do que sua equipe repete. A gente começa pelo problema, não pela ferramenta.</p>
+    <div class="services-list">
+      <article><span>Presença online</span><h3>Sites e landing pages</h3><p>Mostre o que você vende, destaque seus diferenciais e facilite o contato no celular.</p></article>
+      <article><span>Aquisição</span><h3>Anúncios</h3><p>Leve uma oferta específica até o público certo e acompanhe o que gera interesse.</p></article>
+      <article id="automacoes"><span>Operação</span><h3>Automações</h3><p>Reduza tarefas repetitivas como encaminhar leads, enviar avisos ou organizar pedidos.</p></article>
+    </div>
+    <a class="text-link" href="https://wa.me/5547988762959?text=Oi%2C%20Andrey%21%20Quero%20conversar%20sobre%20um%20site%2C%20an%C3%BAncios%20ou%20automa%C3%A7%C3%A3o%20para%20meu%20neg%C3%B3cio.">Conversar sobre meu projeto</a>
+  </div>
+</section>
+
+<section class="founder" id="quem-faz" aria-labelledby="founder-title">
+  <div class="wrap founder-grid">
+    <figure><img src="/nova-home-assets/andrey.webp" alt="Andrey Kindlein" width="760" height="1014" loading="lazy" decoding="async"></figure>
+    <div class="founder-copy">
+      <p class="eyebrow"><i></i> Quem desenvolve · Rio do Sul, SC</p>
+      <h2 id="founder-title">Quem programa<br><em>é quem atende.</em></h2>
+      <p>Sou o Andrey Kindlein. Desenvolvo o Booking, o Tickets e o Stock, e crio sites e automações sob medida. Na hora de escolher, configurar ou tirar uma dúvida, você fala comigo.</p>
+      <div class="founder-links"><a class="button" href="/bio">Conhecer o Andrey</a><a class="text-link" id="projetos" href="/portfolio-anterior#projetos">Ver projetos anteriores</a></div>
+      <a id="processo" class="text-link" href="/portfolio-anterior#processo">Como funciona um projeto sob medida</a>
+    </div>
+  </div>
+</section>
+<section class="closing" id="contato" aria-labelledby="contact-title">
+  <div class="wrap closing-grid">
+    <div><p class="eyebrow"><i></i> Kindlein · Rio do Sul, SC</p>
+    <h2 id="contact-title">Qual parte do seu negócio precisa andar melhor?</h2>
+    <p>Conta o que você quer resolver. A gente te indica se faz mais sentido usar um sistema pronto ou montar algo específico.</p>
+    <a class="button" href="https://wa.me/5547988762959?text=Oi%2C%20Andrey%21%20Quero%20ajuda%20para%20escolher%20uma%20solu%C3%A7%C3%A3o%20da%20Kindlein.">Falar no WhatsApp</a> <a class="text-link contact-email" href="mailto:kindlein.business@gmail.com">Prefiro e-mail</a></div>
+    <div class="common" id="duvidas" aria-labelledby="common-title">
+      <h3 id="common-title">Dúvidas rápidas</h3>
+      <details><summary>Preciso contratar os três sistemas?</summary><p>Não. Booking, Tickets e Stock atendem rotinas diferentes. Você pode escolher só o que precisa.</p></details>
+      <details><summary>Vocês fazem site mesmo se eu não usar os sistemas?</summary><p>Sim. Sites, landing pages, anúncios e automações também podem ser projetos separados.</p></details>
+      <details><summary>Os botões da demonstração fazem vendas ou agendamentos?</summary><p>Não. São exemplos interativos; não enviam mensagens nem alteram dados reais.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap end">
+  <a class="wordmark" href="#inicio">Kindlein<span>.</span></a>
+  <p>Demonstrações ilustrativas</p>
+  <a href="#demonstracao" id="replay">Rever a demonstração</a>
+</footer>
+</main>
+</body>
+</html>
