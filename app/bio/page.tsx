@@ -1,96 +1,97 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { GithubIcon } from "@/components/icons/github-icon";
-import { InstagramIcon } from "@/components/icons/instagram-icon";
-import { LinkedinIcon } from "@/components/icons/linkedin-icon";
-import { WhatsAppIcon } from "@/components/icons/whatsapp-icon";
-import { WhatsAppCta } from "@/components/whatsapp-cta";
-import { contact, whatsappHref } from "@/lib/data";
+import { ArrowUpRight } from "lucide-react";
+import { TrialLink, WaLink } from "@/components/home/links";
+import { contact } from "@/lib/data";
+import { products } from "@/lib/products";
 import config from "@/lib/site-config.json";
 
 const { bio } = config;
 
 export const metadata: Metadata = { title: bio.titulo, robots: { index: false, follow: false } };
 
-const href = (id: string) => `/#${id}`;
 const externo = { target: "_blank", rel: "noopener noreferrer" } as const;
-const classeIcone =
-  "flex size-14 items-center justify-center rounded-full border border-white/15 bg-white/[.07] text-foreground backdrop-blur-md transition-colors hover:border-primary/60 hover:text-primary";
 
-const icones = [
-  { href: whatsappHref, label: "WhatsApp", Icone: WhatsAppIcon },
-  { href: contact.instagram, label: "Instagram", Icone: InstagramIcon },
-  { href: contact.linkedin, label: "LinkedIn", Icone: LinkedinIcon },
-  { href: contact.github, label: "GitHub", Icone: GithubIcon },
+// Cada card da bio vai direto ao destino certo (app da ferramenta ou seção da home).
+const destinos: Record<string, { href: string; externo?: boolean }> = {
+  booking: { href: products[0].siteUrl, externo: true },
+  tickets: { href: products[1].siteUrl, externo: true },
+  stock: { href: products[2].siteUrl, externo: true },
+  automacoes: { href: "/#automacoes" },
+};
+
+const links = [
+  ...bio.cards.map((c) => ({ titulo: c.titulo, texto: c.texto, ...destinos[c.id] })),
+  { titulo: "Site e Google Meu Negócio", texto: "Para quem procura você ser encontrado e chamado no WhatsApp.", href: "/#sites" },
 ];
 
-/** Pagina de links para a bio do Instagram. */
+/** Página de links para a bio do Instagram. */
 export default function Bio() {
+  const booking = products[0];
   return (
-    <main className="dark mx-auto min-h-svh w-full max-w-[430px] bg-background text-foreground">
-      <section className="relative h-[82svh] max-h-[680px] min-h-[520px]">
-        <Image
-          src="/kindlein-foto.png"
-          alt="Andrey Kindlein"
-          fill
-          priority
-          sizes="430px"
-          className="object-cover object-top"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/85 via-35% to-transparent" />
-        <div className="absolute inset-x-0 bottom-0 px-6 pb-10 text-center">
-          <h1 translate="no" className="font-heading text-3xl font-bold tracking-tight">
-            {bio.nome}<span className="text-primary">.</span>
-          </h1>
-          <p className="mx-auto mt-3 max-w-[22rem] text-pretty text-sm leading-relaxed text-muted-foreground">
-            {bio.subtitulo}
+    <div className="dark bg-background text-foreground">
+      <main className="mx-auto min-h-svh w-full max-w-[430px]">
+        <section className="relative isolate flex h-[88svh] max-h-[720px] min-h-[560px] items-end overflow-hidden">
+          <Image
+            src="/kindlein-foto.png"
+            alt="Andrey Kindlein"
+            fill
+            priority
+            sizes="430px"
+            className="m-hero-img -z-20 object-cover object-top"
+          />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-background via-background/70 via-40% to-transparent" />
+          <a href="/" className="absolute left-5 top-5 font-heading text-xl font-semibold tracking-tight">
+            Kindlein
+          </a>
+          <div className="w-full px-5 pb-8">
+            <h1 className="m-in font-heading text-5xl font-semibold leading-none tracking-tight">Andrey Kindlein</h1>
+            <p style={{ "--d": "0.2s" } as React.CSSProperties} className="m-in mt-4 text-foreground/85">
+              Agenda, ingressos e estoque prontos pra usar. Você fala direto com quem desenvolve.
+            </p>
+            <div style={{ "--d": "0.4s" } as React.CSSProperties} className="m-in mt-6 flex flex-col gap-3">
+              <WaLink source="bio" message="Oi, Andrey! Vi sua bio e quero conversar sobre meu negócio.">
+                Falar no WhatsApp
+              </WaLink>
+              <TrialLink href={booking.trialUrl} tool="booking-bio" ghostStyle>
+                {booking.trialLabel}
+              </TrialLink>
+            </div>
+          </div>
+        </section>
+
+        <nav aria-label="Ferramentas e serviços" className="px-5">
+          <ul className="divide-y divide-border border-y border-border">
+            {links.map((l) => (
+              <li key={l.titulo}>
+                <a
+                  href={l.href}
+                  {...(l.externo ? externo : {})}
+                  className="group flex min-h-16 items-center justify-between gap-4 py-5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                >
+                  <span>
+                    <span className="block font-heading text-xl font-semibold tracking-tight group-hover:text-primary">{l.titulo}</span>
+                    <span className="mt-1 block text-sm text-muted-foreground">{l.texto}</span>
+                  </span>
+                  <ArrowUpRight aria-hidden="true" className="size-5 shrink-0 text-primary" />
+                  {l.externo && <span className="sr-only">(abre em nova aba)</span>}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <footer className="px-5 pb-12 pt-10 text-center">
+          <p className="font-heading text-2xl font-semibold tracking-tight">{bio.fechamento.frase}</p>
+          <p className="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-muted-foreground">
+            <a href={contact.instagram} {...externo} className="hover:text-primary">Instagram</a>
+            <a href={contact.linkedin} {...externo} className="hover:text-primary">LinkedIn</a>
+            <a href={contact.github} {...externo} className="hover:text-primary">GitHub</a>
+            <a href={`mailto:${contact.email}`} className="hover:text-primary">E-mail</a>
           </p>
-        </div>
-      </section>
-
-      <div className="flex items-center justify-center gap-4 pt-1">
-        {icones.map(({ href: url, label, Icone }) => (
-          <a key={label} href={url} {...externo} aria-label={label} className={classeIcone}>
-            <Icone className="size-6" aria-hidden="true" />
-          </a>
-        ))}
-      </div>
-
-      <nav aria-label="Links" className="flex flex-col gap-4 px-5 pb-10 pt-4">
-        {bio.cards.map((c, i) => (
-          <a
-            key={c.id}
-            href={href(c.id)}
-            className={`group flex min-h-40 items-center gap-4 rounded-3xl border border-white/15 bg-gradient-to-br from-white/[.09] to-white/[.03] p-3 backdrop-blur-md transition-colors hover:border-primary/50 ${i % 2 ? "flex-row-reverse" : ""}`}
-          >
-            <span className="flex min-w-0 flex-1 flex-col items-start gap-2 px-2">
-              <span className="font-heading text-xl font-semibold">{c.titulo}</span>
-              <span className="text-pretty text-sm leading-snug text-muted-foreground">{c.texto}</span>
-              <span className="mt-1 inline-flex min-h-12 items-center rounded-full bg-primary/15 px-5 text-xs font-semibold uppercase tracking-wider text-primary transition-colors group-hover:bg-primary/25">
-                {c.botao}
-              </span>
-            </span>
-            <span className="relative aspect-square w-[40%] shrink-0 overflow-hidden rounded-2xl">
-              <Image
-                src={c.foto}
-                alt={c.alt}
-                fill
-                sizes="180px"
-                style={{ objectPosition: c.posicao }}
-                className="object-cover"
-              />
-            </span>
-          </a>
-        ))}
-      </nav>
-
-      <div className="flex flex-col items-center px-6 pb-12 text-center">
-        <p className="font-heading text-2xl font-semibold leading-snug">{bio.fechamento.frase}</p>
-        <WhatsAppCta featured source="bio" className="mt-6 w-full max-w-xs justify-center" />
-        <p className="mt-6 text-xs uppercase tracking-widest text-muted-foreground">
-          {bio.fechamento.assinatura}
-        </p>
-      </div>
-    </main>
+          <p className="mt-6 text-xs text-muted-foreground">{bio.fechamento.assinatura}</p>
+        </footer>
+      </main>
+    </div>
   );
 }

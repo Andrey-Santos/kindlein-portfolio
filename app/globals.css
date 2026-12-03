@@ -334,3 +334,45 @@
     }
   }
 }
+
+/* Superficies do navegador tematizadas com a paleta (selecao e barra de rolagem). */
+::selection { background: color-mix(in srgb, #fb7a35 55%, transparent); color: #14110f; }
+html { scrollbar-color: #5a4638 #14110f; scrollbar-width: thin; }
+
+/* ---- Movimento -------------------------------------------------------
+   Nativo, sem JS: entrada do hero no carregamento e revelar/parallax leve
+   guiados pela rolagem (animation-timeline). Sem suporte ou com "reduzir
+   movimento", a pagina fica estatica e completa. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes m-rise {
+    from { opacity: 0; transform: translateY(1.5rem); }
+    to { opacity: 1; transform: none; }
+  }
+  @keyframes m-settle {
+    from { transform: scale(1.1); }
+    to { transform: scale(1); }
+  }
+  .m-in { animation: m-rise 1s var(--ease-site) both; animation-delay: var(--d, 0s); }
+  .m-hero-img { animation: m-settle 2.4s var(--ease-site) both; }
+
+  @supports (animation-timeline: view()) {
+    @keyframes m-reveal {
+      from { opacity: 0; transform: translateY(2.5rem); }
+      to { opacity: 1; transform: none; }
+    }
+    @keyframes m-drift {
+      from { transform: scale(1.14) translateY(-3%); }
+      to { transform: scale(1) translateY(3%); }
+    }
+    .m-reveal {
+      animation: m-reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 55%;
+    }
+    .m-scene-img {
+      animation: m-drift linear both;
+      animation-timeline: view();
+      animation-range: entry 0% exit 100%;
+    }
+  }
+}
